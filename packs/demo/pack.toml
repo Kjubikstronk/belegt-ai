@@ -1,0 +1,31 @@
+title = "Demo: Hausordnung (frei erfunden)"
+language = "de"
+disclaimer = "Frei erfundener Text zum Ausprobieren und für die Tests."
+# Shown on the page as questions to tap. The last one has no answer in what everyone may read,
+# on purpose. The property manager (users.example.toml) gets one from the closed document.
+examples = [
+    "Ist laute Arbeit am Sonntag erlaubt?",
+    "Was passiert, wenn ich zu spät zur Waschküche komme?",
+    "Wie hoch ist die Miete?",
+]
+
+[[documents]]
+id = "hausordnung"
+title = "Hausordnung Musterhaus"
+publisher = "Belegt"
+path = "hausordnung.md"
+version = "1"
+splitter = "headings"
+republish = true
+groups = ["everyone"]
+
+# Closed: only the group "verwaltung" may read it. Try it with the header X-Belegt-User.
+[[documents]]
+id = "verwaltung"
+title = "Notizen der Hausverwaltung (intern)"
+publisher = "Belegt"
+path = "verwaltung.md"
+version = "1"
+splitter = "headings"
+republish = true
+groups = ["verwaltung"]

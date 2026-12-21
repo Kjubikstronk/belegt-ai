@@ -1,0 +1,37 @@
+# docker compose up --build: the database, then the page with the API at http://127.0.0.1:8000/.
+# Ollama runs directly on the computer, where it can use the hardware. For the tests and for
+# running from the source, the database alone is enough: docker compose up -d db
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: belegt
+      POSTGRES_PASSWORD: belegt # local only
+      POSTGRES_DB: belegt
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U belegt"]
+      interval: 5s
+      retries: 10
+
+  web:
+    build: .
+    init: true # passes Ctrl+C on, so stopping is quick
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://belegt:belegt@db:5432/belegt
+      BELEGT_PACK: ${BELEGT_PACK:-demo}
+      # Inside the container, localhost is the container. Ollama is on the computer.
+      BELEGT_OLLAMA_URL: ${BELEGT_OLLAMA_URL:-http://host.docker.internal:11434/v1}
+    extra_hosts:
+      - "host.docker.internal:host-gateway" # Docker Desktop knows the name; Linux needs this
+    ports:
+      - "127.0.0.1:8000:8000"
+
+volumes:
+  db:

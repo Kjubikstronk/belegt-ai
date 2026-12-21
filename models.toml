@@ -1,0 +1,53 @@
+# Every model Belegt can use. Adding one means adding a block here, not writing code.
+#
+# All of them are reached through the same OpenAI-style HTTP interface, which Ollama, vLLM,
+# LM Studio and most cloud services offer.
+#
+#   base_url      where the model answers
+#   base_url_env  NAME of a variable that, when set, replaces base_url (Docker uses it)
+#   model         the name that server knows it by
+#   paid          true = blocked unless BELEGT_ALLOW_PAID=1
+#   api_key_env   NAME of the environment variable with the key. Never the key itself.
+#   extra_body    settings to send along with every request
+
+default_chat = "qwen-4b"
+default_embed = "qwen-embed"  # ahead of bge-m3 on test, at half the size: docs/results.md
+
+# max_tokens = 1024 caps runaway repetition loops on small local models, and those loops do reach
+# it (qwen-2b, q21 in the dev run at 0fe1ace). The largest reply that wasn't cut off was 918 tokens
+# (agent: 736), so raise this if prompts grow larger.
+
+[chat.qwen-4b]
+base_url = "http://localhost:11434/v1"
+base_url_env = "BELEGT_OLLAMA_URL"
+model = "qwen3.5:4b"
+paid = false
+extra_body = { reasoning_effort = "none", max_tokens = 1024 } # thinking off + cap runaway loops
+
+[chat.qwen-2b]
+base_url = "http://localhost:11434/v1"
+base_url_env = "BELEGT_OLLAMA_URL"
+model = "qwen3.5:2b"
+paid = false
+extra_body = { reasoning_effort = "none", max_tokens = 1024 } # thinking off + cap runaway loops
+
+[chat.gemma-e2b]
+base_url = "http://localhost:11434/v1"
+base_url_env = "BELEGT_OLLAMA_URL"
+model = "gemma4:e2b"
+paid = false
+extra_body = { reasoning_effort = "none", max_tokens = 1024 } # thinking off + cap runaway loops
+
+[embed.bge-m3]
+base_url = "http://localhost:11434/v1"
+base_url_env = "BELEGT_OLLAMA_URL"
+model = "bge-m3"
+dim = 1024
+paid = false
+
+[embed.qwen-embed]
+base_url = "http://localhost:11434/v1"
+base_url_env = "BELEGT_OLLAMA_URL"
+model = "qwen3-embedding:0.6b"
+dim = 1024
+paid = false

@@ -1,0 +1,202 @@
+{
+  "pack": "demo",
+  "split": "dev",
+  "timestamp": "2026-12-18T23:44:26Z",
+  "git_commit": "8367fde",
+  "searcher": "KeywordSearcher",
+  "answerer": "QuoteBestHit",
+  "chat_model": "baseline",
+  "embed_model": null,
+  "summary": {
+    "total_questions": 4,
+    "answerable": 3,
+    "unanswerable": 1,
+    "hit_at_1": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "hit_at_5": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "right_source": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "facts_in_answer": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "facts": {
+      "count": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "correct_not_found": {
+      "count": 1,
+      "total": 1,
+      "rate": 1.0
+    },
+    "wrong_not_found": {
+      "count": 0,
+      "total": 3,
+      "rate": 0.0
+    },
+    "median_seconds": 0.00004020000051241368,
+    "max_seconds": 0.000055999997130129486
+  },
+  "results": [
+    {
+      "id": "d01",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Wann beginnt abends die Nachtruhe im Haus?",
+      "expect": [
+        {
+          "doc_id": "hausordnung",
+          "section": "1"
+        }
+      ],
+      "must_contain": [
+        "22",
+        "6 Uhr"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "hausordnung",
+          "section": "1"
+        }
+      ],
+      "status": "answered",
+      "answer": "Zwischen 22 und 6 Uhr gilt Nachtruhe. An Sonntagen ist laute Arbeit den ganzen Tag untersagt.",
+      "citations": [
+        {
+          "passage_id": "hausordnung:1:",
+          "doc_id": "hausordnung",
+          "doc_title": "Hausordnung Musterhaus",
+          "section": "1",
+          "point": "",
+          "page": null,
+          "quote": "Zwischen 22 und 6 Uhr gilt Nachtruhe. An Sonntagen ist laute Arbeit den ganzen Tag untersagt."
+        }
+      ],
+      "seconds": 0.000055999997130129486,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false
+    },
+    {
+      "id": "d02",
+      "split": "dev",
+      "kind": "yes_no",
+      "question": "Darf mein Fahrrad im Stiegenhaus stehen?",
+      "expect": [
+        {
+          "doc_id": "hausordnung",
+          "section": "2"
+        }
+      ],
+      "must_contain": [
+        "Fahrradraum",
+        "Fluchtweg"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "hausordnung",
+          "section": "2"
+        }
+      ],
+      "status": "answered",
+      "answer": "Fahrräder gehören in den Fahrradraum im Keller. Im Stiegenhaus dürfen sie nicht stehen, weil es ein Fluchtweg ist.",
+      "citations": [
+        {
+          "passage_id": "hausordnung:2:",
+          "doc_id": "hausordnung",
+          "doc_title": "Hausordnung Musterhaus",
+          "section": "2",
+          "point": "",
+          "page": null,
+          "quote": "Fahrräder gehören in den Fahrradraum im Keller. Im Stiegenhaus dürfen sie nicht stehen, weil es ein Fluchtweg ist."
+        }
+      ],
+      "seconds": 0.00004079999780515209,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false
+    },
+    {
+      "id": "d03",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Wie oft pro Woche darf eine Wohnung die Waschküche buchen?",
+      "expect": [
+        {
+          "doc_id": "hausordnung",
+          "section": "3"
+        }
+      ],
+      "must_contain": [
+        "zwei Mal"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "hausordnung",
+          "section": "3"
+        }
+      ],
+      "status": "answered",
+      "answer": "Jede Wohnung bucht die Waschküche höchstens zwei Mal pro Woche. Wer nach 30 Minuten nicht da ist, verliert den Termin.",
+      "citations": [
+        {
+          "passage_id": "hausordnung:3:",
+          "doc_id": "hausordnung",
+          "doc_title": "Hausordnung Musterhaus",
+          "section": "3",
+          "point": "",
+          "page": null,
+          "quote": "Jede Wohnung bucht die Waschküche höchstens zwei Mal pro Woche. Wer nach 30 Minuten nicht da ist, verliert den Termin."
+        }
+      ],
+      "seconds": 0.00003960000321967527,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false
+    },
+    {
+      "id": "d04",
+      "split": "dev",
+      "kind": "not_found",
+      "question": "Wer bezahlt die jährliche Wartung der Gastherme?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [],
+      "status": "not_found",
+      "answer": "Dazu steht nichts in den Dokumenten.",
+      "citations": [],
+      "seconds": 0.000016800004232209176,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": true,
+      "wrong_not_found": null
+    }
+  ]
+}

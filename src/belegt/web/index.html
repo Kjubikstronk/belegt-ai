@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The browser may load from this server only: no fonts, scripts or trackers from anywhere else. -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Belegt</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#question">Zur Frage springen</a>
+
+  <header class="site-header">
+    <p class="brand"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34">
+      <rect width="34" height="34" rx="9" fill="currentColor"/>
+      <path d="M8 9h18M8 15h12M8 21h5M16 23l4 4 8-10" fill="none" stroke="white" stroke-width="2.6"/>
+    </svg>Belegt</p>
+    <p class="pack-title" id="pack-title">Dokumente</p>
+  </header>
+
+  <main class="layout">
+    <section class="ask" aria-label="Frage stellen">
+      <h1>Frag die <span>Dokumente</span></h1>
+      <form class="ask-form" id="ask-form">
+        <label class="visually-hidden" for="question">Deine Frage</label>
+        <textarea class="question-input" id="question" name="question" rows="2" placeholder="Was möchtest du wissen?"
+                  minlength="3" maxlength="500" required
+                  aria-describedby="question-hint"></textarea>
+        <p class="field-hint" id="question-hint">Enter schickt die Frage ab, Umschalt+Enter macht eine neue Zeile.</p>
+
+        <div class="options">
+          <div class="option">
+            <label class="field-label" for="model">Modell</label>
+            <select class="model-select" id="model" name="model"></select>
+          </div>
+          <div class="option">
+            <label class="field-label" for="document">Suchen in</label>
+            <select class="document-select" id="document" name="document">
+              <option value="">Allen Dokumenten</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="multi-search" id="multi-option" hidden>
+          <input type="checkbox" id="multi-search">
+          <span><strong>Mehrere Dokumente gezielt durchsuchen</strong>
+            <small>Für Fragen zu mehreren Gesetzen. Bis zu vier Suchen, längere Wartezeit.</small>
+          </span>
+        </label>
+
+        <div class="actions">
+          <button class="ask-button" id="ask-button" type="submit">Fragen <span aria-hidden="true">↑</span></button>
+          <button class="stop-button" id="stop-button" type="button" hidden>Stopp</button>
+        </div>
+      </form>
+      <details class="examples" id="examples" open hidden>
+        <summary class="examples-label" id="examples-label">Beispielfragen</summary>
+        <ul class="example-list" id="example-list" aria-labelledby="examples-label"></ul>
+      </details>
+    </section>
+
+    <p class="status-line visually-hidden" id="status-line" role="status"></p>
+
+    <section class="result" id="result" aria-label="Ergebnis" tabindex="-1">
+      <div class="state state-empty" id="state-empty">
+        <p class="empty-text">Deine Antwort erscheint hier mit dem <mark>markierten Zitat</mark> aus dem Dokument.</p>
+      </div>
+
+      <div class="state state-waiting" id="state-waiting" hidden>
+        <p class="waiting-text"><span class="waiting-dot" aria-hidden="true"></span>Das Modell liest die Stellen und schreibt eine Antwort.</p>
+        <p class="waiting-time">Seit <span class="waiting-seconds" id="waiting-seconds">0</span> Sekunden.</p>
+        <p class="waiting-hint">Ein kleines Modell auf einem Laptop kann eine Minute oder länger brauchen. Mit „Stopp“ hörst du auf zu warten.</p>
+      </div>
+
+      <div class="state state-answer" id="state-answer" hidden>
+        <div class="answer">
+          <p class="answer-question" id="answer-question"></p>
+          <h2 class="answer-heading">Antwort</h2>
+          <p class="answer-text" id="answer-text"></p>
+          <p class="answer-meta" id="answer-meta"></p>
+        </div>
+        <div class="sources">
+          <h2 class="proofs-heading">Belege im Dokument</h2>
+          <ol class="proof-list" id="proof-list"></ol>
+        </div>
+      </div>
+
+      <div class="state state-not-found" id="state-not-found" hidden>
+        <p class="answer-question" id="not-found-question"></p>
+        <h2 class="answer-heading">Keine belegte Antwort</h2>
+        <p class="not-found-text" id="not-found-text"></p>
+        <p class="not-found-hint">Belegt antwortet nur, wenn es die Stelle zeigen kann. Lieber keine Antwort als eine erfundene. Versuch andere Worte oder ein anderes Dokument.</p>
+        <p class="answer-meta" id="not-found-meta"></p>
+      </div>
+
+      <div class="state state-stopped" id="state-stopped" hidden>
+        <h2 class="answer-heading">Gestoppt</h2>
+        <p class="stopped-text">Die Seite wartet nicht mehr auf diese Antwort. Das Modell rechnet im Hintergrund vielleicht noch zu Ende, aber die Antwort wird nicht gezeigt.</p>
+      </div>
+
+      <div class="state state-error" id="state-error" hidden>
+        <h2 class="answer-heading">Gerade keine Antwort</h2>
+        <p class="error-text" id="error-text"></p>
+        <details class="error-details" id="error-details" hidden>
+          <summary>Was der Server sagt</summary>
+          <p class="error-detail" id="error-detail"></p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="ai-note">KI-Antworten können Fehler enthalten. Belegt prüft den Wortlaut der Zitate. Bitte prüfe selbst, ob die Aussage dazu passt.</p>
+    <p class="disclaimer" id="disclaimer"></p>
+  </footer>
+</body>
+</html>

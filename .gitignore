@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.env
+# Raw downloads, and passages from documents we may not republish.
+data/
+*.pdf
+# Local group assignments stay on the host.
+packs/*/users.toml

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<risdok xmlns="http://www.bka.gv.at"><metadaten /><nutzdaten><abschnitt nr="1" typ="ns">
+<kzinhalt typ="p"><absatz typ="kz" halign="j">Bundesrecht konsolidiert</absatz></kzinhalt>
+<ueberschrift typ="titel" halign="j">Kurztitel</ueberschrift>
+<absatz typ="erltext" ct="kurztitel" halign="j">Mustergesetz</absatz>
+<ueberschrift typ="titel" halign="j">§/Artikel/Anlage</ueberschrift>
+<absatz typ="erltext" ct="artikel_anlage" halign="j">§ 1</absatz>
+<ueberschrift typ="titel" halign="j">Text</ueberschrift>
+<ueberschrift typ="para" ct="text" halign="c">Zweck</ueberschrift>
+<absatz typ="abs" ct="text" halign="j"><gldsym>§ 1.</gldsym> (1) Alte Fassung, nicht mehr in Kraft.</absatz>
+<ueberschrift typ="titel" halign="j">Zuletzt aktualisiert am</ueberschrift>
+<absatz typ="erltext" ct="geaendert" halign="j">30.12.2025</absatz>
+</abschnitt></nutzdaten></risdok>

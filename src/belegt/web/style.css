@@ -1,0 +1,208 @@
+:root {
+  --ink: #142443;
+  --muted: #51617b;
+  --blue: #224dc4;
+  --line: #ced8e8;
+  --paper: #f5f8fe;
+  --highlight: #ffe77a;
+  --radius: 16px;
+  --reading: Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: auto;
+  width: min(1080px, 92%);
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.5 "Segoe UI", sans-serif;
+  overflow-wrap: anywhere;
+}
+p, h1, h2, ol, ul, blockquote { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a, summary { color: var(--blue); }
+button, select, summary { cursor: pointer; }
+button, select, textarea { font: inherit; color: inherit; }
+button, select { min-height: 44px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.visually-hidden, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.site-header, .brand, .options, .option, .proof-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.site-header {
+  justify-content: space-between;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.brand { font-size: 26px; font-weight: 750; letter-spacing: -1px; }
+.brand svg { color: var(--blue); }
+.pack-title { font-size: 14px; text-align: right; color: var(--muted); }
+h1 {
+  margin: 36px 0 24px;
+  font: 500 clamp(32px, 4vw, 52px)/1.15 var(--reading);
+  letter-spacing: -.04em;
+}
+h1 span { color: var(--blue); font-style: italic; }
+
+.ask-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 24px #1424430c;
+}
+.question-input {
+  width: 100%;
+  grid-column: 1/-1;
+  border: none;
+  resize: vertical;
+  min-height: 60px;
+  font-size: 20px;
+}
+.question-input::placeholder { color: var(--muted); }
+.field-hint {
+  grid-column: 1/-1;
+  font-size: 13px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+.options, .option { min-width: 0; }
+.option { gap: 6px; font-size: 14px; }
+.field-label { flex: none; color: var(--muted); }
+select {
+  min-width: 0;
+  max-width: 24vw;
+  background: var(--paper);
+  border-radius: 9px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+}
+select:hover { border-color: var(--blue); }
+.multi-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.multi-search input { width: 18px; height: 18px; flex: none; accent-color: var(--blue); }
+.multi-search small { display: block; font-size: 13px; color: var(--muted); }
+@media (min-width: 801px) {
+  .multi-search { grid-column: 1 / -1; grid-row: 4; }
+  .actions { grid-column: 2; grid-row: 3; }
+}
+.actions button {
+  border-radius: 10px;
+  background: var(--blue);
+  color: white;
+  padding: 0 22px;
+  border: 0;
+  font-weight: 600;
+}
+.actions button:hover, .actions .stop-button { background: var(--ink); }
+.ask-button:disabled { display: none; }
+.ask-button span { margin-left: 8px; font-size: 20px; }
+.examples { margin: 18px 0; }
+.examples-label { width: fit-content; padding: 6px 0; }
+.examples-label, h2 {
+  font: 700 13px/1.5 "Segoe UI", sans-serif;
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-bottom: 10px;
+}
+.example-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.example-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 14px;
+  padding: 8px 14px;
+}
+.example-button::before { content: "↗"; color: var(--blue); font-size: 18px; }
+.example-button:hover { background: white; border-color: var(--blue); }
+
+.result { margin: 32px 0; scroll-margin: 16px; }
+.state:not(.state-answer), .sources {
+  padding: 24px;
+  border-radius: var(--radius);
+  background: white;
+  border: 1px solid var(--line);
+}
+.state.state-empty {
+  background: transparent;
+  border-style: dashed;
+  color: var(--muted);
+  text-align: center;
+}
+.state-answer {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 32px;
+  align-items: start;
+}
+.answer { padding-top: 20px; }
+.answer-question, .answer-meta, .proof-meta, .site-footer, .waiting-hint, .not-found-hint {
+  color: var(--muted);
+  font-size: 14px;
+}
+.answer-question { margin-bottom: 16px; }
+.answer-text, .not-found-text { font-size: 20px; white-space: pre-wrap; }
+.answer-meta, .not-found-hint, .waiting-hint, .error-details { margin-top: 16px; }
+.proof + .proof { margin-top: 24px; }
+.proof-law { font-weight: 700; display: block; }
+.proof-place { color: var(--muted); }
+.proof-text {
+  margin: 16px 0;
+  padding-left: 18px;
+  border-left: 3px solid var(--highlight);
+  font: 19px/1.65 var(--reading);
+  white-space: pre-wrap;
+}
+mark { background: var(--highlight); color: var(--ink); padding: 2px 0; }
+.proof-quote-alone { display: block; margin-top: 10px; }
+.proof-meta { justify-content: space-between; flex-wrap: wrap; }
+.proof-link { font-weight: 600; text-underline-offset: 3px; }
+.waiting-time { font-variant-numeric: tabular-nums; color: var(--blue); }
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 20px 0 32px;
+}
+.disclaimer { margin-top: 6px; }
+
+@media (max-width: 800px) {
+  .site-header { padding: 14px 0; }
+  .pack-title { max-width: 53%; font-size: 13px; }
+  h1 { margin: 24px 0 16px; }
+  .ask-form, .state-answer { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .ask-form, .sources, .state:not(.state-answer) { padding: 14px; }
+  .question-input { font-size: 17px; }
+  .field-hint { display: none; }
+  .options { display: grid; grid-template-columns: 2fr 3fr; }
+  .option { display: grid; gap: 4px; }
+  select { width: 100%; max-width: none; }
+  .actions button, .example-button { width: 100%; }
+  .example-list { display: grid; }
+  .answer { padding-top: 0; }
+  .proof-text { font-size: 18px; padding-left: 12px; }
+}

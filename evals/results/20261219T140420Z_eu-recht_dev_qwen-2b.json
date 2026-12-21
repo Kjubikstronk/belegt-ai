@@ -1,0 +1,1711 @@
+{
+  "pack": "eu-recht",
+  "split": "dev",
+  "timestamp": "2026-12-19T14:04:20Z",
+  "git_commit": "0fe1ace",
+  "searcher": "pg-meaning",
+  "answerer": "ModelAnswerer(presence_penalty=0)",
+  "chat_model": "qwen-2b",
+  "embed_model": "qwen-embed",
+  "summary": {
+    "total_questions": 25,
+    "answerable": 20,
+    "unanswerable": 5,
+    "hit_at_1": {
+      "count": 16,
+      "total": 20,
+      "rate": 0.8
+    },
+    "hit_at_5": {
+      "count": 19,
+      "total": 20,
+      "rate": 0.95
+    },
+    "right_source": {
+      "count": 5,
+      "total": 20,
+      "rate": 0.25
+    },
+    "facts_in_answer": {
+      "count": 3,
+      "total": 20,
+      "rate": 0.15
+    },
+    "facts": {
+      "count": 3,
+      "total": 20,
+      "rate": 0.15
+    },
+    "correct_not_found": {
+      "count": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "wrong_not_found": {
+      "count": 14,
+      "total": 20,
+      "rate": 0.7
+    },
+    "median_seconds": 32.59564670000691,
+    "max_seconds": 153.15023840000504
+  },
+  "results": [
+    {
+      "id": "q01",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Unser Unternehmen sitzt in Österreich. Wie schnell müssen wir nach einem schweren Cyberangriff die erste Frühwarnung abgeben und an wen geht sie?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        }
+      ],
+      "must_contain": [
+        "24 Stunden",
+        "CSIRT"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 40.55419330000586,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:49:03Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2318,
+        "model_seconds": 40.3218,
+        "total_seconds": 40.5542,
+        "tokens_in": 2338,
+        "tokens_out": 150,
+        "tries": 2,
+        "refusals": [
+          "no_quote"
+        ]
+      }
+    },
+    {
+      "id": "q02",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Welche Behörde in Österreich ist nach dem NISG 2026 für die Cybersicherheit zuständig und welchem Ministerium ist sie zugeordnet?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 3a"
+        }
+      ],
+      "must_contain": [
+        "Bundesamt für Cybersicherheit",
+        "Inneres"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 3a"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 3b"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 4"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 4"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 4"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 31.34931440000946,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:49:34Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2533,
+        "model_seconds": 31.0957,
+        "total_seconds": 31.3493,
+        "tokens_in": 1861,
+        "tokens_out": 178,
+        "tries": 2,
+        "refusals": [
+          "no_quote",
+          "no_quote"
+        ]
+      }
+    },
+    {
+      "id": "q03",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Wir fallen als österreichischer Betrieb neu unter das NISG 2026. Wie lange haben wir Zeit, uns zu registrieren, und wie schnell müssen wir geänderte Kontaktdaten melden?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        }
+      ],
+      "must_contain": [
+        "drei Monaten",
+        "zwei Wochen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 27"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 51"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 51"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 32.59564670000691,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:50:07Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.296,
+        "model_seconds": 32.2994,
+        "total_seconds": 32.5956,
+        "tokens_in": 2339,
+        "tokens_out": 142,
+        "tries": 2,
+        "refusals": [
+          "no_quote",
+          "no_quote"
+        ]
+      }
+    },
+    {
+      "id": "q04",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Innerhalb welcher Frist müssen wir in Österreich nach Eintritt der Registrierungspflicht unsere umgesetzten Sicherheitsmaßnahmen strukturiert an die Behörde übermitteln?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 33"
+        }
+      ],
+      "must_contain": [
+        "zwölf Monaten",
+        "Selbstdeklaration"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 33"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 20.146241700000246,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:50:28Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.3138,
+        "model_seconds": 19.8322,
+        "total_seconds": 20.1462,
+        "tokens_in": 1144,
+        "tokens_out": 64,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q05",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Bis zu welchem Datum mussten die EU-Mitgliedstaaten die NIS-2-Richtlinie in nationales Recht umsetzen und ab wann sollten die Vorschriften gelten?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 41"
+        }
+      ],
+      "must_contain": [
+        "17. Oktober 2024",
+        "18. Oktober 2024"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 41"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 45"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 2"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 31"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 4"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 30.76857490000839,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:50:59Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2921,
+        "model_seconds": 30.4762,
+        "total_seconds": 30.7686,
+        "tokens_in": 1858,
+        "tokens_out": 165,
+        "tries": 2,
+        "refusals": [
+          "no_quote",
+          "no_quote"
+        ]
+      }
+    },
+    {
+      "id": "q06",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Welche Meldestufen und Fristen schreibt die NIS-2-Richtlinie den EU-Mitgliedstaaten für erhebliche Sicherheitsvorfälle vor?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        }
+      ],
+      "must_contain": [
+        "24 Stunden",
+        "72 Stunden",
+        "einen Monat"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 13"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die NIS-2-Richtlinie schreibt vor, dass Meldungen von erheblichen Sicherheitsvorfällen innerhalb von 72 Stunden nach Kenntnisnahme übermittelt werden müssen. Die Meldung muss eine erste Bewertung des Vorfalls enthalten, einschließlich des Schweregrads und der Auswirkungen, sowie gegebenenfalls die Kompromittierungsindikatoren. Die Meldung muss unverzüglich erfolgen.",
+      "citations": [
+        {
+          "passage_id": "nis2:art23:4.b",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 23",
+          "point": "Abs. 4 lit. b",
+          "page": null,
+          "quote": "(4) Die Mitgliedstaaten stellen sicher, dass die betreffenden Einrichtungen dem CSIRT oder gegebenenfalls der zuständigen Behörde für die Zwecke der Meldung nach Absatz 1 Folgendes übermitteln:\nb) unverzüglich, in jedem Fall aber innerhalb von 72 Stunden nach Kenntnisnahme des erheblichen Sicherheitsvorfalls, eine Meldung über den Sicherheitsvorfall, in der gegebenenfalls die unter Buchstabe a genannten Informationen aktualisiert werden und eine erste Bewertung des erheblichen Sicherheitsvorfalls, einschließlich seines Schweregrads und seiner Auswirkungen, sowie gegebenenfalls die Kompromittierungsindikatoren angegeben werden;"
+        }
+      ],
+      "seconds": 29.838740999999573,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:51:29Z",
+        "model": "qwen-2b",
+        "status": "answered",
+        "search_seconds": 0.2504,
+        "model_seconds": 29.5871,
+        "total_seconds": 29.8387,
+        "tokens_in": 1161,
+        "tokens_out": 242,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q07",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Welche Pflichten nennt die NIS-2-Richtlinie ausdrücklich für die Geschäftsführung eines Unternehmens im Bereich Cybersicherheit?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 20"
+        }
+      ],
+      "must_contain": [
+        "Leitungsorgane",
+        "Schulungen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 1"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 21"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 20"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 26.269126300001517,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:51:55Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2381,
+        "model_seconds": 26.0308,
+        "total_seconds": 26.2691,
+        "tokens_in": 1326,
+        "tokens_out": 136,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q08",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Wie hoch müssen laut NIS-2-Richtlinie die Höchstbeträge für Geldbußen bei wichtigen Einrichtungen mindestens sein?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        }
+      ],
+      "must_contain": [
+        "7 000 000 EUR",
+        "1,4 %"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 36.20610820000002,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:52:32Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2278,
+        "model_seconds": 35.9779,
+        "total_seconds": 36.2061,
+        "tokens_in": 2148,
+        "tokens_out": 196,
+        "tries": 2,
+        "refusals": [
+          "no_quote",
+          "no_quote"
+        ]
+      }
+    },
+    {
+      "id": "q09",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Bei uns wurden personenbezogene Kundendaten abgegriffen. Wie viel Zeit haben wir nach der DSGVO für die Meldung an die Aufsichtsbehörde?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        }
+      ],
+      "must_contain": [
+        "72 Stunden"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 15"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 34.85034750000341,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:53:07Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.3153,
+        "model_seconds": 34.5348,
+        "total_seconds": 34.8503,
+        "tokens_in": 2040,
+        "tokens_out": 180,
+        "tries": 2,
+        "refusals": [
+          "no_quote"
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "split": "dev",
+      "kind": "yes_no",
+      "question": "Müssen wir betroffene Kunden über ein Datenleck informieren, wenn die gestohlenen Daten durch technische Schutzmaßnahmen für Unbefugte unzugänglich waren?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 34"
+        }
+      ],
+      "must_contain": [
+        "nicht erforderlich",
+        "Verschlüsselung"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 34"
+        }
+      ],
+      "status": "answered",
+      "answer": "Nein, es ist nicht erforderlich, die betroffenen Kunden zu informieren, wenn der Verantwortliche geeignete technische und organisatorische Sicherheitsvorkehrungen getroffen hat, die die Daten für alle Unbefugten unzugänglich machen, etwa durch Verschlüsselung. In diesem Fall ist stattdessen eine öffentliche Bekanntmachung oder eine ähnliche Maßnahme zu erfolgen, durch die die betroffenen Personen vergleichbar wirksam informiert werden.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art34:3",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 34",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "a) der Verantwortliche hat geeignete technische und organisatorische Sicherheitsvorkehrungen getroffen und diese Vorkehrungen wurden auf die von der Verletzung betroffenen personenbezogenen Daten angewandt, insbesondere solche, durch die die personenbezogenen Daten für alle Personen, die nicht zum Zugang zu den personenbezogenen Daten befugt sind, unzugänglich gemacht werden, etwa durch Verschlüsselung;"
+        },
+        {
+          "passage_id": "dsgvo:art34:3",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 34",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "In diesem Fall hat stattdessen eine öffentliche Bekanntmachung oder eine ähnliche Maßnahme zu erfolgen, durch die die betroffenen Personen vergleichbar wirksam informiert werden"
+        }
+      ],
+      "seconds": 31.72908350000216,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:53:39Z",
+        "model": "qwen-2b",
+        "status": "answered",
+        "search_seconds": 0.245,
+        "model_seconds": 31.4828,
+        "total_seconds": 31.7291,
+        "tokens_in": 1174,
+        "tokens_out": 264,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q11",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Ein Kunde verlangt Auskunft über seine gespeicherten Daten. Wie schnell müssen wir laut DSGVO antworten und können wir die Frist verlängern?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 12"
+        }
+      ],
+      "must_contain": [
+        "eines Monats",
+        "zwei Monate"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 12"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 15"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 13"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 36"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 30"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 51.11154479999095,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:54:30Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2493,
+        "model_seconds": 50.862,
+        "total_seconds": 51.1115,
+        "tokens_in": 1262,
+        "tokens_out": 574,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q12",
+      "split": "dev",
+      "kind": "yes_no",
+      "question": "Müssen wir eine Datenschutzpanne nach der DSGVO der Behörde melden, wenn für die Rechte und Freiheiten der betroffenen Personen voraussichtlich keine Gefahr besteht?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        }
+      ],
+      "must_contain": [
+        "Risiko"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 18"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 22.687073200009763,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:54:53Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2899,
+        "model_seconds": 22.3969,
+        "total_seconds": 22.6871,
+        "tokens_in": 1218,
+        "tokens_out": 88,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q13",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Ab welchem Datum gelten die Pflichten der KI-Verordnung für eigenständige Hochrisiko-KI-Systeme aus Anhang III, etwa bei Personalauswahl oder Bonitätsprüfung?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 113"
+        }
+      ],
+      "must_contain": [
+        "2. Dezember 2027"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 111"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Anhang III"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Anhang III"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 82"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 7"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die Pflichten gelten für Hochrisiko-KI-Systeme, die in Bereichen wie Personalauswahl oder Bonitätsprüfung eingesetzt werden, ab dem 2. August 2030. Dies gilt, wenn die Systeme vor diesem Datum in Verkehr gebracht oder in Betrieb genommen wurden, aber danach in ihrer Konzeption erheblich verändert wurden. Die Behörden können auch innerhalb einer von ihnen vorgegebenen Frist, die sie vorgeben kann, den Akteuren auffordern, alle geeigneten Maßnahmen zu treffen, damit das KI-System zum Zeitpunkt des Inverkehrbringens oder der Inbetriebnahme dieses Risiko nicht mehr birgt.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art111:2",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 111",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "Unbeschadet der Anwendung des Artikels 5 gemäß Artikel 113 Absatz 3 Buchstabe a gilt diese Verordnung für Akteure von Hochrisiko-KI-Systemen — mit Ausnahme der in Absatz 1 des vorliegenden Artikels genannten Systeme —, die vor dem Beginn der Anwendung des Kapitels III gemäß Artikel 113 in Verkehr gebracht oder in Betrieb genommen wurden, nur dann, wenn diese Systeme danach in ihrer Konzeption erheblich verändert wurden. In jedem Fall treffen die Anbieter und Betreiber von Hochrisiko-KI-Systemen, die bestimmungsgemäß von Behörden verwendet werden sollen, die erforderlichen Maßnahmen zur Erfüllung der in dieser Verordnung festgelegten Anforderungen und Pflichten bis zum 2. August 2030"
+        },
+        {
+          "passage_id": "ki-vo:anhang-iii:4",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Anhang III",
+          "point": "Nr. 4",
+          "page": null,
+          "quote": "Als Hochrisiko-KI-Systeme gemäß Artikel 6 Absatz 2 gelten die in folgenden Bereichen aufgeführten KI-Systeme:\n4. Beschäftigung, Personalmanagement und Zugang zur Selbstständigkeit\na) KI-Systeme, die bestimmungsgemäß für die Einstellung oder Auswahl natürlicher Personen verwendet werden sollen, insbesondere um gezielte Stellenanzeigen zu schalten, Bewerbungen zu sichten oder zu filtern und Bewerber zu bewerten;"
+        },
+        {
+          "passage_id": "ki-vo:anhang-iii:5.b",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Anhang III",
+          "point": "Nr. 5 lit. b",
+          "page": null,
+          "quote": "Als Hochrisiko-KI-Systeme gemäß Artikel 6 Absatz 2 gelten die in folgenden Bereichen aufgeführten KI-Systeme:\n5. Zugänglichkeit und Inanspruchnahme grundlegender privater und grundlegender öffentlicher Dienste und Leistungen:\nb) KI-Systeme, die bestimmungsgemäß für die Kreditwürdigkeitsprüfung und Bonitätsbewertung natürlicher Personen verwendet werden sollen, mit Ausnahme von KI-Systemen, die zur Aufdeckung von Finanzbetrug verwendet werden;"
+        },
+        {
+          "passage_id": "ki-vo:art82:1",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 82",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Stellt die Marktüberwachungsbehörde eines Mitgliedstaats — nach einer Konsultation der in Artikel 77 Absatz 1 genannten betreffenden nationalen Behörde — nach der gemäß Artikel 79 durchgeführten Prüfung fest, dass ein Hochrisiko-KI-System zwar dieser Verordnung entspricht, aber dennoch ein Risiko für die Gesundheit oder Sicherheit von Personen, für die Grundrechte oder für andere Aspekte des Schutzes öffentlicher Interessen darstellt, so fordert sie unverzüglich den betreffenden Akteur auf, alle geeigneten Maßnahmen zu treffen, damit das betreffende KI-System zum Zeitpunkt des Inverkehrbringens oder der Inbetriebnahme dieses Risiko nicht mehr birgt, und zwar innerhalb einer Frist, die sie vorgeben kann"
+        },
+        {
+          "passage_id": "ki-vo:art7:1",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 7",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Die Kommission ist befugt, gemäß Artikel 97 delegierte Rechtsakte zur Änderung von Anhang III durch Hinzufügung oder Änderung von Anwendungsfällen für Hochrisiko-KI-Systeme zu erlassen, die beide der folgenden Bedingungen erfüllen:\na) Die KI-Systeme sollen in einem der in Anhang III aufgeführten Bereiche eingesetzt werden;\nb) die KI-Systeme bergen ein Risiko der Schädigung in Bezug auf die Gesundheit und Sicherheit oder haben nachteilige Auswirkungen auf die Grundrechte und dieses Risiko gleicht dem Risiko der Schädigung oder den nachteiligen Auswirkungen, das bzw. die von den in Anhang III bereits genannten Hochrisiko-KI-Systemen ausgeht bzw. ausgehen, oder übersteigt diese"
+        }
+      ],
+      "seconds": 70.99195830000099,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:56:05Z",
+        "model": "qwen-2b",
+        "status": "answered",
+        "search_seconds": 0.2964,
+        "model_seconds": 70.6878,
+        "total_seconds": 70.992,
+        "tokens_in": 1390,
+        "tokens_out": 918,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q14",
+      "split": "dev",
+      "kind": "yes_no",
+      "question": "Dürfen wir im Büro eine KI-Software einsetzen, die die Gefühle und Stimmung unserer Beschäftigten am Arbeitsplatz auswertet?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 5"
+        }
+      ],
+      "must_contain": [
+        "verboten",
+        "Emotionen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 5"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 75a"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 3"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 5"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 24.388870199996745,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:56:29Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2478,
+        "model_seconds": 24.1409,
+        "total_seconds": 24.3889,
+        "tokens_in": 1268,
+        "tokens_out": 103,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q15",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Wie lange müssen wir als Betreiber die automatisch erzeugten Protokolle eines Hochrisiko-KI-Systems mindestens aufbewahren?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        }
+      ],
+      "must_contain": [
+        "sechs Monaten"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 16"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 18"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 12"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 38.06803859998763,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:57:08Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2238,
+        "model_seconds": 37.8439,
+        "total_seconds": 38.068,
+        "tokens_in": 2557,
+        "tokens_out": 197,
+        "tries": 2,
+        "refusals": [
+          "no_quote"
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Wie hoch ist die maximale Geldstrafe nach der KI-Verordnung, wenn ein Unternehmen gegen das Verbot unzulässiger KI-Praktiken verstößt?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 99"
+        }
+      ],
+      "must_contain": [
+        "35 000 000 EUR",
+        "7 %"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 99"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 100"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 100"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 99"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 101"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 33.60261349999928,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:57:42Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2739,
+        "model_seconds": 33.3284,
+        "total_seconds": 33.6026,
+        "tokens_in": 2025,
+        "tokens_out": 181,
+        "tries": 2,
+        "refusals": [
+          "no_quote",
+          "no_quote"
+        ]
+      }
+    },
+    {
+      "id": "q17",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Welche Arten von Meldungen muss ein Finanzunternehmen nach DORA bei einem schwerwiegenden IT-Vorfall an die Aufsichtsbehörde übermitteln?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        }
+      ],
+      "must_contain": [
+        "Erstmeldung",
+        "Zwischenmeldung",
+        "Abschlussmeldung"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 11"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        }
+      ],
+      "status": "answered",
+      "answer": "Ein Finanzunternehmen muss die Erstmeldung sowie alle Meldungen nach Absatz 4 (die schwerwiegenden IKT-bezogenen Vorfälle) an die zuständige Behörde übermitteln. Zudem müssen bei Nicht-Kleinstunternehmen die geschätzten aggregierten jährlichen Kosten und Verluste gemeldet werden. Zusätzlich können die Mitgliedstaaten festlegen, dass die Meldung auch an CSIRTs oder andere zuständige Behörden erfolgen muss.",
+      "citations": [
+        {
+          "passage_id": "dora:art19:1.u4-5",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 19",
+          "point": "Abs. 1 UAbs. 4–5",
+          "page": null,
+          "quote": "Für die Zwecke von Unterabsatz 1 erstellen Finanzunternehmen nach Erfassung und Analyse aller relevanten Informationen unter Verwendung der in Artikel 20 genannten Vorlage die Erstmeldung und die Meldungen nach Absatz 4 und übermitteln diese der zuständigen Behörde"
+        },
+        {
+          "passage_id": "dora:art19:1.u1-3",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 19",
+          "point": "Abs. 1 UAbs. 1–3",
+          "page": null,
+          "quote": "Finanzunternehmen melden der nach Artikel 46 jeweils zuständigen Behörde gemäß Absatz 4 schwerwiegende IKT-bezogene Vorfälle"
+        },
+        {
+          "passage_id": "dora:art11:10",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 11",
+          "point": "Abs. 10",
+          "page": null,
+          "quote": "Finanzunternehmen, bei denen es sich nicht um Kleinstunternehmen handelt, melden den zuständigen Behörden auf Anfrage die geschätzten aggregierten jährlichen Kosten und Verluste, die durch schwerwiegende IKT-bezogene Vorfälle verursacht wurden"
+        },
+        {
+          "passage_id": "dora:art19:1.u6",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 19",
+          "point": "Abs. 1 UAbs. 6",
+          "page": null,
+          "quote": "Unbeschadet der Meldung gemäß Unterabsatz 1 durch das Finanzunternehmen an die jeweils zuständige Behörde können die Mitgliedstaaten zusätzlich festlegen, dass einige oder alle Finanzunternehmen die Erstmeldung und jede Meldung nach Absatz 4 auch den gemäß der Richtlinie (EU) 2022/2555 benannten oder eingerichteten zuständigen Behörden oder Computer-Notfallteams (computer security incident response teams — CSIRT) unter Verwendung der in Artikel 20 genannten Vorlage zur Verfügung stellen müssen"
+        }
+      ],
+      "seconds": 43.05154070000572,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:58:25Z",
+        "model": "qwen-2b",
+        "status": "answered",
+        "search_seconds": 0.3175,
+        "model_seconds": 42.7318,
+        "total_seconds": 43.0515,
+        "tokens_in": 1236,
+        "tokens_out": 445,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q18",
+      "split": "dev",
+      "kind": "scope",
+      "question": "Wir sind eine Bank – wie regelt DORA das Verhältnis zur NIS-2-Richtlinie für Finanzunternehmen?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 1"
+        }
+      ],
+      "must_contain": [
+        "sektorspezifischer Rechtsakt",
+        "2022/2555"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 1"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 5"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 42"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 28"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 2"
+        }
+      ],
+      "status": "answered",
+      "answer": "DORA definiert Unternehmen, die als wesentliche oder wichtige Unternehmen nach den nationalen Vorschriften der Richtlinie (EU) 2022/2555 ermittelt wurden, als Finanzunternehmen. Für diese Finanzunternehmen gilt DORA als sektorspezifischer Rechtsakt der Union gemäß Artikel 4 der genannten Richtlinie.",
+      "citations": [
+        {
+          "passage_id": "dora:art2:2",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 2",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "Für die Zwecke dieser Verordnung werden die in Absatz 1 Buchstaben a bis t genannten Unternehmen zusammen als „Finanzunternehmen“ bezeichnet"
+        },
+        {
+          "passage_id": "dora:art1:2",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 1",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "In Bezug auf Finanzunternehmen, die gemäß den nationalen Vorschriften zur Umsetzung von Artikel 3 der Richtlinie (EU) 2022/2555 als wesentliche oder wichtige Unternehmen ermittelt wurden, gilt diese Verordnung für die Zwecke von Artikel 4 der genannten Richtlinie als sektorspezifischer Rechtsakt der Union"
+        }
+      ],
+      "seconds": 24.810831099995994,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:58:50Z",
+        "model": "qwen-2b",
+        "status": "answered",
+        "search_seconds": 0.2246,
+        "model_seconds": 24.5855,
+        "total_seconds": 24.8108,
+        "tokens_in": 881,
+        "tokens_out": 228,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q19",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Wie oft müssen Finanzunternehmen laut DORA bedrohungsorientierte Penetrationstests (TLPT) durchführen lassen?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        }
+      ],
+      "must_contain": [
+        "alle drei Jahre"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 3"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 27"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 27"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 45.41793510000571,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:59:36Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2018,
+        "model_seconds": 45.2148,
+        "total_seconds": 45.4179,
+        "tokens_in": 2589,
+        "tokens_out": 358,
+        "tries": 2,
+        "refusals": [
+          "bad_quote"
+        ]
+      }
+    },
+    {
+      "id": "q20",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Ab welchem Stichtag gilt die DORA-Verordnung unmittelbar in der EU?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 64"
+        }
+      ],
+      "must_contain": [
+        "17. Januar 2025"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 64"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 53"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 99"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 2"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 2"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die DORA-Verordnung gilt ab dem 17. Januar 2025. Sie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.",
+      "citations": [
+        {
+          "passage_id": "dora:art64",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 64",
+          "point": "",
+          "page": null,
+          "quote": "Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft"
+        },
+        {
+          "passage_id": "dora:art64",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 64",
+          "point": "",
+          "page": null,
+          "quote": "Sie gilt ab dem 17. Januar 2025"
+        }
+      ],
+      "seconds": 19.35466469998937,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:59:55Z",
+        "model": "qwen-2b",
+        "status": "answered",
+        "search_seconds": 0.1966,
+        "model_seconds": 19.1575,
+        "total_seconds": 19.3547,
+        "tokens_in": 770,
+        "tokens_out": 147,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q21",
+      "split": "dev",
+      "kind": "not_found",
+      "question": "Wie viele Stunden genau hat eine Bank laut DORA Zeit, um die Erstmeldung eines schwerwiegenden IT-Vorfalls abzugeben?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 153.15023840000504,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": true,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:02:29Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2279,
+        "model_seconds": 152.9219,
+        "total_seconds": 153.1502,
+        "tokens_in": 2881,
+        "tokens_out": 2048,
+        "tries": 2,
+        "refusals": [
+          "invalid_json",
+          "invalid_json"
+        ]
+      }
+    },
+    {
+      "id": "q22",
+      "split": "dev",
+      "kind": "not_found",
+      "question": "Wie hoch ist die staatliche Registrierungsgebühr bei der Anmeldung unseres Unternehmens beim Bundesamt für Cybersicherheit nach dem NISG 2026?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 45"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 6"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 20"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 17"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 33.97713799998746,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": true,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:03:03Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.4163,
+        "model_seconds": 33.5602,
+        "total_seconds": 33.9771,
+        "tokens_in": 1318,
+        "tokens_out": 163,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q23",
+      "split": "dev",
+      "kind": "not_found",
+      "question": "Wie viele Jahre müssen wir Kundenrechnungen laut DSGVO aus steuerrechtlichen Gründen aufbewahren?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 42"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 56"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 18"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 42"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 5"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 33.34192459999758,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": true,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:03:37Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.3215,
+        "model_seconds": 33.02,
+        "total_seconds": 33.3419,
+        "tokens_in": 1066,
+        "tokens_out": 233,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q24",
+      "split": "dev",
+      "kind": "not_found",
+      "question": "Welche konkrete Schlüssellänge für AES-Verschlüsselung schreiben NIS 2 oder das NISG 2026 verbindlich vor?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 24"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 29"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 21"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 18"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 25"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 17.059814200008987,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": true,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:03:54Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2595,
+        "model_seconds": 16.7998,
+        "total_seconds": 17.0598,
+        "tokens_in": 1049,
+        "tokens_out": 37,
+        "tries": 1,
+        "refusals": []
+      }
+    },
+    {
+      "id": "q25",
+      "split": "dev",
+      "kind": "not_found",
+      "question": "Wie hoch ist die Gebühr einer notifizierten Stelle für die Konformitätsbewertung eines Hochrisiko-KI-Systems laut KI-Verordnung?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 75"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 31"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Anhang XIV"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 43"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 25.510156499993172,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": true,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:04:20Z",
+        "model": "qwen-2b",
+        "status": "not_found",
+        "search_seconds": 0.2994,
+        "model_seconds": 25.2104,
+        "total_seconds": 25.5102,
+        "tokens_in": 1279,
+        "tokens_out": 97,
+        "tries": 1,
+        "refusals": []
+      }
+    }
+  ]
+}

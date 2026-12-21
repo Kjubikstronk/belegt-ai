@@ -1,0 +1,515 @@
+{
+  "pack": "eu-recht",
+  "split": "dev",
+  "questions_file": "multi_law.jsonl",
+  "timestamp": "2026-12-19T12:57:06Z",
+  "git_commit": "e49315b",
+  "searcher": "pg-meaning",
+  "answerer": "SearchAgent, up to 4 searches",
+  "chat_model": "qwen-4b",
+  "embed_model": "bge-m3",
+  "summary": {
+    "total_questions": 5,
+    "answerable": 5,
+    "unanswerable": 0,
+    "hit_at_1": {
+      "count": 3,
+      "total": 5,
+      "rate": 0.6
+    },
+    "hit_at_5": {
+      "count": 1,
+      "total": 5,
+      "rate": 0.2
+    },
+    "right_source": {
+      "count": 3,
+      "total": 5,
+      "rate": 0.6
+    },
+    "facts_in_answer": {
+      "count": 2,
+      "total": 5,
+      "rate": 0.4
+    },
+    "facts": {
+      "count": 3,
+      "total": 5,
+      "rate": 0.6
+    },
+    "correct_not_found": {
+      "count": 0,
+      "total": 0,
+      "rate": 0.0
+    },
+    "wrong_not_found": {
+      "count": 0,
+      "total": 5,
+      "rate": 0.0
+    },
+    "median_seconds": 7.578937300000689,
+    "max_seconds": 11.116046000000097
+  },
+  "results": [
+    {
+      "id": "m01",
+      "split": "dev",
+      "kind": "multi_law",
+      "question": "Wir sind eine Bank in der EU und hatten einen schweren Cyberangriff, bei dem auch Kundendaten abgeflossen sind. Welche Berichte müssen wir nach DORA einreichen, und innerhalb welcher Frist melden wir die Datenpanne nach der DSGVO?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        }
+      ],
+      "must_contain": [
+        "Erstmeldung",
+        "Zwischenmeldung",
+        "72 Stunden",
+        "Aufsichtsbehörde"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 13"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        }
+      ],
+      "status": "answered",
+      "answer": "Nach DORA müssen Finanzunternehmen innerhalb der in Artikel 20 Absatz 1 Buchstabe a Ziffer ii festzulegenden Fristen eine Erstmeldung, ggf. Zwischenmeldungen bei Statusänderungen und eine Abschlussmeldung nach abgeschlossener Ursachenanalyse einreichen. Die Meldung einer Verletzung des Schutzes personenbezogener Daten an die Aufsichtsbehörde gemäß der DSGVO muss unverzüglich und möglichst binnen 72 Stunden erfolgen.",
+      "citations": [
+        {
+          "passage_id": "dora:art19:4",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 19",
+          "point": "Abs. 4",
+          "page": null,
+          "quote": "(4) Finanzunternehmen legen innerhalb der in Artikel 20 Absatz 1 Buchstabe a Ziffer ii festzulegenden Fristen der jeweils zuständigen Behörde Folgendes vor:\na) eine Erstmeldung;\nb) nach der Erstmeldung gemäß Buchstabe a eine Zwischenmeldung, sobald sich der Status des ursprünglichen Vorfalls erheblich geändert hat oder sich die Handhabung des schwerwiegenden IKT-bezogenen Vorfalls auf der Grundlage neuer verfügbarer Informationen geändert hat, gegebenenfalls gefolgt von aktualisierten Meldungen, wann immer eine entsprechende Statusaktualisierung vorliegt, sowie auf ausdrücklichen Antrag der zuständigen Behörde;\nc) eine Abschlussmeldung, wenn die Ursachenanalyse abgeschlossen ist — unabhängig davon, ob bereits Minderungsmaßnahmen getroffen wurden oder nicht — und sich die tatsächlichen Auswirkungen beziffern lassen und Schätzungen ersetzen"
+        },
+        {
+          "passage_id": "dora:art19:1.u1-3",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 19",
+          "point": "Abs. 1 UAbs. 1–3",
+          "page": null,
+          "quote": "(1) Finanzunternehmen melden der nach Artikel 46 jeweils zuständigen Behörde gemäß Absatz 4 schwerwiegende IKT-bezogene Vorfälle.\nUnterliegt ein Finanzunternehmen der Aufsicht mehr als einer nach Artikel 46 zuständigen nationalen Behörde, so benennen die Mitgliedstaaten eine einzige zuständige Behörde als einschlägige zuständige Behörde, die für die Wahrnehmung der im vorliegenden Artikel aufgeführten Funktionen und Aufgaben verantwortlich ist.\nKreditinstitute, die gemäß Artikel 6 Absatz 4 der Verordnung (EU) Nr. 1024/2013 als bedeutend eingestuft wurden, melden schwerwiegende IKT-bezogene Vorfälle der gemäß Artikel 4 der Richtlinie 2013/36/EU benannten jeweils zuständigen nationalen Behörde, die diese Meldung unverzüglich an die EZB weiterleitet"
+        },
+        {
+          "passage_id": "dsgvo:art33:1",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 33",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Im Falle einer Verletzung des Schutzes personenbezogener Daten meldet der Verantwortliche unverzüglich und möglichst binnen 72 Stunden, nachdem ihm die Verletzung bekannt wurde, diese der gemäß Artikel 55 zuständigen Aufsichtsbehörde, es sei denn, dass die Verletzung des Schutzes personenbezogener Daten voraussichtlich nicht zu einem Risiko für die Rechte und Freiheiten natürlicher Personen führt. Erfolgt die Meldung an die Aufsichtsbehörde nicht binnen 72 Stunden, so ist ihr eine Begründung für die Verzögerung beizufügen"
+        }
+      ],
+      "seconds": 11.116046000000097,
+      "hit_at_1": true,
+      "hit_at_5": false,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T12:56:35Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.1288,
+        "model_seconds": 10.9828,
+        "total_seconds": 11.116,
+        "tokens_in": 2815,
+        "tokens_out": 736,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    },
+    {
+      "id": "m02",
+      "split": "dev",
+      "kind": "multi_law",
+      "question": "Bei einem österreichischen Energieunternehmen kam es zu einem erheblichen Cybervorfall mit Abfluss personenbezogener Daten. Wie schnell muss die erste Vorwarnung nach dem NISG 2026 rausgehen und an wen, und wie viel Zeit lässt die DSGVO für die Meldung?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        }
+      ],
+      "must_contain": [
+        "24 Stunden",
+        "CSIRT",
+        "72 Stunden",
+        "Aufsichtsbehörde"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        }
+      ],
+      "status": "answered",
+      "answer": "Nach dem NISG 2026 muss das österreichische Energieunternehmen die erste Frühwarnung unverzüglich und spätestens innerhalb von 24 Stunden nach Kenntnisnahme des Vorfalls an das CSIRT übermitteln. Die DSGVO lässt den Verantwortlichen für die Meldung der Aufsichtsbehörde unverzüglich und möglichst binnen 72 Stunden, sofern kein Risiko für die Rechte der Personen besteht.",
+      "citations": [
+        {
+          "passage_id": "nisg:par34:2.1",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 34",
+          "point": "Abs. 2 Z 1",
+          "page": null,
+          "quote": "(2) Für die Zwecke der Meldung gemäß Abs. 1 haben die betroffenen Einrichtungen dem CSIRT Folgendes zu übermitteln:\n1. unverzüglich, in jedem Fall aber innerhalb von 24 Stunden nach Kenntnisnahme des erheblichen Cybersicherheitsvorfalls, eine Frühwarnung, in der gegebenenfalls angegeben wird, ob der Verdacht besteht, dass der erhebliche Cybersicherheitsvorfall auf rechtswidrige und schuldhafte Handlungen zurückzuführen ist oder grenzüberschreitende Auswirkungen haben könnte;"
+        },
+        {
+          "passage_id": "dsgvo:art33:1",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 33",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Im Falle einer Verletzung des Schutzes personenbezogener Daten meldet der Verantwortliche unverzüglich und möglichst binnen 72 Stunden, nachdem ihm die Verletzung bekannt wurde, diese der gemäß Artikel 55 zuständigen Aufsichtsbehörde, es sei denn, dass die Verletzung des Schutzes personenbezogener Daten voraussichtlich nicht zu einem Risiko für die Rechte und Freiheiten natürlicher Personen führt. Erfolgt die Meldung an die Aufsichtsbehörde nicht binnen 72 Stunden, so ist ihr eine Begründung für die Verzögerung beizufügen"
+        }
+      ],
+      "seconds": 7.527996200000416,
+      "hit_at_1": true,
+      "hit_at_5": false,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T12:56:42Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.1945,
+        "model_seconds": 7.3311,
+        "total_seconds": 7.528,
+        "tokens_in": 2827,
+        "tokens_out": 448,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    },
+    {
+      "id": "m03",
+      "split": "dev",
+      "kind": "multi_law",
+      "question": "Ein Kreditinstitut will ein Hochrisiko-KI-System einsetzen, das voraussichtlich ein hohes Risiko für Personen birgt. Welche Prüfung vor dem Start schreibt die DSGVO vor, und wie lässt sich diese nach der KI-Verordnung mit der dort verlangten Bewertung verknüpfen?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 35"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 27"
+        }
+      ],
+      "must_contain": [
+        "Datenschutz-Folgenabschätzung",
+        "Grundrechte-Folgenabschätzung",
+        "vorab"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 16"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 82"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 27"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 27"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 27"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die DSGVO schreibt vor, dass der Verantwortliche (hier das Kreditinstitut) bei einem hohen Risiko eine Datenschutz-Folgenabschätzung durchführen und diese Aufsichtsbehörde konsultieren muss. Die KI-Verordnung verknüpft dies damit, dass die Betreiber Hochrisiko-KI-Systemen gegebenenfalls Informationen nutzen, um ihrer Pflicht zur Durchführung einer solchen Datenschutz-Folgenabschätzung nachzukommen. Zudem können Betreiber sich auf zuvor durchgeführte Folgenabschätzungen stützen.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art36:1",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 36",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Der Verantwortliche konsultiert vor der Verarbeitung die Aufsichtsbehörde, wenn aus einer Datenschutz-Folgenabschätzung gemäß Artikel 35 hervorgeht, dass die Verarbeitung ein hohes Risiko zur Folge hätte, sofern der Verantwortliche keine Maßnahmen zur Eindämmung des Risikos trifft"
+        },
+        {
+          "passage_id": "ki-vo:art26:9",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 26",
+          "point": "Abs. 9",
+          "page": null,
+          "quote": "(9) Die Betreiber von Hochrisiko-KI-Systemen verwenden gegebenenfalls die gemäß Artikel 13 der vorliegenden Verordnung bereitgestellten Informationen, um ihrer Pflicht zur Durchführung einer Datenschutz-Folgenabschätzung gemäß Artikel 35 der Verordnung (EU) 2016/679 oder Artikel 27 der Richtlinie (EU) 2016/680 nachzukommen"
+        },
+        {
+          "passage_id": "ki-vo:art27:2",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 27",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Die in Absatz 1 festgelegte Pflicht gilt für die erste Verwendung eines Hochrisiko-KI-Systems. Der Betreiber kann sich in ähnlichen Fällen auf zuvor durchgeführte Grundrechte-Folgenabschätzungen oder bereits vorhandene Folgenabschätzungen, die vom Anbieter durchgeführt wurden, stützen"
+        }
+      ],
+      "seconds": 7.578937300000689,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T12:56:50Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.1457,
+        "model_seconds": 7.4325,
+        "total_seconds": 7.5789,
+        "tokens_in": 2796,
+        "tokens_out": 484,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    },
+    {
+      "id": "m04",
+      "split": "dev",
+      "kind": "multi_law",
+      "question": "Wir sind eine österreichische Bank mit einem kritischen Cloud-Anbieter aus den USA. Welches Gesetz geht für uns dem NISG 2026 vor, und welche Pflicht hat der ausländische Anbieter nach DORA, wenn er als kritisch eingestuft wird?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 24"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 31"
+        }
+      ],
+      "must_contain": [
+        "2022/2554",
+        "zwölf Monaten",
+        "Tochterunternehmen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 29"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 1"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 31"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 36"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 33"
+        }
+      ],
+      "status": "answered",
+      "answer": "Für die Bank gilt primär DORA, da sie eine Verordnung der EU ist und Österreich Mitgliedstaat. Der Cloud-Anbieter aus den USA muss als kritischer IKT-Drittdienstleister innerhalb von zwölf Monaten nach der Einstufung ein Tochterunternehmen in der Union gründen.",
+      "citations": [
+        {
+          "passage_id": "dora:art29:2.u1-2",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 29",
+          "point": "Abs. 2 UAbs. 1–2",
+          "page": null,
+          "quote": "(2) Ist in der vertraglichen Vereinbarung über die Nutzung von IKT-Dienstleistungen zur Unterstützung kritischer oder wichtiger Funktionen die Möglichkeit vorgesehen, dass ein IKT-Drittdienstleister IKT-Dienstleistungen zur Unterstützung einer kritischen oder wichtigen Funktion per Unterauftrag an andere IKT-Drittdienstleister vergibt, wägen Finanzunternehmen die Vorteile und Risiken ab, die im Zusammenhang mit einer solchen Unterauftragsvergabe entstehen können, insbesondere sofern der IKT-Unterauftragnehmer in einem Drittland niedergelassen ist"
+        },
+        {
+          "passage_id": "dora:art29:2.u1-2",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 29",
+          "point": "Abs. 2 UAbs. 1–2",
+          "page": null,
+          "quote": "Betreffen vertragliche Vereinbarungen IKT-Dienstleistungen zur Unterstützung kritischer oder wichtiger Funktionen, berücksichtigen die Finanzunternehmen gebührend die Bestimmungen des Insolvenzrechts, die im Falle der Insolvenz des IKT-Drittdienstleisters anwendbar wären, sowie jede Einschränkung, die sich im Zusammenhang mit der dringenden Wiederherstellung der Daten des Finanzunternehmens ergeben könnte"
+        },
+        {
+          "passage_id": "dora:art31:12",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 31",
+          "point": "Abs. 12",
+          "page": null,
+          "quote": "(12) Finanzunternehmen dürfen nur dann die Dienstleistungen eines IKT-Drittdienstleisters mit Sitz in einem Drittland in Anspruch nehmen, der gemäß Absatz 1 Buchstabe a als kritisch eingestuft worden ist, wenn er innerhalb von zwölf Monaten nach der Einstufung ein Tochterunternehmen in der Union gegründet hat"
+        }
+      ],
+      "seconds": 7.95528749999994,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T12:56:58Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.1417,
+        "model_seconds": 7.8102,
+        "total_seconds": 7.9553,
+        "tokens_in": 3147,
+        "tokens_out": 502,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    },
+    {
+      "id": "m05",
+      "split": "dev",
+      "kind": "multi_law",
+      "question": "Wie hoch sind die maximalen Geldbußen gegen wesentliche Einrichtungen nach der NIS-2-Richtlinie im Vergleich zur höchsten Bußgeldstufe der KI-Verordnung bei verbotenen Praktiken?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 99"
+        }
+      ],
+      "must_contain": [
+        "10 000 000 EUR",
+        "2 %",
+        "35 000 000 EUR",
+        "7 %"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 100"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 99"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 100"
+        }
+      ],
+      "status": "answered",
+      "answer": "Nach der NIS-2-Richtlinie betragen die maximalen Geldbußen gegen wesentliche Einrichtungen mindestens 10 000 000 EUR oder 2 % des weltweiten Umsatzes. Die KI-Verordnung sieht bei Verstoß gegen verbotene Praktiken Bußgelder von bis zu 35 000 000 EUR oder 7 % des weltweiten Umsatzes vor.",
+      "citations": [
+        {
+          "passage_id": "nis2:art34:4",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 34",
+          "point": "Abs. 4",
+          "page": null,
+          "quote": "(4) Die Mitgliedstaaten stellen sicher, dass gegen wesentliche Einrichtungen, die gegen Artikel 21 oder 23 verstoßen, im Einklang mit den Absätzen 2 und 3 des vorliegenden Artikels Geldbußen mit einem Höchstbetrag von mindestens 10 000 000 EUR oder mit einem Höchstbetrag von mindestens 2 % des gesamten weltweiten im vorangegangenen Geschäftsjahr getätigten Umsatzes des Unternehmens, dem die wesentliche Einrichtung angehört, verhängt werden, je nachdem, welcher Betrag höher ist"
+        },
+        {
+          "passage_id": "ki-vo:art99:3",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 99",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "(3) Bei Missachtung des Verbots der in Artikel 5 genannten KI-Praktiken werden Geldbußen von bis zu 35 000 000 EUR oder — im Falle von Unternehmen — von bis zu 7 % des gesamten weltweiten Jahresumsatzes des vorangegangenen Geschäftsjahres verhängt, je nachdem, welcher Betrag höher ist"
+        }
+      ],
+      "seconds": 7.315774599999713,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T12:57:06Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.1661,
+        "model_seconds": 7.1475,
+        "total_seconds": 7.3158,
+        "tokens_in": 2936,
+        "tokens_out": 436,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    }
+  ]
+}

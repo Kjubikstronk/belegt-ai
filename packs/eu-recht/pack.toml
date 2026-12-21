@@ -1,0 +1,67 @@
+title = "EU-Recht für IT: NIS 2, DSGVO, KI-Verordnung, DORA"
+language = "de"
+disclaimer = "Keine Rechtsberatung. Verbindlich ist nur die Fassung im Amtsblatt der EU bzw. im Bundesgesetzblatt. Quelle der EU-Texte: EUR-Lex, © Europäische Union. Quelle des NISG: RIS."
+# Shown on the page as questions to tap. Not taken from evals/: those must stay unseen.
+examples = [
+    "Wann muss ich einen Sicherheitsvorfall melden?",
+    "Welche KI-Praktiken sind verboten?",
+    "Was muss eine Bank bei Cloud-Anbietern vertraglich regeln?",
+]
+
+# The consolidated versions, not the originals: the AI Act was amended in July 2026, and the
+# original still has the old dates. "version" is the day the text is from.
+
+[[documents]]
+id = "nis2"
+title = "NIS-2-Richtlinie (EU) 2022/2555"
+publisher = "Europäische Union"
+url = "http://publications.europa.eu/resource/celex/02022L2555-20221227"
+web_url = "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02022L2555-20221227"
+version = "2022-12-27"
+splitter = "eurlex"
+republish = true
+groups = ["everyone"]
+
+[[documents]]
+id = "nisg"
+title = "NISG 2026 (Österreich), BGBl. I Nr. 94/2025"
+publisher = "Republik Österreich"
+url = "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=20013065"
+web_url = "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013065"
+version = "2026-10-01"
+splitter = "ris"
+republish = true
+groups = ["everyone"]
+
+[[documents]]
+id = "dsgvo"
+title = "Datenschutz-Grundverordnung (EU) 2016/679"
+publisher = "Europäische Union"
+url = "http://publications.europa.eu/resource/celex/02016R0679-20160504"
+web_url = "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02016R0679-20160504"
+version = "2016-05-04"
+splitter = "eurlex"
+republish = true
+groups = ["everyone"]
+
+[[documents]]
+id = "ki-vo"
+title = "KI-Verordnung (EU) 2024/1689"
+publisher = "Europäische Union"
+url = "http://publications.europa.eu/resource/celex/02024R1689-20260727"
+web_url = "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"
+version = "2026-07-27"
+splitter = "eurlex"
+republish = true
+groups = ["everyone"]
+
+[[documents]]
+id = "dora"
+title = "DORA, Verordnung (EU) 2022/2554"
+publisher = "Europäische Union"
+url = "http://publications.europa.eu/resource/celex/02022R2554-20221227"
+web_url = "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02022R2554-20221227"
+version = "2022-12-27"
+splitter = "eurlex"
+republish = true
+groups = ["everyone"]

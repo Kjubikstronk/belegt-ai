@@ -1,0 +1,512 @@
+{
+  "pack": "eu-recht",
+  "split": "test",
+  "questions_file": "multi_law.jsonl",
+  "timestamp": "2026-12-19T13:06:33Z",
+  "git_commit": "2483fae",
+  "searcher": "pg-meaning",
+  "answerer": "SearchAgent, up to 4 searches",
+  "chat_model": "qwen-4b",
+  "embed_model": "bge-m3",
+  "summary": {
+    "total_questions": 5,
+    "answerable": 5,
+    "unanswerable": 0,
+    "hit_at_1": {
+      "count": 2,
+      "total": 5,
+      "rate": 0.4
+    },
+    "hit_at_5": {
+      "count": 1,
+      "total": 5,
+      "rate": 0.2
+    },
+    "right_source": {
+      "count": 3,
+      "total": 5,
+      "rate": 0.6
+    },
+    "facts_in_answer": {
+      "count": 0,
+      "total": 5,
+      "rate": 0.0
+    },
+    "facts": {
+      "count": 2,
+      "total": 5,
+      "rate": 0.4
+    },
+    "correct_not_found": {
+      "count": 0,
+      "total": 0,
+      "rate": 0.0
+    },
+    "wrong_not_found": {
+      "count": 0,
+      "total": 5,
+      "rate": 0.0
+    },
+    "median_seconds": 7.412184300000263,
+    "max_seconds": 8.079349300000104
+  },
+  "results": [
+    {
+      "id": "m06",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Ein österreichisches Unternehmen wurde wegen einer schweren Datenschutzverletzung bereits nach der DSGVO bestraft. Wie hoch ist dort der oberste Bußgeldrahmen, und darf Österreich für dasselbe Verhalten noch einmal nach dem NISG 2026 strafen?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 83"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 44"
+        }
+      ],
+      "must_contain": [
+        "20 000 000 EUR",
+        "4 %",
+        "keine Geldstrafe"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 42"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 44"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 45"
+        }
+      ],
+      "status": "answered",
+      "answer": "Der oberste Bußgeldrahmen für ein Unternehmen bei Verstößen gegen die DSGVO beträgt bis zu 4 % seines gesamten weltweit erzielten Jahresumsatzes des vorangegangenen Geschäftsjahrs. Österreich darf für dasselbe Verhalten keine weitere Geldstrafe nach dem NISG 2026 verhängen, wenn bereits eine Geldbuße gemäß Art. 58 Abs. 2 lit. i DSGVO verhängt wurde.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art83:5",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 83",
+          "point": "Abs. 5",
+          "page": null,
+          "quote": "(5) Bei Verstößen gegen die folgenden Bestimmungen werden im Einklang mit Absatz 2 Geldbußen von bis zu 20 000 000 EUR oder im Fall eines Unternehmens von bis zu 4 % seines gesamten weltweit erzielten Jahresumsatzes des vorangegangenen Geschäftsjahrs verhängt, je nachdem, welcher der Beträge höher ist:"
+        },
+        {
+          "passage_id": "nisg:par44:7",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 44",
+          "point": "Abs. 7",
+          "page": null,
+          "quote": "(7) Hat die Datenschutzbehörde bereits eine Geldbuße gemäß Art. 58 Abs. 2 lit. i DSGVO für einen Verstoß verhängt, darf die Bezirksverwaltungsbehörde keine Geldstrafe nach dem vorliegenden Bundesgesetz verhängen, wenn dem Verstoß dasselbe Verhalten zu Grunde liegt, das Gegenstand der Geldbuße nach Art. 58 Abs. 2 lit. i DSGVO war"
+        }
+      ],
+      "seconds": 7.412184300000263,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:06:04Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.1109,
+        "model_seconds": 7.2994,
+        "total_seconds": 7.4122,
+        "tokens_in": 3011,
+        "tokens_out": 412,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    },
+    {
+      "id": "m07",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Welche Pflichten zur Fortbildung und zur Billigung oder Genehmigung der Sicherheitsmaßnahmen treffen die Führungsebene nach der NIS-2-Richtlinie und nach DORA?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 20"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 5"
+        }
+      ],
+      "must_contain": [
+        "Schulungen",
+        "Leitungsorgan",
+        "IKT-Risikomanagementrahmen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 20"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 5"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 5"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 13"
+        }
+      ],
+      "status": "answered",
+      "answer": "Nach der NIS-2-Richtlinie müssen Leitungsorgane wesentlicher und wichtiger Einrichtungen Risikomanagementmaßnahmen billigen, deren Umsetzung überwachen und für Verstöße verantwortlich gemacht werden können. Zudem müssen sie an Schulungen teilnehmen, um IKT-Risiken verstehen und bewerten zu können. Das Leitungsorgan des Finanzunternehmens nach DORA definiert, genehmigt, überwacht und verantwortet die Umsetzung des IKT-Risikomanagementrahmens.",
+      "citations": [
+        {
+          "passage_id": "nis2:art20",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 20",
+          "point": "",
+          "page": null,
+          "quote": "(1) Die Mitgliedstaaten stellen sicher, dass die Leitungsorgane wesentlicher und wichtiger Einrichtungen die von diesen Einrichtungen zur Einhaltung von Artikel 21 ergriffenen Risikomanagementmaßnahmen im Bereich der Cybersicherheit billigen, ihre Umsetzung überwachen und für Verstöße gegen diesen Artikel durch die betreffenden Einrichtungen verantwortlich gemacht werden können"
+        },
+        {
+          "passage_id": "dora:art5:4",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 5",
+          "point": "Abs. 4",
+          "page": null,
+          "quote": "(4) Die Mitglieder des Leitungsorgans des Finanzunternehmens halten ausreichende Kenntnisse und Fähigkeiten aktiv auf dem neuesten Stand — unter anderem indem sie regelmäßig spezielle Schulungen absolvieren — entsprechend den zu managenden IKT-Risiken, um die IKT-Risiken und deren Auswirkungen auf die Geschäftstätigkeit des Finanzunternehmens verstehen und bewerten können"
+        },
+        {
+          "passage_id": "dora:art5:2.u1",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 5",
+          "point": "Abs. 2 UAbs. 1",
+          "page": null,
+          "quote": "(2) Das Leitungsorgan des Finanzunternehmens definiert, genehmigt, überwacht und verantwortet die Umsetzung aller Vorkehrungen im Zusammenhang mit dem IKT-Risikomanagementrahmen nach Artikel 6 Absatz 1"
+        }
+      ],
+      "seconds": 7.539093200000025,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:06:11Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.0942,
+        "model_seconds": 7.4438,
+        "total_seconds": 7.5391,
+        "tokens_in": 2888,
+        "tokens_out": 458,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    },
+    {
+      "id": "m08",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Eine Bank lässt Kreditanträge mit einem Hochrisiko-KI-System beurteilen. Wogegen schützt die DSGVO bei rein maschinellen Entscheidungen, und welchen Anspruch gegenüber dem Betreiber gibt die KI-Verordnung den Betroffenen?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 22"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 86"
+        }
+      ],
+      "must_contain": [
+        "automatisierten Verarbeitung",
+        "Erläuterung",
+        "Rolle des KI-Systems"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 14"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 71"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4a"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 74"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die DSGVO schützt das Recht der betroffenen Person, nicht einer ausschließlich automatisierten Entscheidung unterworfen zu werden, die rechtliche Wirkung entfaltet oder sie erheblich beeinträchtigt. Die KI-Verordnung gibt den Betroffenen das Recht auf menschliche Aufsicht durch kompetente Personen des Betreibers mit Unterstützung. Zudem können Betroffene gemäß der DSGVO Eingreifen, Standpunkt darlegen und Entscheidungen anfechten.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art22:1",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 22",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Die betroffene Person hat das Recht, nicht einer ausschließlich auf einer automatisierten Verarbeitung — einschließlich Profiling — beruhenden Entscheidung unterworfen zu werden, die ihr gegenüber rechtliche Wirkung entfaltet oder sie in ähnlicher Weise erheblich beeinträchtigt"
+        },
+        {
+          "passage_id": "dsgvo:art22:3",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 22",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "(3) In den in Absatz 2 Buchstaben a und c genannten Fällen trifft der Verantwortliche angemessene Maßnahmen, um die Rechte und Freiheiten sowie die berechtigten Interessen der betroffenen Person zu wahren, wozu mindestens das Recht auf Erwirkung des Eingreifens einer Person seitens des Verantwortlichen, auf Darlegung des eigenen Standpunkts und auf Anfechtung der Entscheidung gehört"
+        },
+        {
+          "passage_id": "ki-vo:art26:2",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 26",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Die Betreiber übertragen natürlichen Personen, die über die erforderliche Kompetenz, Ausbildung und Befugnis verfügen, die menschliche Aufsicht und lassen ihnen die erforderliche Unterstützung zukommen"
+        }
+      ],
+      "seconds": 8.079349300000104,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:06:20Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 1.2702,
+        "model_seconds": 6.8086,
+        "total_seconds": 8.0793,
+        "tokens_in": 2740,
+        "tokens_out": 413,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    },
+    {
+      "id": "m09",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Ein österreichisches Unternehmen startet neu als Betreiber kritischer Infrastruktur mit einem Hochrisiko-KI-System nach Anhang III. Binnen welcher Frist und bei welcher Stelle muss es sich nach dem NISG 2026 anmelden, und ab welchem Stichtag gelten die Hochrisiko-Pflichten der KI-Verordnung für solche Systeme?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 113"
+        }
+      ],
+      "must_contain": [
+        "Cybersicherheitsbehörde",
+        "drei Monaten",
+        "2. Dezember 2027"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 49"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 49"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 49"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        }
+      ],
+      "status": "answered",
+      "answer": "Das Unternehmen muss sich bei der Cybersicherheitsbehörde innerhalb von drei Monaten ab Inkrafttreten des NISG 2026 registrieren. Die Hochrisiko-Pflichten der KI-Verordnung gelten für Systeme, die vor dem Beginn der Anwendung des Kapitels III in Verkehr gebracht oder in Betrieb genommen wurden, nur dann, wenn sie danach in ihrer Konzeption erheblich verändert wurden.",
+      "citations": [
+        {
+          "passage_id": "nisg:par29:3",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 29",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "(3) Die Registrierung gemäß Abs. 2 hat innerhalb von drei Monaten ab Inkrafttreten dieses Bundesgesetzes zu erfolgen"
+        },
+        {
+          "passage_id": "nisg:par29:2",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 29",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Die in Abs. 1 genannten Einrichtungen haben sich bei der Cybersicherheitsbehörde zu registrieren und dieser im elektronischen Weg folgende Angaben über einen sicheren Kommunikationskanal strukturiert zu übermitteln:"
+        },
+        {
+          "passage_id": "ki-vo:art111:2",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 111",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Unbeschadet der Anwendung des Artikels 5 gemäß Artikel 113 Absatz 3 Buchstabe a gilt diese Verordnung für Akteure von Hochrisiko-KI-Systemen — mit Ausnahme der in Absatz 1 des vorliegenden Artikels genannten Systeme —, die vor dem Beginn der Anwendung des Kapitels III gemäß Artikel 113 in Verkehr gebracht oder in Betrieb genommen wurden, nur dann, wenn diese Systeme danach in ihrer Konzeption erheblich verändert wurden"
+        }
+      ],
+      "seconds": 7.260234399999717,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:06:27Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.1329,
+        "model_seconds": 7.1266,
+        "total_seconds": 7.2602,
+        "tokens_in": 3032,
+        "tokens_out": 433,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    },
+    {
+      "id": "m10",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Eine Bank prüft die Zahlungsfähigkeit von Privatkunden mit einem KI-System. Wie stuft die KI-Verordnung solche Systeme ein, und in welchem Rhythmus muss eine Bank nach DORA bedrohungsorientierte Penetrationstests an Live-Systemen durchführen?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Anhang III"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        }
+      ],
+      "must_contain": [
+        "Kreditwürdigkeitsprüfung",
+        "alle drei Jahre",
+        "TLPT"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 11"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 24"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 8"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 72"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die KI-Verordnung stuft solche Systeme als Hochrisiko-KI-Systeme ein, sofern sie nicht zur Aufdeckung von Finanzbetrug verwendet werden. Nach DORA müssen bedrohungsorientierte Penetrationstests an Live-Produktionssystemen durchgeführt werden, die kritische oder wichtige Funktionen unterstützen.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:anhang-iii:5.b",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Anhang III",
+          "point": "Nr. 5 lit. b",
+          "page": null,
+          "quote": "KI-Systeme, die bestimmungsgemäß für die Kreditwürdigkeitsprüfung und Bonitätsbewertung natürlicher Personen verwendet werden sollen, mit Ausnahme von KI-Systemen, die zur Aufdeckung von Finanzbetrug verwendet werden;"
+        },
+        {
+          "passage_id": "dora:art26:2",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 26",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Jeder bedrohungsorientierte Penetrationstest schließt mehrere oder alle kritischen oder wichtigen Funktionen eines Finanzunternehmens ein und wird an Live-Produktionssystemen durchgeführt, die derartige Funktionen unterstützen"
+        }
+      ],
+      "seconds": 5.638496200000191,
+      "hit_at_1": true,
+      "hit_at_5": false,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:06:33Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.1183,
+        "model_seconds": 5.5197,
+        "total_seconds": 5.6385,
+        "tokens_in": 2807,
+        "tokens_out": 319,
+        "tries": 1,
+        "refusals": [],
+        "searches": 3
+      }
+    }
+  ]
+}

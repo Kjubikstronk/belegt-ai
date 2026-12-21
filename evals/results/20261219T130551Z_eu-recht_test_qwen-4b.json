@@ -1,0 +1,485 @@
+{
+  "pack": "eu-recht",
+  "split": "test",
+  "questions_file": "multi_law.jsonl",
+  "timestamp": "2026-12-19T13:05:51Z",
+  "git_commit": "2483fae",
+  "searcher": "pg-meaning",
+  "answerer": "SearchAgent, up to 1 searches",
+  "chat_model": "qwen-4b",
+  "embed_model": "bge-m3",
+  "summary": {
+    "total_questions": 5,
+    "answerable": 5,
+    "unanswerable": 0,
+    "hit_at_1": {
+      "count": 2,
+      "total": 5,
+      "rate": 0.4
+    },
+    "hit_at_5": {
+      "count": 1,
+      "total": 5,
+      "rate": 0.2
+    },
+    "right_source": {
+      "count": 1,
+      "total": 5,
+      "rate": 0.2
+    },
+    "facts_in_answer": {
+      "count": 0,
+      "total": 5,
+      "rate": 0.0
+    },
+    "facts": {
+      "count": 1,
+      "total": 5,
+      "rate": 0.2
+    },
+    "correct_not_found": {
+      "count": 0,
+      "total": 0,
+      "rate": 0.0
+    },
+    "wrong_not_found": {
+      "count": 2,
+      "total": 5,
+      "rate": 0.4
+    },
+    "median_seconds": 5.632382200000393,
+    "max_seconds": 10.394663099999889
+  },
+  "results": [
+    {
+      "id": "m06",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Ein österreichisches Unternehmen wurde wegen einer schweren Datenschutzverletzung bereits nach der DSGVO bestraft. Wie hoch ist dort der oberste Bußgeldrahmen, und darf Österreich für dasselbe Verhalten noch einmal nach dem NISG 2026 strafen?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 83"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 44"
+        }
+      ],
+      "must_contain": [
+        "20 000 000 EUR",
+        "4 %",
+        "keine Geldstrafe"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 42"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 44"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 45"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 10.394663099999889,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:05:30Z",
+        "model": "qwen-4b",
+        "status": "not_found",
+        "search_seconds": 0.1036,
+        "model_seconds": 10.2901,
+        "total_seconds": 10.3947,
+        "tokens_in": 5528,
+        "tokens_out": 656,
+        "tries": 2,
+        "refusals": [
+          "unproven_number"
+        ],
+        "searches": 1
+      }
+    },
+    {
+      "id": "m07",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Welche Pflichten zur Fortbildung und zur Billigung oder Genehmigung der Sicherheitsmaßnahmen treffen die Führungsebene nach der NIS-2-Richtlinie und nach DORA?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 20"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 5"
+        }
+      ],
+      "must_contain": [
+        "Schulungen",
+        "Leitungsorgan",
+        "IKT-Risikomanagementrahmen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 20"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 5"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 5"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 13"
+        }
+      ],
+      "status": "answered",
+      "answer": "Nach der NIS-2-Richtlinie müssen die Leitungsorgane wesentlicher und wichtiger Einrichtungen Risikomanagementmaßnahmen billigen, deren Umsetzung überwachen und an Schulungen teilnehmen. Nach DORA tragen die Mitglieder des Leitungsorgans die Gesamtverantwortung für die Festlegung und Genehmigung der Strategie für die digitale operationale Resilienz und müssen ihre Kenntnisse und Fähigkeiten entsprechend den IKT-Risiken aktiv auf dem neuesten Stand halten.",
+      "citations": [
+        {
+          "passage_id": "nis2:art20",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 20",
+          "point": "",
+          "page": null,
+          "quote": "(1) Die Mitgliedstaaten stellen sicher, dass die Leitungsorgane wesentlicher und wichtiger Einrichtungen die von diesen Einrichtungen zur Einhaltung von Artikel 21 ergriffenen Risikomanagementmaßnahmen im Bereich der Cybersicherheit billigen, ihre Umsetzung überwachen und für Verstöße gegen diesen Artikel durch die betreffenden Einrichtungen verantwortlich gemacht werden können"
+        },
+        {
+          "passage_id": "nis2:art20",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 20",
+          "point": "",
+          "page": null,
+          "quote": "(2) Die Mitgliedstaaten stellen sicher, dass die Mitglieder der Leitungsorgane wesentlicher und wichtiger Einrichtungen an Schulungen teilnehmen müssen, und fordern wesentliche und wichtige Einrichtungen auf, allen Mitarbeitern regelmäßig entsprechende Schulungen anzubieten, um ausreichende Kenntnisse und Fähigkeiten zur Erkennung und Bewertung von Risiken sowie Managementpraktiken im Bereich der Cybersicherheit und deren Auswirkungen auf die von der Einrichtung erbrachten Dienste zu erwerben"
+        },
+        {
+          "passage_id": "dora:art5:4",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 5",
+          "point": "Abs. 4",
+          "page": null,
+          "quote": "(4) Die Mitglieder des Leitungsorgans des Finanzunternehmens halten ausreichende Kenntnisse und Fähigkeiten aktiv auf dem neuesten Stand — unter anderem indem sie regelmäßig spezielle Schulungen absolvieren — entsprechend den zu managenden IKT-Risiken, um die IKT-Risiken und deren Auswirkungen auf die Geschäftstätigkeit des Finanzunternehmens verstehen und bewerten können"
+        },
+        {
+          "passage_id": "dora:art5:2.u1",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 5",
+          "point": "Abs. 2 UAbs. 1",
+          "page": null,
+          "quote": "(2) Das Leitungsorgan des Finanzunternehmens definiert, genehmigt, überwacht und verantwortet die Umsetzung aller Vorkehrungen im Zusammenhang mit dem IKT-Risikomanagementrahmen nach Artikel 6 Absatz 1"
+        },
+        {
+          "passage_id": "dora:art5:2.u2.d",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 5",
+          "point": "Abs. 2 UAbs. 2 lit. d",
+          "page": null,
+          "quote": "Für die Zwecke von Unterabsatz 1 gilt Folgendes:\nd) das Leitungsorgan trägt die Gesamtverantwortung für die Festlegung und Genehmigung der Strategie für die digitale operationale Resilienz gemäß Artikel 6 Absatz 8, einschließlich der Festlegung der angemessenen Toleranzschwelle für das IKT-Risiko des Finanzunternehmens gemäß Artikel 6 Absatz 8 Buchstabe b;"
+        }
+      ],
+      "seconds": 8.566775399999642,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:05:38Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.0395,
+        "model_seconds": 8.5259,
+        "total_seconds": 8.5668,
+        "tokens_in": 2402,
+        "tokens_out": 581,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "m08",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Eine Bank lässt Kreditanträge mit einem Hochrisiko-KI-System beurteilen. Wogegen schützt die DSGVO bei rein maschinellen Entscheidungen, und welchen Anspruch gegenüber dem Betreiber gibt die KI-Verordnung den Betroffenen?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 22"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 86"
+        }
+      ],
+      "must_contain": [
+        "automatisierten Verarbeitung",
+        "Erläuterung",
+        "Rolle des KI-Systems"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 14"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 71"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4a"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 74"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die DSGVO schützt vor Versuchen unbefugter Dritter, die Leistung von Hochrisiko-KI-Systemen durch Ausnutzung von Systemschwachstellen zu verändern. Die KI-Verordnung gibt betroffenen Personen den Anspruch, sich einer möglichen Neigung zu übermäßigem Vertrauen in die Ausgabe des Systems bewusst zu bleiben.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art15:5",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 15",
+          "point": "Abs. 5",
+          "page": null,
+          "quote": "Hochrisiko-KI-Systeme müssen widerstandsfähig gegen Versuche unbefugter Dritter sein, ihre Verwendung, Ausgaben oder Leistung durch Ausnutzung von Systemschwachstellen zu verändern"
+        },
+        {
+          "passage_id": "ki-vo:art14:4.b",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 14",
+          "point": "Abs. 4 lit. b",
+          "page": null,
+          "quote": "(4) Für die Zwecke der Durchführung der Absätze 1, 2 und 3 wird das Hochrisiko-KI-System dem Betreiber so zur Verfügung gestellt, dass die natürlichen Personen, denen die menschliche Aufsicht übertragen wurde, angemessen und verhältnismäßig in der Lage sind,\nb) sich einer möglichen Neigung zu einem automatischen oder übermäßigen Vertrauen in die von einem Hochrisiko-KI-System hervorgebrachte Ausgabe („Automatisierungsbias“) bewusst zu bleiben, insbesondere wenn Hochrisiko-KI-Systeme Informationen oder Empfehlungen ausgeben, auf deren Grundlage natürliche Personen Entscheidungen treffen;"
+        }
+      ],
+      "seconds": 4.961422200000015,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:05:43Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.0415,
+        "model_seconds": 4.9194,
+        "total_seconds": 4.9614,
+        "tokens_in": 2572,
+        "tokens_out": 305,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "m09",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Ein österreichisches Unternehmen startet neu als Betreiber kritischer Infrastruktur mit einem Hochrisiko-KI-System nach Anhang III. Binnen welcher Frist und bei welcher Stelle muss es sich nach dem NISG 2026 anmelden, und ab welchem Stichtag gelten die Hochrisiko-Pflichten der KI-Verordnung für solche Systeme?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 113"
+        }
+      ],
+      "must_contain": [
+        "Cybersicherheitsbehörde",
+        "drei Monaten",
+        "2. Dezember 2027"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 49"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 49"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 49"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 1.3912427000004755,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-19T13:05:45Z",
+        "model": "qwen-4b",
+        "status": "not_found",
+        "search_seconds": 0.0437,
+        "model_seconds": 1.3474,
+        "total_seconds": 1.3912,
+        "tokens_in": 2714,
+        "tokens_out": 25,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "m10",
+      "split": "test",
+      "kind": "multi_law",
+      "question": "Eine Bank prüft die Zahlungsfähigkeit von Privatkunden mit einem KI-System. Wie stuft die KI-Verordnung solche Systeme ein, und in welchem Rhythmus muss eine Bank nach DORA bedrohungsorientierte Penetrationstests an Live-Systemen durchführen?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Anhang III"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        }
+      ],
+      "must_contain": [
+        "Kreditwürdigkeitsprüfung",
+        "alle drei Jahre",
+        "TLPT"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 11"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 24"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 8"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 72"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die KI-Verordnung stuft Systeme als Hochrisiko-KI-System ein, wenn sie eine Analyse der Interaktion mit anderen KI-Systeme umfassen müssen. Nach DORA müssen Finanzunternehmen bedrohungsorientierte Penetrationstests an Live-Produktionssystemen mindestens einmal jährlich durchführen.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art72:2",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 72",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Mit dem System zur Beobachtung nach dem Inverkehrbringen müssen sich die einschlägigen Daten zur Leistung der Hochrisiko-KI-Systeme, die von den Anbietern oder den Betreibern bereitgestellt oder aus anderen Quellen erhoben werden können, über ihre gesamte Lebensdauer hinweg aktiv und systematisch erheben, dokumentieren und analysieren lassen, und der Anbieter muss damit die fortdauernde Einhaltung der in Kapitel III Abschnitt 2 genannten Anforderungen an die KI-Systeme bewerten können"
+        },
+        {
+          "passage_id": "dora:art26:2",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 26",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Jeder bedrohungsorientierte Penetrationstest schließt mehrere oder alle kritischen oder wichtigen Funktionen eines Finanzunternehmens ein und wird an Live-Produktionssystemen durchgeführt, die derartige Funktionen unterstützen"
+        },
+        {
+          "passage_id": "dora:art24:6",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 24",
+          "point": "Abs. 6",
+          "page": null,
+          "quote": "(6) Finanzunternehmen, die keine Kleinstunternehmen sind, stellen sicher, dass bei allen IKT-Systemen und -Anwendungen, die kritische oder wichtige Funktionen unterstützen, mindestens einmal jährlich angemessene Tests durchgeführt werden"
+        }
+      ],
+      "seconds": 5.632382200000393,
+      "hit_at_1": true,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T13:05:51Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "search_seconds": 0.0398,
+        "model_seconds": 5.5919,
+        "total_seconds": 5.6324,
+        "tokens_in": 2524,
+        "tokens_out": 346,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    }
+  ]
+}

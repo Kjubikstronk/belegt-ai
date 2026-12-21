@@ -1,0 +1,4 @@
+# Made-up people, to try who may read what (X-Belegt-User, or --user for the MCP server).
+# Without a name, or with one that isn't here, only documents open to everyone can be read.
+hausverwaltung = ["verwaltung"]
+mieter = []

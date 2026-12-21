@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<risdok xmlns="http://www.bka.gv.at"><metadaten /><nutzdaten><abschnitt nr="1" typ="ns">
+<kzinhalt typ="p"><absatz typ="kz" halign="j">Bundesrecht konsolidiert</absatz></kzinhalt>
+<ueberschrift typ="titel" halign="j">Kurztitel</ueberschrift>
+<absatz typ="erltext" ct="kurztitel" halign="j">Mustergesetz</absatz>
+<ueberschrift typ="titel" halign="j">§/Artikel/Anlage</ueberschrift>
+<absatz typ="erltext" ct="artikel_anlage" halign="j">§ 0</absatz>
+<ueberschrift typ="titel" halign="j">Langtitel</ueberschrift>
+<absatz typ="erltext" ct="langtitel" halign="j">Bundesgesetz über die Ordnung im Musterhaus</absatz>
+<ueberschrift typ="titel" halign="j">Präambel/Promulgationsklausel</ueberschrift>
+<inhaltsvz typ="ueberschrift" ct="prae_promul" halign="c">Inhaltsverzeichnis</inhaltsvz>
+<ueberschrift typ="titel" halign="j">Zuletzt aktualisiert am</ueberschrift>
+<absatz typ="erltext" ct="geaendert" halign="j">30.12.2025</absatz>
+</abschnitt></nutzdaten></risdok>

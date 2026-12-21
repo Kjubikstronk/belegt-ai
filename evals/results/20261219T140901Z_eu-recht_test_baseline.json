@@ -1,0 +1,1840 @@
+{
+  "pack": "eu-recht",
+  "split": "test",
+  "questions_file": "questions.jsonl",
+  "timestamp": "2026-12-19T14:09:01Z",
+  "git_commit": "5021f2c",
+  "searcher": "KeywordSearcher",
+  "answerer": "QuoteBestHit",
+  "chat_model": "baseline",
+  "embed_model": null,
+  "summary": {
+    "total_questions": 25,
+    "answerable": 20,
+    "unanswerable": 5,
+    "hit_at_1": {
+      "count": 8,
+      "total": 20,
+      "rate": 0.4
+    },
+    "hit_at_5": {
+      "count": 11,
+      "total": 20,
+      "rate": 0.55
+    },
+    "right_source": {
+      "count": 8,
+      "total": 20,
+      "rate": 0.4
+    },
+    "facts_in_answer": {
+      "count": 4,
+      "total": 20,
+      "rate": 0.2
+    },
+    "facts": {
+      "count": 4,
+      "total": 20,
+      "rate": 0.2
+    },
+    "correct_not_found": {
+      "count": 0,
+      "total": 5,
+      "rate": 0.0
+    },
+    "wrong_not_found": {
+      "count": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "median_seconds": 0.004553300008410588,
+    "max_seconds": 0.007175099992309697
+  },
+  "results": [
+    {
+      "id": "q26",
+      "split": "test",
+      "kind": "fact",
+      "question": "Wir betreiben ein Energieunternehmen in Wien und haben einen schweren Cybervorfall. Bis wann müssen wir die detaillierte Vorfallsmeldung und den Abschlussbericht einreichen?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        }
+      ],
+      "must_contain": [
+        "72 Stunden",
+        "einen Monat"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 9"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 52"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 11"
+        }
+      ],
+      "status": "answered",
+      "answer": "(1) Die CSIRTs haben die zur Erfüllung ihrer Aufgaben erforderlichen technischen und organisatorischen Fähigkeiten aufzuweisen und müssen zur Gewährleistung einer angemessenen Personalausstattung über ausreichende Ressourcen und geeignetes Personal verfügen. Die CSIRTs haben jedenfalls folgende Anforderungen zu erfüllen:\n1. ihre Kommunikationskanäle weisen einen hohen Grad an Sicherheit, Belastbarkeit und Verfügbarkeit auf, indem punktuellen Ausfällen vorgebeugt und mehrere Kanäle bereitgestellt werden, damit sie jederzeit erreichbar bleiben und die Möglichkeit besteht, proaktiv mit anderen Kontakt aufzunehmen; sie legen die Kommunikationskanäle genau fest und machen sie den wesentlichen und wichtigen Einrichtungen, sonstigen Einrichtungen sowie den Kooperationspartnern bekannt;",
+      "citations": [
+        {
+          "passage_id": "nisg:par9:1.1",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 9",
+          "point": "Abs. 1 Z 1",
+          "page": null,
+          "quote": "(1) Die CSIRTs haben die zur Erfüllung ihrer Aufgaben erforderlichen technischen und organisatorischen Fähigkeiten aufzuweisen und müssen zur Gewährleistung einer angemessenen Personalausstattung über ausreichende Ressourcen und geeignetes Personal verfügen. Die CSIRTs haben jedenfalls folgende Anforderungen zu erfüllen:\n1. ihre Kommunikationskanäle weisen einen hohen Grad an Sicherheit, Belastbarkeit und Verfügbarkeit auf, indem punktuellen Ausfällen vorgebeugt und mehrere Kanäle bereitgestellt werden, damit sie jederzeit erreichbar bleiben und die Möglichkeit besteht, proaktiv mit anderen Kontakt aufzunehmen; sie legen die Kommunikationskanäle genau fest und machen sie den wesentlichen und wichtigen Einrichtungen, sonstigen Einrichtungen sowie den Kooperationspartnern bekannt;"
+        }
+      ],
+      "seconds": 0.003507400004309602,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0035,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0035,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q27",
+      "split": "test",
+      "kind": "fact",
+      "question": "Ab welcher Mitarbeiterzahl und welchem Jahresumsatz gilt ein Betrieb in Österreich nach dem NISG 2026 als großes Unternehmen?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 25"
+        }
+      ],
+      "must_contain": [
+        "250 Mitarbeiter",
+        "50 Millionen Euro",
+        "43 Millionen Euro"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 25"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 25"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 25"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 2"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 28"
+        }
+      ],
+      "status": "answered",
+      "answer": "(1) Die Einstufung einer Einrichtung als „mittleres Unternehmen“ oder als „großes Unternehmen“ richtet sich nach der Anzahl der Mitarbeiter, dem Jahresumsatz und der Jahresbilanzsumme. Diese Einstufung erfolgt unter Anwendung der Art. 1 bis 6 des Anhangs der Empfehlung 2003/361/EG der Kommission vom 06. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.5.2003 S. 36, mit Ausnahme des Art. 3 Abs. 4 des Anhangs dieser Empfehlung.",
+      "citations": [
+        {
+          "passage_id": "nisg:par25:1",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 25",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Die Einstufung einer Einrichtung als „mittleres Unternehmen“ oder als „großes Unternehmen“ richtet sich nach der Anzahl der Mitarbeiter, dem Jahresumsatz und der Jahresbilanzsumme. Diese Einstufung erfolgt unter Anwendung der Art. 1 bis 6 des Anhangs der Empfehlung 2003/361/EG der Kommission vom 06. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.5.2003 S. 36, mit Ausnahme des Art. 3 Abs. 4 des Anhangs dieser Empfehlung."
+        }
+      ],
+      "seconds": 0.0031309000041801482,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0031,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0031,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q28",
+      "split": "test",
+      "kind": "fact",
+      "question": "Welche Strafe droht einem österreichischen Unternehmen nach dem NISG 2026, wenn es sich nicht rechtzeitig registriert oder die Selbstdeklaration versäumt?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 45"
+        }
+      ],
+      "must_contain": [
+        "50 000 EUR",
+        "100 000 EUR"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 65"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 43"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 78"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 75b"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        }
+      ],
+      "status": "answered",
+      "answer": "(1) Um die ordnungsgemäße und einheitliche Anwendung dieser Verordnung in Einzelfällen sicherzustellen, erlässt der Ausschuss in den folgenden Fällen einen verbindlichen Beschluss:\na) wenn eine betroffene Aufsichtsbehörde in einem Fall nach Artikel 60 Absatz 4 einen maßgeblichen und begründeten Einspruch gegen einen Beschlussentwurf der federführenden Aufsichtsbehörde eingelegt hat und sich die federführende Aufsichtsbehörde dem Einspruch nicht angeschlossen hat oder den Einspruch als nicht maßgeblich oder nicht begründet abgelehnt hat. Der verbindliche Beschluss betrifft alle Angelegenheiten, die Gegenstand des maßgeblichen und begründeten Einspruchs sind, insbesondere die Frage, ob ein Verstoß gegen diese Verordnung vorliegt,\nb) wenn es widersprüchliche Standpunkte dazu gibt, welche der betroffenen Aufsichtsbehörden für die Hauptniederlassung zuständig ist,\nc) wenn eine zuständige Aufsichtsbehörde in den in Artikel 64 Absatz 1 genannten Fällen keine Stellungnahme des Ausschusses einholt oder der Stellungnahme des Ausschusses gemäß Artikel 64 nicht folgt. In diesem Fall kann jede betroffene Aufsichtsbehörde oder die Kommission die Angelegenheit dem Ausschuss vorlegen.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art65:1",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 65",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Um die ordnungsgemäße und einheitliche Anwendung dieser Verordnung in Einzelfällen sicherzustellen, erlässt der Ausschuss in den folgenden Fällen einen verbindlichen Beschluss:\na) wenn eine betroffene Aufsichtsbehörde in einem Fall nach Artikel 60 Absatz 4 einen maßgeblichen und begründeten Einspruch gegen einen Beschlussentwurf der federführenden Aufsichtsbehörde eingelegt hat und sich die federführende Aufsichtsbehörde dem Einspruch nicht angeschlossen hat oder den Einspruch als nicht maßgeblich oder nicht begründet abgelehnt hat. Der verbindliche Beschluss betrifft alle Angelegenheiten, die Gegenstand des maßgeblichen und begründeten Einspruchs sind, insbesondere die Frage, ob ein Verstoß gegen diese Verordnung vorliegt,\nb) wenn es widersprüchliche Standpunkte dazu gibt, welche der betroffenen Aufsichtsbehörden für die Hauptniederlassung zuständig ist,\nc) wenn eine zuständige Aufsichtsbehörde in den in Artikel 64 Absatz 1 genannten Fällen keine Stellungnahme des Ausschusses einholt oder der Stellungnahme des Ausschusses gemäß Artikel 64 nicht folgt. In diesem Fall kann jede betroffene Aufsichtsbehörde oder die Kommission die Angelegenheit dem Ausschuss vorlegen."
+        }
+      ],
+      "seconds": 0.007175099992309697,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0072,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0072,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q29",
+      "split": "test",
+      "kind": "yes_no",
+      "question": "Welche Stelle verhängt in Österreich Verwaltungsstrafen nach dem NISG 2026, und darf für dasselbe Verhalten noch einmal gestraft werden, wenn bereits eine DSGVO-Geldbuße verhängt wurde?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 44"
+        }
+      ],
+      "must_contain": [
+        "Bezirksverwaltungsbehörden",
+        "keine Geldstrafe"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 44"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 30"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 28"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 99"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 100"
+        }
+      ],
+      "status": "answered",
+      "answer": "(7) Hat die Datenschutzbehörde bereits eine Geldbuße gemäß Art. 58 Abs. 2 lit. i DSGVO für einen Verstoß verhängt, darf die Bezirksverwaltungsbehörde keine Geldstrafe nach dem vorliegenden Bundesgesetz verhängen, wenn dem Verstoß dasselbe Verhalten zu Grunde liegt, das Gegenstand der Geldbuße nach Art. 58 Abs. 2 lit. i DSGVO war.",
+      "citations": [
+        {
+          "passage_id": "nisg:par44:7",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 44",
+          "point": "Abs. 7",
+          "page": null,
+          "quote": "(7) Hat die Datenschutzbehörde bereits eine Geldbuße gemäß Art. 58 Abs. 2 lit. i DSGVO für einen Verstoß verhängt, darf die Bezirksverwaltungsbehörde keine Geldstrafe nach dem vorliegenden Bundesgesetz verhängen, wenn dem Verstoß dasselbe Verhalten zu Grunde liegt, das Gegenstand der Geldbuße nach Art. 58 Abs. 2 lit. i DSGVO war."
+        }
+      ],
+      "seconds": 0.005968900004518218,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0059,
+        "model_seconds": 0.0,
+        "total_seconds": 0.006,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q30",
+      "split": "test",
+      "kind": "fact",
+      "question": "Wie schnell soll das CSIRT nach der NIS-2-Richtlinie eine erste Rückmeldung schicken, nachdem eine Frühwarnung eingegangen ist?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        }
+      ],
+      "must_contain": [
+        "24 Stunden"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 1"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        }
+      ],
+      "status": "answered",
+      "answer": "(5) Das CSIRT oder die zuständige Behörde übermitteln der meldenden Einrichtung unverzüglich und nach Möglichkeit innerhalb von 24 Stunden nach Eingang der Frühwarnung gemäß Absatz 4 Buchstabe a eine Antwort, einschließlich einer ersten Rückmeldung zu dem erheblichen Sicherheitsvorfall und, auf Ersuchen der Einrichtung, Orientierungshilfen oder operativer Beratung für die Durchführung möglicher Abhilfemaßnahmen. Ist das CSIRT nicht der ursprüngliche Empfänger der in Absatz 1 genannten Meldung, werden die Orientierungshilfen von der zuständigen Behörde in Zusammenarbeit mit dem CSIRT bereitgestellt. Das CSIRT leistet auf Ersuchen der betreffenden Einrichtung zusätzliche technische Unterstützung. Wird bei dem erheblichen Sicherheitsvorfall ein krimineller Hintergrund vermutet, gibt das CSIRT oder die zuständige Behörde ferner Orientierungshilfen für die Meldung des Sicherheitsvorfalls an die Strafverfolgungsbehörden.",
+      "citations": [
+        {
+          "passage_id": "nis2:art23:5",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 23",
+          "point": "Abs. 5",
+          "page": null,
+          "quote": "(5) Das CSIRT oder die zuständige Behörde übermitteln der meldenden Einrichtung unverzüglich und nach Möglichkeit innerhalb von 24 Stunden nach Eingang der Frühwarnung gemäß Absatz 4 Buchstabe a eine Antwort, einschließlich einer ersten Rückmeldung zu dem erheblichen Sicherheitsvorfall und, auf Ersuchen der Einrichtung, Orientierungshilfen oder operativer Beratung für die Durchführung möglicher Abhilfemaßnahmen. Ist das CSIRT nicht der ursprüngliche Empfänger der in Absatz 1 genannten Meldung, werden die Orientierungshilfen von der zuständigen Behörde in Zusammenarbeit mit dem CSIRT bereitgestellt. Das CSIRT leistet auf Ersuchen der betreffenden Einrichtung zusätzliche technische Unterstützung. Wird bei dem erheblichen Sicherheitsvorfall ein krimineller Hintergrund vermutet, gibt das CSIRT oder die zuständige Behörde ferner Orientierungshilfen für die Meldung des Sicherheitsvorfalls an die Strafverfolgungsbehörden."
+        }
+      ],
+      "seconds": 0.005058199996710755,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.005,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0051,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q31",
+      "split": "test",
+      "kind": "fact",
+      "question": "Welche Art der Authentifizierung nennt die NIS-2-Richtlinie ausdrücklich als Teil der Risikomanagementmaßnahmen?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 21"
+        }
+      ],
+      "must_contain": [
+        "Multi-Faktor-Authentifizierung"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 16"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 21"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 24"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Anhang I"
+        }
+      ],
+      "status": "answered",
+      "answer": "Für die Zwecke dieser Richtlinie bezeichnet der Ausdruck\n34. „Vertreter“ eine in der Union niedergelassene natürliche oder juristische Person, die ausdrücklich benannt wurde, um im Auftrag eines DNS-Diensteanbieters, einer Einrichtung, die Domänennamen-Registrierungsdienste erbringt, eines TLD-Namenregisters, eines Anbieters von Cloud-Computing-Diensten, eines Anbieters von Rechenzentrumsdiensten, eines Betreibers von Inhaltszustellnetzen, eines Anbieters verwalteter Dienste, eines Anbieters verwalteter Sicherheitsdienste oder eines Anbieters von einem Online-Marktplatz, von einer Online-Suchmaschine oder von einer Plattform für Dienste sozialer Netzwerke, der bzw. die nicht in der Union niedergelassen ist, zu handeln, und an die sich eine nationale zuständige Behörde oder ein CSIRT — statt an die Einrichtung — hinsichtlich der Pflichten dieser Einrichtung gemäß dieser Richtlinie wenden kann;",
+      "citations": [
+        {
+          "passage_id": "nis2:art6:34",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 6",
+          "point": "Nr. 34",
+          "page": null,
+          "quote": "Für die Zwecke dieser Richtlinie bezeichnet der Ausdruck\n34. „Vertreter“ eine in der Union niedergelassene natürliche oder juristische Person, die ausdrücklich benannt wurde, um im Auftrag eines DNS-Diensteanbieters, einer Einrichtung, die Domänennamen-Registrierungsdienste erbringt, eines TLD-Namenregisters, eines Anbieters von Cloud-Computing-Diensten, eines Anbieters von Rechenzentrumsdiensten, eines Betreibers von Inhaltszustellnetzen, eines Anbieters verwalteter Dienste, eines Anbieters verwalteter Sicherheitsdienste oder eines Anbieters von einem Online-Marktplatz, von einer Online-Suchmaschine oder von einer Plattform für Dienste sozialer Netzwerke, der bzw. die nicht in der Union niedergelassen ist, zu handeln, und an die sich eine nationale zuständige Behörde oder ein CSIRT — statt an die Einrichtung — hinsichtlich der Pflichten dieser Einrichtung gemäß dieser Richtlinie wenden kann;"
+        }
+      ],
+      "seconds": 0.0017220000008819625,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0017,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0017,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q32",
+      "split": "test",
+      "kind": "fact",
+      "question": "Wie hoch müssen laut NIS-2-Richtlinie die maximalen Geldbußen gegen wesentliche Einrichtungen mindestens sein?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        }
+      ],
+      "must_contain": [
+        "10 000 000 EUR",
+        "2 %"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        }
+      ],
+      "status": "answered",
+      "answer": "(8) Sieht die Rechtsordnung eines Mitgliedstaats keine Geldbußen vor, so stellt dieser Mitgliedstaat sicher, dass dieser Artikel so angewandt wird, dass die Geldbuße von der zuständigen Behörde in die Wege geleitet und von den zuständigen nationalen Gerichten verhängt wird, wobei sicherzustellen ist, dass diese Rechtsbehelfe wirksam sind und die gleiche Wirkung wie die von den zuständigen Behörden verhängten Geldbußen haben. In jedem Fall müssen die verhängten Geldbußen wirksam, verhältnismäßig und abschreckend sein. Der betreffende Mitgliedstaat teilt der Kommission bis zum 17. Oktober 2024 die Rechtsvorschriften, die er aufgrund dieses Absatzes erlässt, sowie unverzüglich alle nachfolgenden Änderungsgesetze oder Änderungen dieser Vorschriften mit.",
+      "citations": [
+        {
+          "passage_id": "nis2:art34:8",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 34",
+          "point": "Abs. 8",
+          "page": null,
+          "quote": "(8) Sieht die Rechtsordnung eines Mitgliedstaats keine Geldbußen vor, so stellt dieser Mitgliedstaat sicher, dass dieser Artikel so angewandt wird, dass die Geldbuße von der zuständigen Behörde in die Wege geleitet und von den zuständigen nationalen Gerichten verhängt wird, wobei sicherzustellen ist, dass diese Rechtsbehelfe wirksam sind und die gleiche Wirkung wie die von den zuständigen Behörden verhängten Geldbußen haben. In jedem Fall müssen die verhängten Geldbußen wirksam, verhältnismäßig und abschreckend sein. Der betreffende Mitgliedstaat teilt der Kommission bis zum 17. Oktober 2024 die Rechtsvorschriften, die er aufgrund dieses Absatzes erlässt, sowie unverzüglich alle nachfolgenden Änderungsgesetze oder Änderungen dieser Vorschriften mit."
+        }
+      ],
+      "seconds": 0.0036003999994136393,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0036,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0036,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q33",
+      "split": "test",
+      "kind": "yes_no",
+      "question": "Darf ein Unternehmen, das gar nicht unter die NIS-2-Richtlinie fällt, trotzdem einen Vorfall an das CSIRT melden – und entstehen ihm dadurch neue Pflichten?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 30"
+        }
+      ],
+      "must_contain": [
+        "freiwilliger Basis",
+        "zusätzliche Verpflichtungen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 4"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Anhang I"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        }
+      ],
+      "status": "answered",
+      "answer": "(1) Wenn wesentliche oder wichtige Einrichtungen gemäß sektorspezifischen Rechtsakten der Union entweder Maßnahmen zum Cybersicherheitsrisikomanagement ergreifen oder erhebliche Sicherheitsvorfälle melden müssen und wenn die entsprechenden Anforderungen in ihrer Wirkung den in dieser Richtlinie festgelegten Verpflichtungen zumindest gleichwertig sind, finden die einschlägigen Bestimmungen dieser Richtlinie, einschließlich der Bestimmungen über Aufsicht und Durchsetzung in Kapitel VII, keine Anwendung auf solche Einrichtungen. Wenn die sektorspezifischen Rechtsakte der Union nicht für alle in den Anwendungsbereich dieser Richtlinie fallenden Einrichtungen eines bestimmten Sektors gelten, kommen die einschlägigen Bestimmungen dieser Richtlinie weiterhin für Einrichtungen zur Anwendung, die nicht unter diese sektorspezifischen Rechtsakte der Union fallen.",
+      "citations": [
+        {
+          "passage_id": "nis2:art4:1",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 4",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Wenn wesentliche oder wichtige Einrichtungen gemäß sektorspezifischen Rechtsakten der Union entweder Maßnahmen zum Cybersicherheitsrisikomanagement ergreifen oder erhebliche Sicherheitsvorfälle melden müssen und wenn die entsprechenden Anforderungen in ihrer Wirkung den in dieser Richtlinie festgelegten Verpflichtungen zumindest gleichwertig sind, finden die einschlägigen Bestimmungen dieser Richtlinie, einschließlich der Bestimmungen über Aufsicht und Durchsetzung in Kapitel VII, keine Anwendung auf solche Einrichtungen. Wenn die sektorspezifischen Rechtsakte der Union nicht für alle in den Anwendungsbereich dieser Richtlinie fallenden Einrichtungen eines bestimmten Sektors gelten, kommen die einschlägigen Bestimmungen dieser Richtlinie weiterhin für Einrichtungen zur Anwendung, die nicht unter diese sektorspezifischen Rechtsakte der Union fallen."
+        }
+      ],
+      "seconds": 0.004391800001030788,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0044,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0044,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q34",
+      "split": "test",
+      "kind": "fact",
+      "question": "Was müssen wir nach der DSGVO beifügen, wenn wir eine meldepflichtige Datenpanne nicht binnen 72 Stunden an die Behörde melden, und wie schnell muss unser Auftragsverarbeiter sie uns melden?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        }
+      ],
+      "must_contain": [
+        "Begründung für die Verzögerung",
+        "unverzüglich"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 37"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 42"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 44"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 48"
+        }
+      ],
+      "status": "answered",
+      "answer": "(5) Das CSIRT oder die zuständige Behörde übermitteln der meldenden Einrichtung unverzüglich und nach Möglichkeit innerhalb von 24 Stunden nach Eingang der Frühwarnung gemäß Absatz 4 Buchstabe a eine Antwort, einschließlich einer ersten Rückmeldung zu dem erheblichen Sicherheitsvorfall und, auf Ersuchen der Einrichtung, Orientierungshilfen oder operativer Beratung für die Durchführung möglicher Abhilfemaßnahmen. Ist das CSIRT nicht der ursprüngliche Empfänger der in Absatz 1 genannten Meldung, werden die Orientierungshilfen von der zuständigen Behörde in Zusammenarbeit mit dem CSIRT bereitgestellt. Das CSIRT leistet auf Ersuchen der betreffenden Einrichtung zusätzliche technische Unterstützung. Wird bei dem erheblichen Sicherheitsvorfall ein krimineller Hintergrund vermutet, gibt das CSIRT oder die zuständige Behörde ferner Orientierungshilfen für die Meldung des Sicherheitsvorfalls an die Strafverfolgungsbehörden.",
+      "citations": [
+        {
+          "passage_id": "nis2:art23:5",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 23",
+          "point": "Abs. 5",
+          "page": null,
+          "quote": "(5) Das CSIRT oder die zuständige Behörde übermitteln der meldenden Einrichtung unverzüglich und nach Möglichkeit innerhalb von 24 Stunden nach Eingang der Frühwarnung gemäß Absatz 4 Buchstabe a eine Antwort, einschließlich einer ersten Rückmeldung zu dem erheblichen Sicherheitsvorfall und, auf Ersuchen der Einrichtung, Orientierungshilfen oder operativer Beratung für die Durchführung möglicher Abhilfemaßnahmen. Ist das CSIRT nicht der ursprüngliche Empfänger der in Absatz 1 genannten Meldung, werden die Orientierungshilfen von der zuständigen Behörde in Zusammenarbeit mit dem CSIRT bereitgestellt. Das CSIRT leistet auf Ersuchen der betreffenden Einrichtung zusätzliche technische Unterstützung. Wird bei dem erheblichen Sicherheitsvorfall ein krimineller Hintergrund vermutet, gibt das CSIRT oder die zuständige Behörde ferner Orientierungshilfen für die Meldung des Sicherheitsvorfalls an die Strafverfolgungsbehörden."
+        }
+      ],
+      "seconds": 0.006525599994347431,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0065,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0065,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q35",
+      "split": "test",
+      "kind": "fact",
+      "question": "Wie hoch ist der höchste Bußgeldrahmen der DSGVO bei schweren Verstößen gegen Verarbeitungsgrundsätze oder Betroffenenrechte?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 83"
+        }
+      ],
+      "must_contain": [
+        "20 000 000 EUR",
+        "4 %"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 54"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 70"
+        }
+      ],
+      "status": "answered",
+      "answer": "(2) Besteht Grund zur Annahme, dass ein Verstoß einer wesentlichen oder wichtigen Einrichtung gegen die in den §§ 32 und 34 festgelegten Verpflichtungen eine Verletzung des Schutzes personenbezogener Daten zur Folge hat, die gemäß Art. 33 DSGVO zu melden ist, hat die Cybersicherheitsbehörde unverzüglich, möglichst innerhalb von 72 Stunden, die Datenschutzbehörde zu unterrichten. Betrifft die Verletzung des Schutzes personenbezogener Daten Betroffene in einem anderen Mitgliedstaat der Europäischen Union, hat die Cybersicherheitsbehörde ebenfalls die Datenschutzbehörde zu unterrichten.",
+      "citations": [
+        {
+          "passage_id": "nisg:par21:2",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 21",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Besteht Grund zur Annahme, dass ein Verstoß einer wesentlichen oder wichtigen Einrichtung gegen die in den §§ 32 und 34 festgelegten Verpflichtungen eine Verletzung des Schutzes personenbezogener Daten zur Folge hat, die gemäß Art. 33 DSGVO zu melden ist, hat die Cybersicherheitsbehörde unverzüglich, möglichst innerhalb von 72 Stunden, die Datenschutzbehörde zu unterrichten. Betrifft die Verletzung des Schutzes personenbezogener Daten Betroffene in einem anderen Mitgliedstaat der Europäischen Union, hat die Cybersicherheitsbehörde ebenfalls die Datenschutzbehörde zu unterrichten."
+        }
+      ],
+      "seconds": 0.004553300008410588,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0045,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0046,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q36",
+      "split": "test",
+      "kind": "fact",
+      "question": "Ab welchem Alter darf ein Kind laut DSGVO selbst in die Datenverarbeitung bei einem Online-Dienst einwilligen, und wie tief dürfen Mitgliedstaaten diese Grenze senken?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 8"
+        }
+      ],
+      "must_contain": [
+        "sechzehnte Lebensjahr",
+        "dreizehnten Lebensjahr"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 8"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 26"
+        }
+      ],
+      "status": "answered",
+      "answer": "(1) Gilt Artikel 6 Absatz 1 Buchstabe a bei einem Angebot von Diensten der Informationsgesellschaft, das einem Kind direkt gemacht wird, so ist die Verarbeitung der personenbezogenen Daten des Kindes rechtmäßig, wenn das Kind das sechzehnte Lebensjahr vollendet hat. Hat das Kind noch nicht das sechzehnte Lebensjahr vollendet, so ist diese Verarbeitung nur rechtmäßig, sofern und soweit diese Einwilligung durch den Träger der elterlichen Verantwortung für das Kind oder mit dessen Zustimmung erteilt wird.\nDie Mitgliedstaaten können durch Rechtsvorschriften zu diesen Zwecken eine niedrigere Altersgrenze vorsehen, die jedoch nicht unter dem vollendeten dreizehnten Lebensjahr liegen darf.\n(2) Der Verantwortliche unternimmt unter Berücksichtigung der verfügbaren Technik angemessene Anstrengungen, um sich in solchen Fällen zu vergewissern, dass die Einwilligung durch den Träger der elterlichen Verantwortung für das Kind oder mit dessen Zustimmung erteilt wurde.\n(3) Absatz 1 lässt das allgemeine Vertragsrecht der Mitgliedstaaten, wie etwa die Vorschriften zur Gültigkeit, zum Zustandekommen oder zu den Rechtsfolgen eines Vertrags in Bezug auf ein Kind, unberührt.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art8",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 8",
+          "point": "",
+          "page": null,
+          "quote": "(1) Gilt Artikel 6 Absatz 1 Buchstabe a bei einem Angebot von Diensten der Informationsgesellschaft, das einem Kind direkt gemacht wird, so ist die Verarbeitung der personenbezogenen Daten des Kindes rechtmäßig, wenn das Kind das sechzehnte Lebensjahr vollendet hat. Hat das Kind noch nicht das sechzehnte Lebensjahr vollendet, so ist diese Verarbeitung nur rechtmäßig, sofern und soweit diese Einwilligung durch den Träger der elterlichen Verantwortung für das Kind oder mit dessen Zustimmung erteilt wird.\nDie Mitgliedstaaten können durch Rechtsvorschriften zu diesen Zwecken eine niedrigere Altersgrenze vorsehen, die jedoch nicht unter dem vollendeten dreizehnten Lebensjahr liegen darf.\n(2) Der Verantwortliche unternimmt unter Berücksichtigung der verfügbaren Technik angemessene Anstrengungen, um sich in solchen Fällen zu vergewissern, dass die Einwilligung durch den Träger der elterlichen Verantwortung für das Kind oder mit dessen Zustimmung erteilt wurde.\n(3) Absatz 1 lässt das allgemeine Vertragsrecht der Mitgliedstaaten, wie etwa die Vorschriften zur Gültigkeit, zum Zustandekommen oder zu den Rechtsfolgen eines Vertrags in Bezug auf ein Kind, unberührt."
+        }
+      ],
+      "seconds": 0.004051099997013807,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.004,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0041,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q37",
+      "split": "test",
+      "kind": "yes_no",
+      "question": "Darf unser Auftragsverarbeiter einen weiteren Subdienstleister für Kundendaten einschalten, ohne uns vorher zu fragen?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 28"
+        }
+      ],
+      "must_contain": [
+        "schriftliche Genehmigung"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 28"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 28"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 37"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 22"
+        }
+      ],
+      "status": "answered",
+      "answer": "(2) Der Auftragsverarbeiter nimmt keinen weiteren Auftragsverarbeiter ohne vorherige gesonderte oder allgemeine schriftliche Genehmigung des Verantwortlichen in Anspruch. Im Fall einer allgemeinen schriftlichen Genehmigung informiert der Auftragsverarbeiter den Verantwortlichen immer über jede beabsichtigte Änderung in Bezug auf die Hinzuziehung oder die Ersetzung anderer Auftragsverarbeiter, wodurch der Verantwortliche die Möglichkeit erhält, gegen derartige Änderungen Einspruch zu erheben.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art28:2",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 28",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Der Auftragsverarbeiter nimmt keinen weiteren Auftragsverarbeiter ohne vorherige gesonderte oder allgemeine schriftliche Genehmigung des Verantwortlichen in Anspruch. Im Fall einer allgemeinen schriftlichen Genehmigung informiert der Auftragsverarbeiter den Verantwortlichen immer über jede beabsichtigte Änderung in Bezug auf die Hinzuziehung oder die Ersetzung anderer Auftragsverarbeiter, wodurch der Verantwortliche die Möglichkeit erhält, gegen derartige Änderungen Einspruch zu erheben."
+        }
+      ],
+      "seconds": 0.0022464999929070473,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0022,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0022,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q38",
+      "split": "test",
+      "kind": "fact",
+      "question": "Ab welchem Datum gelten die Hochrisiko-Vorschriften der KI-Verordnung für KI-Systeme, die als Sicherheitsbauteile in regulierten Produkten nach Anhang I eingesetzt werden?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 113"
+        }
+      ],
+      "must_contain": [
+        "2. August 2028"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 74"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 2"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 43"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 71"
+        }
+      ],
+      "status": "answered",
+      "answer": "(8) Für die in Anhang III Nummer 1 der vorliegenden Verordnung genannten Hochrisiko-KI-Systeme, sofern diese Systeme für Strafverfolgungszwecke, Grenzmanagement und Justiz und Demokratie eingesetzt werden, und für die in Anhang III Nummern 6, 7 und 8 genannten Hochrisiko-KI-Systeme benennen die Mitgliedstaaten für die Zwecke dieser Verordnung als Marktüberwachungsbehörden entweder die nach der Verordnung (EU) 2016/679 oder der Richtlinie (EU) 2016/680 für den Datenschutz zuständigen Aufsichtsbehörden oder jede andere gemäß denselben Bedingungen wie den in den Artikeln 41 bis 44 der Richtlinie (EU) 2016/680 festgelegten benannte Behörde. Marktüberwachungstätigkeiten dürfen in keiner Weise die Unabhängigkeit von Justizbehörden beeinträchtigen oder deren Handlungen im Rahmen ihrer justiziellen Tätigkeit anderweitig beeinflussen.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art74:8",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 74",
+          "point": "Abs. 8",
+          "page": null,
+          "quote": "(8) Für die in Anhang III Nummer 1 der vorliegenden Verordnung genannten Hochrisiko-KI-Systeme, sofern diese Systeme für Strafverfolgungszwecke, Grenzmanagement und Justiz und Demokratie eingesetzt werden, und für die in Anhang III Nummern 6, 7 und 8 genannten Hochrisiko-KI-Systeme benennen die Mitgliedstaaten für die Zwecke dieser Verordnung als Marktüberwachungsbehörden entweder die nach der Verordnung (EU) 2016/679 oder der Richtlinie (EU) 2016/680 für den Datenschutz zuständigen Aufsichtsbehörden oder jede andere gemäß denselben Bedingungen wie den in den Artikeln 41 bis 44 der Richtlinie (EU) 2016/680 festgelegten benannte Behörde. Marktüberwachungstätigkeiten dürfen in keiner Weise die Unabhängigkeit von Justizbehörden beeinträchtigen oder deren Handlungen im Rahmen ihrer justiziellen Tätigkeit anderweitig beeinflussen."
+        }
+      ],
+      "seconds": 0.006915199992363341,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0069,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0069,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q39",
+      "split": "test",
+      "kind": "fact",
+      "question": "Innerhalb welcher Frist muss ein Anbieter einen schwerwiegenden Vorfall mit einem Hochrisiko-KI-System generell melden, und welche Frist gilt im Todesfall einer Person?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 73"
+        }
+      ],
+      "must_contain": [
+        "15 Tage",
+        "zehn Tage"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 73"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 25"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 50"
+        }
+      ],
+      "status": "answered",
+      "answer": "(4) Ungeachtet des Absatzes 2 erfolgt die Meldung im Falle des Todes einer Person unverzüglich nachdem der Anbieter oder der Betreiber einen kausalen Zusammenhang zwischen dem Hochrisiko-KI-System und dem schwerwiegenden Vorfall festgestellt hat, oder einen solchen vermutet, spätestens jedoch zehn Tage nach dem Datum, an dem der Anbieter oder gegebenenfalls der Betreiber von dem schwerwiegenden Vorfall Kenntnis erlangt hat.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art73:4",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 73",
+          "point": "Abs. 4",
+          "page": null,
+          "quote": "(4) Ungeachtet des Absatzes 2 erfolgt die Meldung im Falle des Todes einer Person unverzüglich nachdem der Anbieter oder der Betreiber einen kausalen Zusammenhang zwischen dem Hochrisiko-KI-System und dem schwerwiegenden Vorfall festgestellt hat, oder einen solchen vermutet, spätestens jedoch zehn Tage nach dem Datum, an dem der Anbieter oder gegebenenfalls der Betreiber von dem schwerwiegenden Vorfall Kenntnis erlangt hat."
+        }
+      ],
+      "seconds": 0.006167799991089851,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0062,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0062,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q40",
+      "split": "test",
+      "kind": "yes_no",
+      "question": "Müssen wir unser Personal informieren, bevor wir im Betrieb ein Hochrisiko-KI-System am Arbeitsplatz einführen?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        }
+      ],
+      "must_contain": [
+        "Arbeitnehmervertreter",
+        "Arbeitnehmer"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 16"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 11"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 20"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        }
+      ],
+      "status": "answered",
+      "answer": "Anbieter von Hochrisiko-KI-Systemen müssen\nf) sicherstellen, dass das Hochrisiko-KI-System dem betreffenden Konformitätsbewertungsverfahren gemäß Artikel 43 unterzogen wird, bevor es in Verkehr gebracht oder in Betrieb genommen wird;",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art16:f",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 16",
+          "point": "lit. f",
+          "page": null,
+          "quote": "Anbieter von Hochrisiko-KI-Systemen müssen\nf) sicherstellen, dass das Hochrisiko-KI-System dem betreffenden Konformitätsbewertungsverfahren gemäß Artikel 43 unterzogen wird, bevor es in Verkehr gebracht oder in Betrieb genommen wird;"
+        }
+      ],
+      "seconds": 0.0027415000076871365,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0027,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0027,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q41",
+      "split": "test",
+      "kind": "fact",
+      "question": "Welche Kennzeichnungspflicht gilt laut KI-Verordnung für Anbieter von Systemen, die synthetische Bilder, Videos, Ton oder Texte erzeugen?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 50"
+        }
+      ],
+      "must_contain": [
+        "maschinenlesbaren Format",
+        "künstlich erzeugt"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 50"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 2"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 25"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 111"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 111"
+        }
+      ],
+      "status": "answered",
+      "answer": "(2) Anbieter von KI-Systemen, einschließlich KI-Systemen mit allgemeinem Verwendungszweck, die synthetische Audio-, Bild-, Video- oder Textinhalte erzeugen, stellen sicher, dass die Ausgaben des KI-Systems in einem maschinenlesbaren Format gekennzeichnet und als künstlich erzeugt oder manipuliert erkennbar sind. Die Anbieter sorgen dafür, dass — soweit technisch möglich — ihre technischen Lösungen wirksam, interoperabel, belastbar und zuverlässig sind und berücksichtigen dabei die Besonderheiten und Beschränkungen der verschiedenen Arten von Inhalten, die Umsetzungskosten und den allgemein anerkannten Stand der Technik, wie er in den einschlägigen technischen Normen zum Ausdruck kommen kann. Diese Pflicht gilt nicht, soweit die KI-Systeme eine unterstützende Funktion für die Standardbearbeitung ausführen oder die vom Betreiber bereitgestellten Eingabedaten oder deren Semantik nicht wesentlich verändern oder wenn sie zur Aufdeckung, Verhütung, Ermittlung oder Verfolgung von Straftaten gesetzlich zugelassen sind.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art50:2",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 50",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Anbieter von KI-Systemen, einschließlich KI-Systemen mit allgemeinem Verwendungszweck, die synthetische Audio-, Bild-, Video- oder Textinhalte erzeugen, stellen sicher, dass die Ausgaben des KI-Systems in einem maschinenlesbaren Format gekennzeichnet und als künstlich erzeugt oder manipuliert erkennbar sind. Die Anbieter sorgen dafür, dass — soweit technisch möglich — ihre technischen Lösungen wirksam, interoperabel, belastbar und zuverlässig sind und berücksichtigen dabei die Besonderheiten und Beschränkungen der verschiedenen Arten von Inhalten, die Umsetzungskosten und den allgemein anerkannten Stand der Technik, wie er in den einschlägigen technischen Normen zum Ausdruck kommen kann. Diese Pflicht gilt nicht, soweit die KI-Systeme eine unterstützende Funktion für die Standardbearbeitung ausführen oder die vom Betreiber bereitgestellten Eingabedaten oder deren Semantik nicht wesentlich verändern oder wenn sie zur Aufdeckung, Verhütung, Ermittlung oder Verfolgung von Straftaten gesetzlich zugelassen sind."
+        }
+      ],
+      "seconds": 0.006044399997335859,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.006,
+        "model_seconds": 0.0,
+        "total_seconds": 0.006,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q42",
+      "split": "test",
+      "kind": "yes_no",
+      "question": "Kann eine Bank ihre gesetzliche Meldepflicht bei schweren IT-Vorfällen nach DORA an eine externe Firma abgeben, und wer trägt danach die Pflichtenstellung?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        }
+      ],
+      "must_contain": [
+        "Drittdienstleister",
+        "verantwortlich"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 36"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 59"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 62"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 57"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 75"
+        }
+      ],
+      "status": "answered",
+      "answer": "(2) Falls die Aufsichtsbehörde der Auffassung ist, dass die geplante Verarbeitung gemäß Absatz 1 nicht im Einklang mit dieser Verordnung stünde, insbesondere weil der Verantwortliche das Risiko nicht ausreichend ermittelt oder nicht ausreichend eingedämmt hat, unterbreitet sie dem Verantwortlichen und gegebenenfalls dem Auftragsverarbeiter innerhalb eines Zeitraums von bis zu acht Wochen nach Erhalt des Ersuchens um Konsultation entsprechende schriftliche Empfehlungen und kann ihre in Artikel 58 genannten Befugnisse ausüben. Diese Frist kann unter Berücksichtigung der Komplexität der geplanten Verarbeitung um sechs Wochen verlängert werden. Die Aufsichtsbehörde unterrichtet den Verantwortlichen oder gegebenenfalls den Auftragsverarbeiter über eine solche Fristverlängerung innerhalb eines Monats nach Eingang des Antrags auf Konsultation zusammen mit den Gründen für die Verzögerung. Diese Fristen können ausgesetzt werden, bis die Aufsichtsbehörde die für die Zwecke der Konsultation angeforderten Informationen erhalten hat.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art36:2",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 36",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Falls die Aufsichtsbehörde der Auffassung ist, dass die geplante Verarbeitung gemäß Absatz 1 nicht im Einklang mit dieser Verordnung stünde, insbesondere weil der Verantwortliche das Risiko nicht ausreichend ermittelt oder nicht ausreichend eingedämmt hat, unterbreitet sie dem Verantwortlichen und gegebenenfalls dem Auftragsverarbeiter innerhalb eines Zeitraums von bis zu acht Wochen nach Erhalt des Ersuchens um Konsultation entsprechende schriftliche Empfehlungen und kann ihre in Artikel 58 genannten Befugnisse ausüben. Diese Frist kann unter Berücksichtigung der Komplexität der geplanten Verarbeitung um sechs Wochen verlängert werden. Die Aufsichtsbehörde unterrichtet den Verantwortlichen oder gegebenenfalls den Auftragsverarbeiter über eine solche Fristverlängerung innerhalb eines Monats nach Eingang des Antrags auf Konsultation zusammen mit den Gründen für die Verzögerung. Diese Fristen können ausgesetzt werden, bis die Aufsichtsbehörde die für die Zwecke der Konsultation angeforderten Informationen erhalten hat."
+        }
+      ],
+      "seconds": 0.005323699995642528,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0053,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0053,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q43",
+      "split": "test",
+      "kind": "yes_no",
+      "question": "Wir sind eine Bank in Österreich – gilt für uns vorrangig DORA statt dem NISG 2026, und gilt dieser Vorrang auch für unsere externen IT-Anbieter?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 24"
+        }
+      ],
+      "must_contain": [
+        "2022/2554",
+        "IKT-Drittdienstleister"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 44"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4a"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 22"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 54"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 75"
+        }
+      ],
+      "status": "answered",
+      "answer": "Jedwede Übermittlung personenbezogener Daten, die bereits verarbeitet werden oder nach ihrer Übermittlung an ein Drittland oder eine internationale Organisation verarbeitet werden sollen, ist nur zulässig, wenn der Verantwortliche und der Auftragsverarbeiter die in diesem Kapitel niedergelegten Bedingungen einhalten und auch die sonstigen Bestimmungen dieser Verordnung eingehalten werden; dies gilt auch für die etwaige Weiterübermittlung personenbezogener Daten aus dem betreffenden Drittland oder der betreffenden internationalen Organisation an ein anderes Drittland oder eine andere internationale Organisation. Alle Bestimmungen dieses Kapitels sind anzuwenden, um sicherzustellen, dass das durch diese Verordnung gewährleistete Schutzniveau für natürliche Personen nicht untergraben wird.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art44",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 44",
+          "point": "",
+          "page": null,
+          "quote": "Jedwede Übermittlung personenbezogener Daten, die bereits verarbeitet werden oder nach ihrer Übermittlung an ein Drittland oder eine internationale Organisation verarbeitet werden sollen, ist nur zulässig, wenn der Verantwortliche und der Auftragsverarbeiter die in diesem Kapitel niedergelegten Bedingungen einhalten und auch die sonstigen Bestimmungen dieser Verordnung eingehalten werden; dies gilt auch für die etwaige Weiterübermittlung personenbezogener Daten aus dem betreffenden Drittland oder der betreffenden internationalen Organisation an ein anderes Drittland oder eine andere internationale Organisation. Alle Bestimmungen dieses Kapitels sind anzuwenden, um sicherzustellen, dass das durch diese Verordnung gewährleistete Schutzniveau für natürliche Personen nicht untergraben wird."
+        }
+      ],
+      "seconds": 0.0060172999947099015,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.006,
+        "model_seconds": 0.0,
+        "total_seconds": 0.006,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q44",
+      "split": "test",
+      "kind": "fact",
+      "question": "Wie oft muss eine Bank nach DORA ihren IKT-Risikomanagementrahmen überprüfen und ihre kritischen Systeme testen?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 24"
+        }
+      ],
+      "must_contain": [
+        "mindestens einmal jährlich"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 72"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 11"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 61"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 34"
+        }
+      ],
+      "status": "answered",
+      "answer": "(2) Mit dem System zur Beobachtung nach dem Inverkehrbringen müssen sich die einschlägigen Daten zur Leistung der Hochrisiko-KI-Systeme, die von den Anbietern oder den Betreibern bereitgestellt oder aus anderen Quellen erhoben werden können, über ihre gesamte Lebensdauer hinweg aktiv und systematisch erheben, dokumentieren und analysieren lassen, und der Anbieter muss damit die fortdauernde Einhaltung der in Kapitel III Abschnitt 2 genannten Anforderungen an die KI-Systeme bewerten können. Gegebenenfalls umfasst die Beobachtung nach dem Inverkehrbringen eine Analyse der Interaktion mit anderen KI-Systemen. Diese Pflicht gilt nicht für sensible operative Daten von Betreibern, die Strafverfolgungsbehörden sind.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art72:2",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 72",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Mit dem System zur Beobachtung nach dem Inverkehrbringen müssen sich die einschlägigen Daten zur Leistung der Hochrisiko-KI-Systeme, die von den Anbietern oder den Betreibern bereitgestellt oder aus anderen Quellen erhoben werden können, über ihre gesamte Lebensdauer hinweg aktiv und systematisch erheben, dokumentieren und analysieren lassen, und der Anbieter muss damit die fortdauernde Einhaltung der in Kapitel III Abschnitt 2 genannten Anforderungen an die KI-Systeme bewerten können. Gegebenenfalls umfasst die Beobachtung nach dem Inverkehrbringen eine Analyse der Interaktion mit anderen KI-Systemen. Diese Pflicht gilt nicht für sensible operative Daten von Betreibern, die Strafverfolgungsbehörden sind."
+        }
+      ],
+      "seconds": 0.005525799992028624,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0055,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0055,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q45",
+      "split": "test",
+      "kind": "fact",
+      "question": "Unser kritischer Cloud-Anbieter sitzt in den USA. Innerhalb welcher Frist muss er laut DORA eine Tochtergesellschaft in der EU gründen, damit wir ihn weiter nutzen dürfen?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 31"
+        }
+      ],
+      "must_contain": [
+        "zwölf Monaten",
+        "Tochterunternehmen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 26"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 12"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 36"
+        }
+      ],
+      "status": "answered",
+      "answer": "(5) Erweisen sich die gemäß Absatz 4 Buchstaben a bis d und f ergriffenen Durchsetzungsmaßnahmen als unwirksam, so stellen die Mitgliedstaaten sicher, dass ihre zuständigen Behörden befugt sind, eine Frist festzusetzen, innerhalb derer die wesentliche Einrichtung die erforderlichen Maßnahmen ergreifen muss, um die Mängel zu beheben oder die Anforderungen dieser Behörden zu erfüllen. Für den Fall, dass die geforderten Maßnahmen nicht innerhalb der gesetzten Frist ergriffen werden, stellen die Mitgliedstaaten sicher, dass ihre zuständigen Behörden befugt sind,\na) die Zertifizierung oder Genehmigung für einen Teil oder alle von der wesentlichen Einrichtung erbrachten einschlägigen Dienste oder Tätigkeiten vorübergehend auszusetzen oder eine Zertifizierungs- oder Genehmigungsstelle oder ein Gericht im Einklang mit dem nationalen Recht aufzufordern, die Zertifizierung oder Genehmigung vorübergehend auszusetzen;",
+      "citations": [
+        {
+          "passage_id": "nis2:art32:5.a",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 32",
+          "point": "Abs. 5 lit. a",
+          "page": null,
+          "quote": "(5) Erweisen sich die gemäß Absatz 4 Buchstaben a bis d und f ergriffenen Durchsetzungsmaßnahmen als unwirksam, so stellen die Mitgliedstaaten sicher, dass ihre zuständigen Behörden befugt sind, eine Frist festzusetzen, innerhalb derer die wesentliche Einrichtung die erforderlichen Maßnahmen ergreifen muss, um die Mängel zu beheben oder die Anforderungen dieser Behörden zu erfüllen. Für den Fall, dass die geforderten Maßnahmen nicht innerhalb der gesetzten Frist ergriffen werden, stellen die Mitgliedstaaten sicher, dass ihre zuständigen Behörden befugt sind,\na) die Zertifizierung oder Genehmigung für einen Teil oder alle von der wesentlichen Einrichtung erbrachten einschlägigen Dienste oder Tätigkeiten vorübergehend auszusetzen oder eine Zertifizierungs- oder Genehmigungsstelle oder ein Gericht im Einklang mit dem nationalen Recht aufzufordern, die Zertifizierung oder Genehmigung vorübergehend auszusetzen;"
+        }
+      ],
+      "seconds": 0.0052137000020593405,
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0052,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0052,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q46",
+      "split": "test",
+      "kind": "not_found",
+      "question": "Wie hoch ist der gesetzliche Höchstbetrag in Euro für Geldbußen gegen eine Bank bei einem Verstoß gegen DORA?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 83"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        }
+      ],
+      "status": "answered",
+      "answer": "(5) Bei Verstößen gegen die folgenden Bestimmungen werden im Einklang mit Absatz 2 Geldbußen von bis zu 20 000 000 EUR oder im Fall eines Unternehmens von bis zu 4 % seines gesamten weltweit erzielten Jahresumsatzes des vorangegangenen Geschäftsjahrs verhängt, je nachdem, welcher der Beträge höher ist:\na) die Grundsätze für die Verarbeitung, einschließlich der Bedingungen für die Einwilligung, gemäß den Artikeln 5, 6, 7 und 9;\nb) die Rechte der betroffenen Person gemäß den Artikeln 12 bis 22;\nc) die Übermittlung personenbezogener Daten an einen Empfänger in einem Drittland oder an eine internationale Organisation gemäß den Artikeln 44 bis 49;\nd) alle Pflichten gemäß den Rechtsvorschriften der Mitgliedstaaten, die im Rahmen des Kapitels IX erlassen wurden;\ne) Nichtbefolgung einer Anweisung oder einer vorübergehenden oder endgültigen Beschränkung oder Aussetzung der Datenübermittlung durch die Aufsichtsbehörde gemäß Artikel 58 Absatz 2 oder Nichtgewährung des Zugangs unter Verstoß gegen Artikel 58 Absatz 1.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art83:5",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 83",
+          "point": "Abs. 5",
+          "page": null,
+          "quote": "(5) Bei Verstößen gegen die folgenden Bestimmungen werden im Einklang mit Absatz 2 Geldbußen von bis zu 20 000 000 EUR oder im Fall eines Unternehmens von bis zu 4 % seines gesamten weltweit erzielten Jahresumsatzes des vorangegangenen Geschäftsjahrs verhängt, je nachdem, welcher der Beträge höher ist:\na) die Grundsätze für die Verarbeitung, einschließlich der Bedingungen für die Einwilligung, gemäß den Artikeln 5, 6, 7 und 9;\nb) die Rechte der betroffenen Person gemäß den Artikeln 12 bis 22;\nc) die Übermittlung personenbezogener Daten an einen Empfänger in einem Drittland oder an eine internationale Organisation gemäß den Artikeln 44 bis 49;\nd) alle Pflichten gemäß den Rechtsvorschriften der Mitgliedstaaten, die im Rahmen des Kapitels IX erlassen wurden;\ne) Nichtbefolgung einer Anweisung oder einer vorübergehenden oder endgültigen Beschränkung oder Aussetzung der Datenübermittlung durch die Aufsichtsbehörde gemäß Artikel 58 Absatz 2 oder Nichtgewährung des Zugangs unter Verstoß gegen Artikel 58 Absatz 1."
+        }
+      ],
+      "seconds": 0.0035675999970408157,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": false,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0036,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0036,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q47",
+      "split": "test",
+      "kind": "not_found",
+      "question": "Unter welcher Hotline-Telefonnummer melden wir eine Datenpanne bei der österreichischen Datenschutzbehörde laut DSGVO?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 21"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 44"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 83"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 60"
+        }
+      ],
+      "status": "answered",
+      "answer": "(2) Besteht Grund zur Annahme, dass ein Verstoß einer wesentlichen oder wichtigen Einrichtung gegen die in den §§ 32 und 34 festgelegten Verpflichtungen eine Verletzung des Schutzes personenbezogener Daten zur Folge hat, die gemäß Art. 33 DSGVO zu melden ist, hat die Cybersicherheitsbehörde unverzüglich, möglichst innerhalb von 72 Stunden, die Datenschutzbehörde zu unterrichten. Betrifft die Verletzung des Schutzes personenbezogener Daten Betroffene in einem anderen Mitgliedstaat der Europäischen Union, hat die Cybersicherheitsbehörde ebenfalls die Datenschutzbehörde zu unterrichten.",
+      "citations": [
+        {
+          "passage_id": "nisg:par21:2",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 21",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Besteht Grund zur Annahme, dass ein Verstoß einer wesentlichen oder wichtigen Einrichtung gegen die in den §§ 32 und 34 festgelegten Verpflichtungen eine Verletzung des Schutzes personenbezogener Daten zur Folge hat, die gemäß Art. 33 DSGVO zu melden ist, hat die Cybersicherheitsbehörde unverzüglich, möglichst innerhalb von 72 Stunden, die Datenschutzbehörde zu unterrichten. Betrifft die Verletzung des Schutzes personenbezogener Daten Betroffene in einem anderen Mitgliedstaat der Europäischen Union, hat die Cybersicherheitsbehörde ebenfalls die Datenschutzbehörde zu unterrichten."
+        }
+      ],
+      "seconds": 0.003966599993873388,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": false,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.004,
+        "model_seconds": 0.0,
+        "total_seconds": 0.004,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q48",
+      "split": "test",
+      "kind": "not_found",
+      "question": "Ab genau wie vielen Stunden Systemausfall gilt ein Vorfall nach dem Wortlaut des NISG 2026 automatisch als erheblich?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 51"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 86"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 113"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 2"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 2"
+        }
+      ],
+      "status": "answered",
+      "answer": "(7) Qualifizierte Stellen gemäß § 18 Abs. 1 NISG in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2018 gelten ab Inkrafttreten dieses Bundesgesetzes bis nach Ablauf von zwölf Monaten nach Inkrafttreten der gemäß § 7 Abs. 6 zu erlassenden Verordnung als unabhängige Stellen gemäß § 7, wobei sie sich zur Prüfung der Umsetzung der Risikomanagementmaßnahmen gemäß § 33 Abs. 2 der von ihnen eingesetzten Prüfer gemäß § 4 QuaSteV in der Fassung der Verordnung BGBl. II Nr. 226/2019 zu bedienen haben. § 7 Abs. 4 gilt sinngemäß.",
+      "citations": [
+        {
+          "passage_id": "nisg:par51:7",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 51",
+          "point": "Abs. 7",
+          "page": null,
+          "quote": "(7) Qualifizierte Stellen gemäß § 18 Abs. 1 NISG in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2018 gelten ab Inkrafttreten dieses Bundesgesetzes bis nach Ablauf von zwölf Monaten nach Inkrafttreten der gemäß § 7 Abs. 6 zu erlassenden Verordnung als unabhängige Stellen gemäß § 7, wobei sie sich zur Prüfung der Umsetzung der Risikomanagementmaßnahmen gemäß § 33 Abs. 2 der von ihnen eingesetzten Prüfer gemäß § 4 QuaSteV in der Fassung der Verordnung BGBl. II Nr. 226/2019 zu bedienen haben. § 7 Abs. 4 gilt sinngemäß."
+        }
+      ],
+      "seconds": 0.0034834999969461933,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": false,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0035,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0035,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q49",
+      "split": "test",
+      "kind": "not_found",
+      "question": "Welche Mindestdeckungssumme für eine Haftpflichtversicherung müssen Anbieter von Hochrisiko-KI-Systemen laut KI-Verordnung abschließen?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4a"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4a"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4a"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4a"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 4a"
+        }
+      ],
+      "status": "answered",
+      "answer": "(1) Soweit dies zur Erkennung und Korrektur von Verzerrungen im Zusammenhang mit Hochrisiko-KI-Systemen im Einklang mit Artikel 10 Absatz 2 Buchstaben f und g dieser Verordnung unbedingt erforderlich ist, dürfen die Anbieter solcher Systeme ausnahmsweise besondere Kategorien personenbezogener Daten verarbeiten, wobei sie angemessene Vorkehrungen zum Schutz der Grundrechte und Grundfreiheiten natürlicher Personen treffen müssen. Zusätzlich zu den Bestimmungen der Verordnungen (EU) 2016/679 und (EU) 2018/1725 und der Richtlinie (EU) 2016/680, soweit zutreffend, müssen sämtliche der folgenden Bedingungen erfüllt sein, damit eine solche Verarbeitung stattfinden darf:\na) Die Erkennung und Korrektur von Verzerrungen kann durch die Verarbeitung anderer Daten, einschließlich synthetischer oder anonymisierter Daten, nicht effektiv durchgeführt werden,",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art4a:1.a",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 4a",
+          "point": "Abs. 1 lit. a",
+          "page": null,
+          "quote": "(1) Soweit dies zur Erkennung und Korrektur von Verzerrungen im Zusammenhang mit Hochrisiko-KI-Systemen im Einklang mit Artikel 10 Absatz 2 Buchstaben f und g dieser Verordnung unbedingt erforderlich ist, dürfen die Anbieter solcher Systeme ausnahmsweise besondere Kategorien personenbezogener Daten verarbeiten, wobei sie angemessene Vorkehrungen zum Schutz der Grundrechte und Grundfreiheiten natürlicher Personen treffen müssen. Zusätzlich zu den Bestimmungen der Verordnungen (EU) 2016/679 und (EU) 2018/1725 und der Richtlinie (EU) 2016/680, soweit zutreffend, müssen sämtliche der folgenden Bedingungen erfüllt sein, damit eine solche Verarbeitung stattfinden darf:\na) Die Erkennung und Korrektur von Verzerrungen kann durch die Verarbeitung anderer Daten, einschließlich synthetischer oder anonymisierter Daten, nicht effektiv durchgeführt werden,"
+        }
+      ],
+      "seconds": 0.005758600003900938,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": false,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0057,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0058,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "q50",
+      "split": "test",
+      "kind": "not_found",
+      "question": "Ab welcher Mitarbeiterzahl schreibt das NISG 2026 eine verpflichtende ISO-27001-Zertifizierung für österreichische Unternehmen vor?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 18"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Anhang II"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Anhang II"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 24"
+        }
+      ],
+      "status": "answered",
+      "answer": "(1) Die ENISA nimmt in Zusammenarbeit mit der Kommission und der Kooperationsgruppe einen zweijährlichen Bericht über den Stand der Cybersicherheit in der Union an und legt diesen Bericht dem Europäischen Parlament vor. Dieser Bericht wird unter anderem in maschinenlesbaren Daten zur Verfügung gestellt und muss Folgendes enthalten:\na) eine Bewertung der Cybersicherheitsrisiken auf Unionsebene unter Berücksichtigung der Cyberbedrohungslandschaft;\nb) eine Bewertung der Entwicklung von Cybersicherheitskapazitäten im öffentlichen und im privaten Sektor in der gesamten Union;\nc) eine Bewertung des allgemeinen Grads der Sensibilisierung für Cybersicherheit und der Cyberhygiene bei Bürgerinnen und Bürgern und Einrichtungen, einschließlich kleiner und mittlerer Unternehmen;\nd) eine aggregierte Bewertung der Ergebnisse der Peer Reviews gemäß Artikel 19;\ne) eine aggregierte Bewertung des Entwicklungsstands der Cybersicherheitskapazitäten und -ressourcen in der gesamten Union, einschließlich derjenigen auf Sektorenebene, sowie des Ausmaßes, in dem die nationalen Cybersicherheitsstrategien der Mitgliedstaaten aufeinander abgestimmt sind.",
+      "citations": [
+        {
+          "passage_id": "nis2:art18:1",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 18",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Die ENISA nimmt in Zusammenarbeit mit der Kommission und der Kooperationsgruppe einen zweijährlichen Bericht über den Stand der Cybersicherheit in der Union an und legt diesen Bericht dem Europäischen Parlament vor. Dieser Bericht wird unter anderem in maschinenlesbaren Daten zur Verfügung gestellt und muss Folgendes enthalten:\na) eine Bewertung der Cybersicherheitsrisiken auf Unionsebene unter Berücksichtigung der Cyberbedrohungslandschaft;\nb) eine Bewertung der Entwicklung von Cybersicherheitskapazitäten im öffentlichen und im privaten Sektor in der gesamten Union;\nc) eine Bewertung des allgemeinen Grads der Sensibilisierung für Cybersicherheit und der Cyberhygiene bei Bürgerinnen und Bürgern und Einrichtungen, einschließlich kleiner und mittlerer Unternehmen;\nd) eine aggregierte Bewertung der Ergebnisse der Peer Reviews gemäß Artikel 19;\ne) eine aggregierte Bewertung des Entwicklungsstands der Cybersicherheitskapazitäten und -ressourcen in der gesamten Union, einschließlich derjenigen auf Sektorenebene, sowie des Ausmaßes, in dem die nationalen Cybersicherheitsstrategien der Mitgliedstaaten aufeinander abgestimmt sind."
+        }
+      ],
+      "seconds": 0.003509899994242005,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": false,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-19T14:09:01Z",
+        "model": "baseline",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.0035,
+        "model_seconds": 0.0,
+        "total_seconds": 0.0035,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "tries": 0,
+        "refusals": [],
+        "searches": 1
+      }
+    }
+  ]
+}

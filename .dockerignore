@@ -1,0 +1,10 @@
+# Only what the image needs. Everything else stays out: .env, data/, team/, .git, tests, ...
+*
+!pyproject.toml
+!uv.lock
+!models.toml
+!packs
+!src
+**/__pycache__
+# Local group assignments stay on the host.
+packs/*/users.toml
