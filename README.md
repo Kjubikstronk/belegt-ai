@@ -1,14 +1,45 @@
 # Belegt
 
-Ask a question in German and read the highlighted passage beside the answer. Belegt checks each quote against the source text before showing it. A matching quote can still be interpreted incorrectly.
+**Ask a question about EU or Austrian IT law in everyday German. Get an answer with the exact sentence from the law beside it.**
 
-[Watch the short demo](docs/demo.gif) · [Try it locally](#try-it) · [Compare retrieval methods](#retrieval-results)
+[![Belegt answers a question about AI at work and highlights the sentence in the EU AI Act. Asked about a fee the law doesn't mention, it says it found nothing.](docs/demo.gif)](docs/demo.mp4)
+
+*The real page, with answers replayed from a [recorded test run](evals/results/20261219T132214Z_eu-recht_dev_qwen-4b.json) and the waiting time sped up.*
+
+[Watch the video (1 min)](docs/demo.mp4) · [Explained without jargon, English and German](docs/explained.md) · [Try it](#try-it) · [Test results](docs/results.md)
+
+## What it does
+
+AI assistants can sound sure and still be wrong. With laws, that gets expensive. Belegt (German for "backed by evidence") handles it differently:
+
+- **It shows its source.** Each answer comes with the passage it relies on, with the quote highlighted.
+- **Code checks the quote.** A plain Python function compares it with the source text. If the words aren't there, the answer isn't shown.
+- **It can say "I found nothing".** Questions the documents don't answer are part of the tests.
+- **It runs on a laptop.** The default AI models are free and local, so questions and documents stay on the computer.
+
+The check proves that the quote is real. The answer can still draw the wrong conclusion from it, so the source is always there to read.
+
+## How well it works
+
+On 25 test questions kept out of tuning, with the default models ([recorded run](evals/results/20261219T144629Z_eu-recht_test_qwen-4b.json)):
+
+| | Result |
+|---|---:|
+| Answers citing the right section of the law | 18 of 20 |
+| Answers whose text or quotes contain the required facts | 17 of 20 |
+| Questions the laws don't answer, correctly turned down | 5 of 5 |
+| Typical (median) time per answer, laptop without a graphics card | 37 s |
+
+This is a small test: one question changes the first two rows by five points. [All models compared, with their mistakes](docs/results.md).
 
 ## How it works
 
-The Python service splits documents into passages with section references. PostgreSQL and pgvector retrieve relevant passages. A local language model drafts an answer, and Python checks its citations. FastAPI serves the API and the German interface together.
+1. **Prepare.** The laws are split into passages that keep their section number.
+2. **Search.** PostgreSQL with pgvector finds the five passages closest in meaning to the question.
+3. **Answer.** A local language model picks quotes from them and writes a short answer.
+4. **Check.** Python compares every quote with the source, and every number in the answer with the quotes, the question and the source label. If something doesn't match, the model gets one more try. After that the reply is "not found".
 
-The default models run locally through Ollama. [Model settings](models.toml) also support OpenAI-compatible endpoints. Paid models are blocked by default.
+**Built with** Python, FastAPI, PostgreSQL and pgvector, Ollama, Docker, and plain HTML, CSS and JavaScript. AI assistants can connect through [MCP](#from-an-ai-assistant), and [documents can be limited to groups](#who-may-read-what). [Model settings](models.toml) also support OpenAI-compatible endpoints. Paid models are blocked by default.
 
 ## Document packs
 
@@ -26,7 +57,7 @@ uv sync
 uv run uvicorn belegt.api:demo --factory
 ```
 
-Open <http://127.0.0.1:8000/>. Try “Ist laute Arbeit am Sonntag erlaubt?” to see the highlighted rule. Then ask “Wie hoch ist die Miete?” to see what happens when the demo finds no match. [Replay both questions](docs/demo.gif) or explore the [API](http://127.0.0.1:8000/docs).
+Open <http://127.0.0.1:8000/>. Try “Ist laute Arbeit am Sonntag erlaubt?” to see the highlighted rule. Then ask “Wie hoch ist die Miete?” to see what happens when the demo finds no match. You can also explore the [API](http://127.0.0.1:8000/docs).
 
 ### With a real model
 
