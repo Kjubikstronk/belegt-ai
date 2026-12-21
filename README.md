@@ -2,11 +2,11 @@
 
 **Ask a question about EU or Austrian IT law in everyday German. Get an answer with the exact sentence from the law beside it.**
 
-[![Belegt answers a question about AI at work and highlights the sentence in the EU AI Act. Asked about a fee the law doesn't mention, it says it found nothing.](docs/demo.gif)](docs/demo.mp4)
+[![Belegt answers a question about AI at work and highlights the sentence in the EU AI Act. Asked about a fee the law doesn't mention, it says it found nothing.](docs/demo.gif)](https://github.com/user-attachments/assets/0f6e6839-89fc-461e-bd2b-5edbee6cd1b3)
 
 *The real page, with answers replayed from a [recorded test run](evals/results/20261219T132214Z_eu-recht_dev_qwen-4b.json) and the waiting time sped up.*
 
-[Watch the video (1 min)](docs/demo.mp4) · [Explained without jargon, English and German](docs/explained.md) · [Try it](#try-it) · [Test results](docs/results.md)
+[Watch the video (1 min)](https://github.com/user-attachments/assets/0f6e6839-89fc-461e-bd2b-5edbee6cd1b3) · [Explained without jargon, English and German](docs/explained.md) · [Try it](#try-it) · [Test results](docs/results.md)
 
 ## What it does
 
@@ -18,6 +18,10 @@ AI assistants can sound sure and still be wrong. With laws, that gets expensive.
 - **It runs on a laptop.** The default AI models are free and local, so questions and documents stay on the computer.
 
 The check proves that the quote is real. The answer can still draw the wrong conclusion from it, so the source is always there to read.
+
+The full video, one minute, no sound:
+
+https://github.com/user-attachments/assets/0f6e6839-89fc-461e-bd2b-5edbee6cd1b3
 
 ## How well it works
 
