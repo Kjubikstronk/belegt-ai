@@ -44,7 +44,7 @@ The database is Postgres with pgvector. `index` puts each passage into it with i
 
 ### With Docker, in one command
 
-With [Ollama](https://ollama.com) running and both models pulled (`ollama pull qwen3.5:4b`, `ollama pull qwen3-embedding:0.6b`), `docker compose up` starts the database and the page at <http://127.0.0.1:8000/>. The first start puts the passages into the index, later starts only what changed. Ollama stays on your computer: the container reaches it at `host.docker.internal`, and `BELEGT_OLLAMA_URL` in `.env` changes that. Tried with Docker Desktop. On Linux, Ollama must listen on an address the container can reach (`OLLAMA_HOST`), which is not tested yet.
+With [Ollama](https://ollama.com) running and both models pulled (`ollama pull qwen3.5:4b`, `ollama pull qwen3-embedding:0.6b`), `docker compose up --build` starts the database and the page at <http://127.0.0.1:8000/>. The first start puts the passages into the index, later starts only what changed. Keep `--build`: without it, Docker reuses the image it built before, so after a `git pull` the old code and the old passages keep running. Ollama stays on your computer: the container reaches it at `host.docker.internal`, and `BELEGT_OLLAMA_URL` in `.env` changes that. Tried with Docker Desktop. On Linux, Ollama must listen on an address the container can reach (`OLLAMA_HOST`), which is not tested yet.
 
 ### From an AI assistant
 
