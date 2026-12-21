@@ -121,6 +121,81 @@ def test_numbers_in_the_answer_come_from_the_quotes(text, status):
     assert answerer.ask("Haben wir 48 Stunden Zeit?").status == status
 
 
+@pytest.mark.parametrize(
+    ("text", "status"),
+    [
+        ("Innerhalb von 24 Stunden, den Abschlussbericht nach einem Monat.", "not_found"),
+        ("Innerhalb von 24 Stunden, spätestens nach drei Tagen.", "not_found"),
+        ("Innerhalb von 24 Stunden. Eine Meldung genügt.", "answered"),  # an article, no deadline
+    ],
+)
+def test_a_deadline_in_words_has_to_be_in_a_quote_too(text, status):
+    # "Art. 1" in the source is a 1, but not "ein Monat"
+    draft = reply((1, REPORT), answer=text)
+    assert ask(Model(draft, draft)).status == status
+
+
+def test_a_deadline_in_words_may_be_written_differently_than_in_the_quote():
+    rule = "Der Abschlussbericht ist spätestens einen Monat nach der Meldung zu übermitteln."
+    for text in ("Spätestens nach einem Monat.", "Spätestens nach 1 Monat."):
+        assert ask(Model(reply((1, rule), answer=text)), rule).status == "answered"
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Innerhalb von 24 Stunden, danach bleibt noch ein weiterer Monat.",  # a word in between
+        "Innerhalb von 24 Stunden, den Abschlussbericht nach achtzehn Monaten.",
+        "Innerhalb von zweiundsiebzig Stunden.",
+        "Within 24 hours, and the final report within one month.",  # an English answer
+        "Innerhalb von 24 Tagen.",  # the quote has 24 with another unit
+    ],
+)
+def test_more_ways_to_write_a_deadline_without_a_quote(text):
+    draft = reply((1, REPORT), answer=text)
+    assert ask(Model(draft, draft)).status == "not_found"
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Within twenty-four hours.",
+        "Innerhalb von vierundzwanzig Stunden.",
+        "Innerhalb von 24 vollen Stunden.",
+        "Innerhalb von 24 Stunden, auch an Tagen mit wenig Betrieb.",  # "an" is no number
+    ],
+)
+def test_the_same_deadline_in_other_words_is_proven(text):
+    assert ask(Model(reply((1, REPORT), answer=text))).status == "answered"
+
+
+@pytest.mark.parametrize(
+    ("rule", "text"),
+    [
+        ("Die Behörde prüft die Pläne mindestens einmal jährlich.", "At least once a year."),
+        ("Die Meldung erfolgt binnen zehn Werktagen.", "Within ten working days."),
+    ],
+)
+def test_english_words_that_are_seldom_a_deadline_are_not_checked(rule, text):
+    assert ask(Model(reply((1, rule), answer=text)), rule).status == "answered"
+
+
+def test_a_number_without_a_unit_in_the_quote_may_get_one():
+    fine = "Die Frist nach Absatz 3 beträgt 72."
+    draft = reply((1, fine), answer="Die Frist beträgt 72 Stunden.")
+    assert ask(Model(draft), fine).status == "answered"
+
+
+def test_a_longer_word_after_the_number_is_no_deadline():
+    fine = "Die Geldbuße beträgt bis zu 2 % des gesamten weltweiten Jahresumsatzes."
+    assert ask(Model(reply((1, fine), answer="Bis zu 2 % eines Jahresumsatzes.")), fine).status == (
+        "answered"
+    )
+    turnover = "Die Geldbuße beträgt bis zu 2 % eines Jahresumsatzes."
+    made_up = reply((1, turnover), answer="Die Meldung ist nach einem Jahr fällig.")
+    assert ask(Model(made_up, made_up), turnover).status == "not_found"
+
+
 def test_big_numbers_may_be_grouped_differently():
     fine = "Die Geldbuße beträgt höchstens 10\u00a0000\u00a0000 EUR oder 2 % des Umsatzes."
     draft = reply((1, fine), answer="Höchstens 10.000.000 EUR oder 2 %.")

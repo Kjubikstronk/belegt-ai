@@ -110,10 +110,71 @@ def _numbers(text: str) -> set[str]:
     return set(re.findall(r"\d+(?:,\d+)?", text))
 
 
+def _number_words() -> dict[str, str]:
+    """German and English number words from 1 to 99: "zweiundsiebzig" and "seventy-two" are 72."""
+    de_ones = "ein zwei drei vier fünf sechs sieben acht neun".split()
+    de_teens = "zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn"
+    de_tens = "zwanzig dreißig vierzig fünfzig sechzig siebzig achtzig neunzig".split()
+    en_ones = "one two three four five six seven eight nine".split()
+    en_teens = "ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen"
+    en_tens = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+    # Not "a" ("once a year") and not "an" ("an Tagen"): they are seldom a number.
+    words = dict.fromkeys(["eine", "einen", "einem", "einer", "eines"], 1)
+    for ones, teens, tens, join in (
+        (de_ones, de_teens, de_tens, lambda one, ten: f"{one}und{ten}"),
+        (en_ones, en_teens, en_tens, lambda one, ten: f"{ten}-{one}"),
+    ):
+        words.update({w: n for n, w in enumerate(ones, 1)})
+        words.update({w: n for n, w in enumerate(teens.split(), 10)})
+        for t, ten in enumerate(tens, 2):
+            words[ten] = t * 10
+            words.update({join(one, ten): t * 10 + n for n, one in enumerate(ones, 1)})
+    return {w: str(n) for w, n in words.items()}
+
+
+_NUMBER_WORDS = _number_words()
+_UNITS = {  # the stem as written, and what it means
+    "stunde": "stunde", "hour": "stunde",
+    "werktag": "werktag", "arbeitstag": "arbeitstag",  # "working day" can mean either
+    "kalendertag": "tag", "tag": "tag", "day": "tag",
+    "woche": "woche", "week": "woche",
+    "monat": "monat", "month": "monat",
+    "jahr": "jahr", "year": "jahr",
+}  # fmt: skip
+# Words that may stand between the number and the unit: "einen weiteren Monat".
+_BETWEEN = r"(?:(?:weitere[nmrs]?|volle[nmrs]?|ganze[nmrs]?|additional|further|full)\s+)?"
+# Only the endings, so "eines Jahresumsatzes" is no deadline.
+_UNIT = rf"({'|'.join(sorted(_UNITS, key=len, reverse=True))})(?:e[ns]?|n|s)?\b"
+_NUMBER = "|".join(sorted(_NUMBER_WORDS, key=len, reverse=True))
+_DURATION = re.compile(rf"\b(\d+|{_NUMBER})\s+{_BETWEEN}{_UNIT}", re.IGNORECASE)
+
+
+def _durations(text: str) -> dict[tuple[str, str], str]:
+    """Deadlines as (number, unit): "einen Monat", "1 Monat" and "one month" are the same."""
+    return {
+        (_NUMBER_WORDS.get(m[1].lower(), m[1]), _UNITS[m[2].lower()]): m[0]
+        for m in _DURATION.finditer(text)
+    }
+
+
 def unproven_numbers(answer: str, question: str, citations: Sequence[Citation]) -> list[str]:
-    """Deadlines and fines are what people act on, so each has to be in a quote."""
+    """Deadlines and fines are what people act on, so each has to be in a quote.
+
+    A deadline is checked together with its unit. In words ("einen Monat") it has to be in a
+    quote with the same unit, because a bare 1 is in almost every source ("Abs. 1"). In digits
+    it is wrong when the quote has the same number with another unit: "72 Tage" for "72 Stunden".
+    """
     sources = [f"{c.quote} | {c.doc_title} | {c.section} | {c.point}" for c in citations]
-    return sorted(_numbers(answer) - _numbers(" | ".join([question, *sources])))
+    known = " | ".join([question, *sources])
+    digits = _numbers(answer) - _numbers(known)
+    proven = _durations(known)
+    numbers_with_a_unit = {number for number, _ in proven}
+    deadlines = {
+        text
+        for (number, unit), text in _durations(answer).items()
+        if (number, unit) not in proven and (not text[0].isdigit() or number in numbers_with_a_unit)
+    }
+    return sorted(digits | deadlines)
 
 
 @dataclass
