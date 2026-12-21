@@ -1,6 +1,6 @@
 # Belegt, explained without jargon
 
-[English](#english) · [Deutsch](#deutsch) · [Video (1 min)](https://github.com/user-attachments/assets/0f6e6839-89fc-461e-bd2b-5edbee6cd1b3)
+[English](#english) · [Deutsch](#deutsch) · [Video (1 min)](../README.md#the-full-video)
 
 ## English
 
