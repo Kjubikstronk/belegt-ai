@@ -265,6 +265,20 @@ def test_wrong_answer_with_right_quote_fails_facts_in_answer():
     assert r.facts is True
 
 
+def test_a_fact_may_be_written_in_german_or_in_english():
+    def has(text, *facts):
+        answer = Answer(
+            question="?", status="answered", text=text, citations=[], model="m", seconds=0
+        )
+        return contains_all_facts(answer, facts, include_quotes=False)
+
+    deadline = "72 Stunden|72 hours"
+    assert has("Within 72 hours.", deadline) and has("Binnen 72 Stunden.", deadline)
+    assert not has("Within 172 hours.", deadline)
+    assert not has("Within 72 hours.", deadline, "24 Stunden|24 hours")  # every fact counts
+    assert has("Up to EUR 35,000,000.", "35 000 000 EUR|EUR 35 000 000")
+
+
 def test_fact_matching_respects_word_and_number_boundaries_and_thousands():
     def ans(text: str) -> Answer:
         return Answer(

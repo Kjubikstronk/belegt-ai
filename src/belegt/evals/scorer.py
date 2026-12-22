@@ -127,8 +127,12 @@ def normalize_section(section: str) -> str:
 
 
 def _normalize_text(text: str) -> str:
-    """Collapse spaces, casefold, and drop thousands separators (10.000.000 == 10 000 000)."""
+    """Collapse spaces, casefold, and drop thousands separators (10.000.000 == 10 000 000).
+
+    The English 10,000,000 counts too, but only with two commas: "1,400" could be a decimal.
+    """
     text = re.sub(r"\s+", " ", text).strip().casefold()
+    text = re.sub(r"(?<!\d)\d{1,3}(?:,\d{3}){2,}(?!\d)", lambda m: m[0].replace(",", ""), text)
     return re.sub(r"(?<=\d)[. ](?=\d{3}(?:[. ]\d{3})*(?!\d))", "", text)
 
 
@@ -159,11 +163,15 @@ def matches_expected(doc_id: str, section: str, expected: Sequence[ExpectedSourc
 def contains_all_facts(
     answer: Answer, must_contain: Sequence[str], *, include_quotes: bool = True
 ) -> bool:
+    """Every fact has to be there. "72 Stunden|72 hours" is one fact, in German or in English."""
     if answer.status != "answered" or not must_contain:
         return False
     parts = [answer.text, *(c.quote for c in answer.citations)] if include_quotes else [answer.text]
     haystack = _normalize_text(" ".join(parts))
-    return all(_has_token(haystack, _normalize_text(item)) for item in must_contain)
+    return all(
+        any(_has_token(haystack, _normalize_text(form)) for form in fact.split("|"))
+        for fact in must_contain
+    )
 
 
 def load_questions(

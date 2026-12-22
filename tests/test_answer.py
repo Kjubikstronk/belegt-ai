@@ -1,9 +1,10 @@
 import json
+from pathlib import Path
 
 import pytest
 
 from belegt.answer import ModelAnswerer
-from belegt.answer.answerer import NOT_FOUND, SYSTEM
+from belegt.answer.answerer import NOT_FOUND, NOT_FOUND_EN, SYSTEM, SYSTEM_EN, is_english
 from belegt.contract import Hit, Passage
 from belegt.models import InvalidJsonReply, ModelUnavailable, PaidModelBlocked, TokenUsage
 
@@ -209,6 +210,44 @@ def test_millions_may_be_written_as_a_word(text, status):
     fine = "Die Geldbuße beträgt höchstens 7 500 000 EUR."
     draft = reply((1, fine), answer=text)
     assert ask(Model(draft, draft), fine).status == status
+
+
+def test_an_english_question_gets_the_english_prompt_and_not_found():
+    question = "How quickly do we have to report?"
+    wrong = reply((1, "Betreiber melden jeden Vorfall binnen einer Woche."))
+    model = Model(wrong, wrong)
+    answer = ModelAnswerer(Search(REPORT), lambda _: model, {"law": "Law"}).ask(question)
+    assert (answer.status, answer.text) == ("not_found", NOT_FOUND_EN)
+    (system, first), (_, second) = model.calls
+    assert system == SYSTEM_EN
+    assert "Question: " + question in first and "Frage" not in first
+    assert "Your last try was invalid" in second and "Dein letzter" not in second
+
+
+@pytest.mark.parametrize(
+    ("question", "english"),
+    [
+        ("Is emotion recognition at work banned?", True),
+        ("Which IT incidents are reportable?", True),
+        ("DORA penalties for banks?", True),
+        ("Was ist Security by Design?", False),
+        ("Gilt DORA for Cloud Provider wie AWS?", False),
+        ("Meldefrist NIS 2?", False),  # no everyday word at all
+        ("Was regelt Art. 5 Abs. 1 lit. a?", False),
+    ],
+)
+def test_the_language_of_a_question(question, english):
+    assert is_english(question) == english
+
+
+def test_no_german_eval_question_is_taken_for_english():
+    # Their prompts have to stay the same, or the recorded runs no longer describe the code.
+    evals = Path(__file__).parents[1] / "evals"
+    for file in evals.glob("*/*.jsonl"):
+        for line in file.read_text(encoding="utf-8").splitlines():
+            question = json.loads(line)
+            english = file.name == "english.jsonl" and question["id"] != "e27"
+            assert is_english(question["question"]) == english, question["id"]
 
 
 def test_a_date_in_digits_is_not_a_decimal_number():

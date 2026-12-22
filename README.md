@@ -38,6 +38,8 @@ On 25 test questions kept out of tuning, with the default models ([recorded run]
 
 This is a small test: one question changes the first two rows by five points. [All models compared, with their mistakes](docs/results.md).
 
+**Questions in English** get an English answer, and the quotes stay in German. In [a run on development questions](evals/results/20261222T083404Z_eu-recht_dev_qwen-4b.json), all 13 answerable English questions were answered in English and cited the right section. Two of those answers were still flawed: one mixed up two deadlines and one left out the 24-hour warning.
+
 ## How it works
 
 1. **Prepare.** The laws are split into passages that keep their section number.
