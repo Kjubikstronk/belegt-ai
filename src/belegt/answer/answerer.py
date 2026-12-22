@@ -105,8 +105,16 @@ def check_quotes(
 
 
 def _numbers(text: str) -> set[str]:
-    """All numbers. "10 000 000" and "10.000.000" are the same one, and "1,4" is not a 4."""
-    text = re.sub(r"(?<=\d)[\s.](?=\d{3}(?!\d))", "", text)
+    """All numbers, however they are written: "10 000 000", "10.000.000" and the English
+    "10,000,000" are the same one, and so are "1,4" and "1.4", which are not a 4."""
+    text = re.sub(r"(?<=\d)[\s.,](?=\d{3}(?!\d))", "", text)
+    text = re.sub(r"(?<![\d.])(\d+)\.(?=\d+(?!\.?\d))", r"\1,", text)  # not in "17.10.2024"
+    text = re.sub(  # "35 Millionen" is 35 000 000, "7,5 million" is 7 500 000
+        r"(\d+)(?:,(\d{1,6}))?\s*(?:Mio\b|Million(?:en)?\b)",
+        lambda m: m[1] + (m[2] or "").ljust(6, "0"),
+        text,
+        flags=re.IGNORECASE,
+    )
     return set(re.findall(r"\d+(?:,\d+)?", text))
 
 
@@ -166,8 +174,12 @@ def unproven_numbers(answer: str, question: str, citations: Sequence[Citation]) 
     """
     sources = [f"{c.quote} | {c.doc_title} | {c.section} | {c.point}" for c in citations]
     known = " | ".join([question, *sources])
-    digits = _numbers(answer) - _numbers(known)
     proven = _durations(known)
+    # "6 months" is proven by "sechs Monaten", although that quote has no 6
+    rest = _DURATION.sub(
+        lambda m: "|" if _durations(m[0]).keys() <= proven.keys() else m[0], answer
+    )
+    digits = _numbers(rest) - _numbers(known)
     numbers_with_a_unit = {number for number, _ in proven}
     deadlines = {
         text

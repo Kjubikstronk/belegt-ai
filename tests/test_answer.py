@@ -180,6 +180,57 @@ def test_english_words_that_are_seldom_a_deadline_are_not_checked(rule, text):
     assert ask(Model(reply((1, rule), answer=text)), rule).status == "answered"
 
 
+@pytest.mark.parametrize(
+    ("text", "status"),
+    [
+        ("Up to EUR 7,000,000 or 1.4 %.", "answered"),  # the English way to write them
+        ("Up to EUR 7,000 or 1.4 %.", "not_found"),
+        ("Up to EUR 7,000,000 or 14 %.", "not_found"),
+        ("Up to EUR 7,000,000 or 1.5 %.", "not_found"),
+    ],
+)
+def test_english_answers_may_write_numbers_the_english_way(text, status):
+    fine = "Die Geldbuße beträgt höchstens 7 000 000 EUR oder 1,4 % des Umsatzes."
+    draft = reply((1, fine), answer=text)
+    assert ask(Model(draft, draft), fine).status == status
+
+
+@pytest.mark.parametrize(
+    ("text", "status"),
+    [
+        ("Bis zu 7,5 Millionen EUR.", "answered"),
+        ("Bis zu 7,5 Mio. EUR.", "answered"),
+        ("Up to EUR 7.5 million.", "answered"),
+        ("Bis zu 75 Millionen EUR.", "not_found"),
+        ("Bis zu 7,5 EUR.", "not_found"),
+    ],
+)
+def test_millions_may_be_written_as_a_word(text, status):
+    fine = "Die Geldbuße beträgt höchstens 7 500 000 EUR."
+    draft = reply((1, fine), answer=text)
+    assert ask(Model(draft, draft), fine).status == status
+
+
+def test_a_date_in_digits_is_not_a_decimal_number():
+    rule = "Die Richtlinie gilt ab dem 18.10.2024."
+    assert ask(Model(reply((1, rule), answer="From 18 October 2024.")), rule).status == "answered"
+
+
+@pytest.mark.parametrize(
+    ("text", "status"),
+    [
+        ("At least 6 months.", "answered"),
+        ("Mindestens 6 Monate.", "answered"),
+        ("At least 6 weeks.", "not_found"),
+        ("At least 6 months, or a fine of 6 %.", "not_found"),  # only the months are proven
+    ],
+)
+def test_a_deadline_in_digits_may_be_in_words_in_the_quote(text, status):
+    rule = "Die Protokolle werden mindestens sechs Monate aufbewahrt."
+    draft = reply((1, rule), answer=text)
+    assert ask(Model(draft, draft), rule).status == status
+
+
 def test_a_number_without_a_unit_in_the_quote_may_get_one():
     fine = "Die Frist nach Absatz 3 beträgt 72."
     draft = reply((1, fine), answer="Die Frist beträgt 72 Stunden.")

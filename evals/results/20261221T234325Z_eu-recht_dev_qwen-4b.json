@@ -1,0 +1,1258 @@
+{
+  "pack": "eu-recht",
+  "split": "dev",
+  "questions_file": "english.jsonl",
+  "timestamp": "2026-12-21T23:43:25Z",
+  "git_commit": "cfc020f",
+  "searcher": "pg-meaning",
+  "answerer": "ModelAnswerer",
+  "chat_model": "qwen-4b",
+  "embed_model": "qwen-embed",
+  "summary": {
+    "total_questions": 16,
+    "answerable": 14,
+    "unanswerable": 2,
+    "hit_at_1": {
+      "count": 11,
+      "total": 14,
+      "rate": 0.7857142857142857
+    },
+    "hit_at_5": {
+      "count": 14,
+      "total": 14,
+      "rate": 1.0
+    },
+    "right_source": {
+      "count": 12,
+      "total": 14,
+      "rate": 0.8571428571428571
+    },
+    "facts_in_answer": {
+      "count": 9,
+      "total": 14,
+      "rate": 0.6428571428571429
+    },
+    "facts": {
+      "count": 10,
+      "total": 14,
+      "rate": 0.7142857142857143
+    },
+    "correct_not_found": {
+      "count": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "wrong_not_found": {
+      "count": 2,
+      "total": 14,
+      "rate": 0.14285714285714285
+    },
+    "median_seconds": 36.985117449978134,
+    "max_seconds": 82.93644290004158
+  },
+  "results": [
+    {
+      "id": "e01",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Our company is based in Austria. How quickly do we have to send the first early warning after a serious cyberattack, and to whom?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        }
+      ],
+      "must_contain": [
+        "24 Stunden",
+        "CSIRT"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        }
+      ],
+      "status": "answered",
+      "answer": "In Österreich müssen Sie die Frühwarnung unverzüglich, spätestens aber innerhalb von 24 Stunden nach Kenntnisnahme des Vorfalls dem CSIRT übermitteln. Die vollständige Meldung mit Bewertung erfolgt innerhalb von 72 Stunden ebenfalls an das CSIRT.",
+      "citations": [
+        {
+          "passage_id": "nisg:par34:2.1",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 34",
+          "point": "Abs. 2 Z 1",
+          "page": null,
+          "quote": "(2) Für die Zwecke der Meldung gemäß Abs. 1 haben die betroffenen Einrichtungen dem CSIRT Folgendes zu übermitteln:\n1. unverzüglich, in jedem Fall aber innerhalb von 24 Stunden nach Kenntnisnahme des erheblichen Cybersicherheitsvorfalls, eine Frühwarnung, in der gegebenenfalls angegeben wird, ob der Verdacht besteht, dass der erhebliche Cybersicherheitsvorfall auf rechtswidrige und schuldhafte Handlungen zurückzuführen ist oder grenzüberschreitende Auswirkungen haben könnte;"
+        },
+        {
+          "passage_id": "nisg:par34:2.2",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 34",
+          "point": "Abs. 2 Z 2",
+          "page": null,
+          "quote": "(2) Für die Zwecke der Meldung gemäß Abs. 1 haben die betroffenen Einrichtungen dem CSIRT Folgendes zu übermitteln:\n2. unverzüglich, in jedem Fall aber innerhalb von 72 Stunden nach Kenntnisnahme des erheblichen Cybersicherheitsvorfalls, eine Meldung über den Cybersicherheitsvorfall, in der gegebenenfalls die unter Z 1 genannten Informationen aktualisiert werden und eine erste Bewertung des erheblichen Cybersicherheitsvorfalls, einschließlich seines Schweregrads und seiner Auswirkungen, sowie gegebenenfalls die Kompromittierungsindikatoren angegeben werden;"
+        }
+      ],
+      "seconds": 53.04308650002349,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:33:24Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.2396,
+        "model_seconds": 52.7989,
+        "total_seconds": 53.0431,
+        "tokens_in": 1273,
+        "tokens_out": 345,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e03",
+      "split": "dev",
+      "kind": "fact",
+      "question": "We are an Austrian business that newly falls under the NISG 2026. How long do we have to register, and how quickly must we report changed contact details?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        }
+      ],
+      "must_contain": [
+        "drei Monaten",
+        "zwei Wochen"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 27"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 27"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 29"
+        }
+      ],
+      "status": "answered",
+      "answer": "Sie müssen sich innerhalb von drei Monaten ab Inkrafttreten des Bundesgesetzes registrieren. Änderungen der Kontaktdaten (Zahl 2) müssen innerhalb von zwei Wochen nach der Änderung gemeldet werden.",
+      "citations": [
+        {
+          "passage_id": "nisg:par29:2",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 29",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Die in Abs. 1 genannten Einrichtungen haben sich bei der Cybersicherheitsbehörde zu registrieren und dieser im elektronischen Weg folgende Angaben über einen sicheren Kommunikationskanal strukturiert zu übermitteln:"
+        },
+        {
+          "passage_id": "nisg:par29:2",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 29",
+          "point": "Abs. 2",
+          "page": null,
+          "quote": "(2) Die in Abs. 1 genannten Einrichtungen haben sich bei der Cybersicherheitsbehörde zu registrieren und dieser im elektronischen Weg folgende Angaben über einen sicheren Kommunikationskanal strukturiert zu übermitteln:\n1. den Namen der Einrichtung;\n2. die Anschrift und aktuelle Kontaktdaten sowie gegebenenfalls den gemäß § 28 Abs. 4 benannten Vertreter;"
+        },
+        {
+          "passage_id": "nisg:par29:3",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 29",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "(3) Die Registrierung gemäß Abs. 2 hat innerhalb von drei Monaten ab Inkrafttreten dieses Bundesgesetzes zu erfolgen"
+        },
+        {
+          "passage_id": "nisg:par29:4",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 29",
+          "point": "Abs. 4",
+          "page": null,
+          "quote": "(4) Die in Abs. 1 genannten Einrichtungen haben der Cybersicherheitsbehörde Änderungen der Angaben\n1. gemäß Abs. 2 Z 1 bis 5 ehestmöglich, in jedem Fall aber innerhalb von zwei Wochen ab dem Tag der Änderung, und\n2. gemäß Abs. 2 Z 6 und 7 ehestmöglich, in jedem Fall aber innerhalb von drei Monaten ab dem Tag der Änderung,\nmitzuteilen"
+        }
+      ],
+      "seconds": 54.476201199984644,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:34:19Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.2496,
+        "model_seconds": 54.2228,
+        "total_seconds": 54.4762,
+        "tokens_in": 1254,
+        "tokens_out": 389,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e04",
+      "split": "dev",
+      "kind": "fact",
+      "question": "In Austria, within what period after the registration obligation arises do we have to submit our implemented security measures to the authority in a structured form?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 33"
+        }
+      ],
+      "must_contain": [
+        "zwölf Monaten",
+        "Selbstdeklaration"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 33"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 39"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 33"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 32"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 33"
+        }
+      ],
+      "status": "answered",
+      "answer": "In Österreich müssen wesentliche und wichtige Einrichtungen innerhalb von zwölf Monaten nach Eintritt der Registrierungspflicht Informationen über umgesetzte Risikomanagementmaßnahmen in strukturierter Form an die Cybersicherheitsbehörde übermitteln.",
+      "citations": [
+        {
+          "passage_id": "nisg:par33:1",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 33",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Wesentliche und wichtige Einrichtungen haben innerhalb von zwölf Monaten nach Eintritt der Registrierungspflicht gemäß § 29 Abs. 2 der Cybersicherheitsbehörde Informationen hinsichtlich umgesetzter Risikomanagementmaßnahmen gemäß § 32, insbesondere betreffend die genutzten Netz- und Informationssysteme und die Sicherheit der Lieferketten sowie die Ergebnisse der durchgeführten Risikoanalyse, nach den Vorgaben der Cybersicherheitsbehörde in strukturierter Form zu übermitteln (Selbstdeklaration)"
+        }
+      ],
+      "seconds": 36.409126200014725,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:34:56Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.2035,
+        "model_seconds": 36.2035,
+        "total_seconds": 36.4091,
+        "tokens_in": 1188,
+        "tokens_out": 173,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e05",
+      "split": "dev",
+      "kind": "fact",
+      "question": "By what date did EU member states have to transpose the NIS 2 Directive into national law, and from when should the rules apply?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 41"
+        }
+      ],
+      "must_contain": [
+        "17. Oktober 2024",
+        "18. Oktober 2024"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 41"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 45"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 4"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 46"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 36"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die Mitgliedstaaten mussten bis zum 17. Oktober 2024 die erforderlichen Vorschriften erlassen und veröffentlichen. Die Anwendung dieser Vorschriften beginnt ab dem 18. Oktober 2024.",
+      "citations": [
+        {
+          "passage_id": "nis2:art41",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 41",
+          "point": "",
+          "page": null,
+          "quote": "(1) Bis zum 17. Oktober 2024 erlassen und veröffentlichen die Mitgliedstaaten die erforderlichen Vorschriften, um dieser Richtlinie nachzukommen"
+        },
+        {
+          "passage_id": "nis2:art41",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 41",
+          "point": "",
+          "page": null,
+          "quote": "Sie wenden diese Vorschriften ab dem 18. Oktober 2024 an"
+        }
+      ],
+      "seconds": 23.77931539999554,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:35:20Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.2074,
+        "model_seconds": 23.5699,
+        "total_seconds": 23.7793,
+        "tokens_in": 874,
+        "tokens_out": 166,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e06",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Which reporting stages and deadlines does the NIS 2 Directive set for significant security incidents?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        }
+      ],
+      "must_contain": [
+        "24 Stunden",
+        "72 Stunden",
+        "einen Monat"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die NIS-2-Richtlinie verlangt unverzügliche Benachrichtigung über erhebliche Sicherheitsvorfälle. Eine detaillierte Meldung muss innerhalb von 72 Stunden nach Kenntnisnahme des Vorfalls übermittelt werden. Spätestens einen Monat danach ist ein Abschlussbericht vorzulegen.",
+      "citations": [
+        {
+          "passage_id": "nis2:art23:1.u1-2",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 23",
+          "point": "Abs. 1 UAbs. 1–2",
+          "page": null,
+          "quote": "(1) Jeder Mitgliedstaat stellt sicher, dass wesentliche und wichtige Einrichtungen ihrem CSIRT oder gegebenenfalls ihrer zuständigen Behörde gemäß Absatz 4 unverzüglich über jeden Sicherheitsvorfall unterrichten, der erhebliche Auswirkungen auf die Erbringung ihrer Dienste gemäß Absatz 3 (erheblicher Sicherheitsvorfall) hat"
+        },
+        {
+          "passage_id": "nis2:art23:4.b",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 23",
+          "point": "Abs. 4 lit. b",
+          "page": null,
+          "quote": "(4) Die Mitgliedstaaten stellen sicher, dass die betreffenden Einrichtungen dem CSIRT oder gegebenenfalls der zuständigen Behörde für die Zwecke der Meldung nach Absatz 1 Folgendes übermitteln:\nb) unverzüglich, in jedem Fall aber innerhalb von 72 Stunden nach Kenntnisnahme des erheblichen Sicherheitsvorfalls, eine Meldung über den Sicherheitsvorfall, in der gegebenenfalls die unter Buchstabe a genannten Informationen aktualisiert werden und eine erste Bewertung des erheblichen Sicherheitsvorfalls, einschließlich seines Schweregrads und seiner Auswirkungen, sowie gegebenenfalls die Kompromittierungsindikatoren angegeben werden;"
+        },
+        {
+          "passage_id": "nis2:art23:4.d",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 23",
+          "point": "Abs. 4 lit. d",
+          "page": null,
+          "quote": "(4) Die Mitgliedstaaten stellen sicher, dass die betreffenden Einrichtungen dem CSIRT oder gegebenenfalls der zuständigen Behörde für die Zwecke der Meldung nach Absatz 1 Folgendes übermitteln:\nd) spätestens einen Monat nach Übermittlung der Meldung des Sicherheitsvorfalls gemäß Buchstabe b einen Abschlussbericht, der Folgendes enthält:"
+        },
+        {
+          "passage_id": "nis2:art23:10",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 23",
+          "point": "Abs. 10",
+          "page": null,
+          "quote": "(10) Die CSIRTs oder gegebenenfalls die zuständigen Behörden stellen den gemäß der Richtlinie (EU) 2022/2557 zuständigen Behörden Informationen über erhebliche Sicherheitsvorfälle, erhebliche Cyberbedrohungen und Beinahe-Vorfälle zur Verfügung, die nach Absatz 1 des vorliegenden Artikels und Artikel 30 von Einrichtungen, die im Sinne der Richtlinie (EU) 2022/2557 als kritische Einrichtungen gelten, gemeldet wurden"
+        }
+      ],
+      "seconds": 65.7059234000044,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:36:26Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.223,
+        "model_seconds": 65.4764,
+        "total_seconds": 65.7059,
+        "tokens_in": 1308,
+        "tokens_out": 524,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e08",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Under the NIS 2 Directive, how high must the maximum fines for important entities be at least?",
+      "expect": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        }
+      ],
+      "must_contain": [
+        "7 000 000 EUR",
+        "1,4 %"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 34"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die NIS-2-Richtlinie schreibt für wichtige Einrichtungen Geldbußen mit einem Höchstbetrag von mindestens 7.000.000 EUR oder 1,4 % des gesamten weltweiten Umsatzes vor, je nachdem, welcher Betrag höher ist.",
+      "citations": [
+        {
+          "passage_id": "nis2:art34:5",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 34",
+          "point": "Abs. 5",
+          "page": null,
+          "quote": "(5) Die Mitgliedstaaten stellen sicher, dass gegen wichtige Einrichtungen, die gegen Artikel 21 oder 23 verstoßen, im Einklang mit den Absätzen 2 und 3 des vorliegenden Artikels Geldbußen mit einem Höchstbetrag von mindestens 7 000 000 EUR oder mit einem Höchstbetrag von mindestens 1,4 % des gesamten weltweiten im vorangegangenen Geschäftsjahr getätigten Umsatzes des Unternehmens, dem die wichtige Einrichtung angehört, verhängt werden, je nachdem, welcher Betrag höher ist"
+        }
+      ],
+      "seconds": 37.135154699964914,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:37:03Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.1708,
+        "model_seconds": 36.9622,
+        "total_seconds": 37.1352,
+        "tokens_in": 1038,
+        "tokens_out": 218,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e09",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Personal customer data was stolen from us. How much time does the GDPR give us to notify the supervisory authority?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        }
+      ],
+      "must_contain": [
+        "72 Stunden"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 34"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 12"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 15"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 34"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die DSGVO gibt dem Verantwortlichen unverzüglich und möglichst innerhalb von 72 Stunden nach Bekanntwerden der Verletzung Zeit zur Meldung an die Aufsichtsbehörde. Eine Meldung ist nur dann nicht erforderlich, wenn die Verletzung voraussichtlich kein Risiko für die Rechte und Freiheiten natürlicher Personen führt.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art33:1",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 33",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "(1) Im Falle einer Verletzung des Schutzes personenbezogener Daten meldet der Verantwortliche unverzüglich und möglichst binnen 72 Stunden, nachdem ihm die Verletzung bekannt wurde, diese der gemäß Artikel 55 zuständigen Aufsichtsbehörde, es sei denn, dass die Verletzung des Schutzes personenbezogener Daten voraussichtlich nicht zu einem Risiko für die Rechte und Freiheiten natürlicher Personen führt"
+        }
+      ],
+      "seconds": 38.031694200006314,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:37:41Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.1809,
+        "model_seconds": 37.8482,
+        "total_seconds": 38.0317,
+        "tokens_in": 1113,
+        "tokens_out": 185,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e11",
+      "split": "dev",
+      "kind": "fact",
+      "question": "A customer asks for access to their stored data. How quickly must we answer under the GDPR, and can we extend the deadline?",
+      "expect": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 12"
+        }
+      ],
+      "must_contain": [
+        "eines Monats",
+        "zwei Monate"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 15"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 12"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 36"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 33"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 13"
+        }
+      ],
+      "status": "answered",
+      "answer": "Sie müssen den Antrag unverzüglich, spätestens aber innerhalb eines Monats nach Eingang beantworten. Diese Frist kann bei Bedarf um weitere zwei Monate verlängert werden.",
+      "citations": [
+        {
+          "passage_id": "dsgvo:art12:3",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 12",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "(3) Der Verantwortliche stellt der betroffenen Person Informationen über die auf Antrag gemäß den Artikeln 15 bis 22 ergriffenen Maßnahmen unverzüglich, in jedem Fall aber innerhalb eines Monats nach Eingang des Antrags zur Verfügung"
+        },
+        {
+          "passage_id": "dsgvo:art12:3",
+          "doc_id": "dsgvo",
+          "doc_title": "Datenschutz-Grundverordnung (EU) 2016/679",
+          "section": "Art. 12",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "Diese Frist kann um weitere zwei Monate verlängert werden, wenn dies unter Berücksichtigung der Komplexität und der Anzahl von Anträgen erforderlich ist"
+        }
+      ],
+      "seconds": 52.28176009998424,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:38:34Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.2027,
+        "model_seconds": 52.0687,
+        "total_seconds": 52.2818,
+        "tokens_in": 1163,
+        "tokens_out": 175,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e15",
+      "split": "dev",
+      "kind": "fact",
+      "question": "As a deployer, how long do we have to keep the automatically generated logs of a high-risk AI system at least?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        }
+      ],
+      "must_contain": [
+        "sechs Monaten"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 18"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 12"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 12"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 42.60794050002005,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-21T23:39:17Z",
+        "model": "qwen-4b",
+        "status": "not_found",
+        "error": null,
+        "search_seconds": 0.4065,
+        "model_seconds": 42.1989,
+        "total_seconds": 42.6079,
+        "tokens_in": 1354,
+        "tokens_out": 96,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e16",
+      "split": "dev",
+      "kind": "fact",
+      "question": "What is the maximum fine under the AI Act if a company breaks the ban on prohibited AI practices?",
+      "expect": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 99"
+        }
+      ],
+      "must_contain": [
+        "35 000 000 EUR",
+        "7 %"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 99"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 75c"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 100"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 75c"
+        },
+        {
+          "doc_id": "ki-vo",
+          "section": "Art. 101"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die KI-Verordnung sieht für Unternehmen eine Geldbuße von bis zu 35 000 000 EUR oder bis zu 7 % des gesamten weltweiten Jahresumsatzes des vorangegangenen Geschäftsjahres vor, je nachdem, welcher Betrag höher ist.",
+      "citations": [
+        {
+          "passage_id": "ki-vo:art99:3",
+          "doc_id": "ki-vo",
+          "doc_title": "KI-Verordnung (EU) 2024/1689",
+          "section": "Art. 99",
+          "point": "Abs. 3",
+          "page": null,
+          "quote": "(3) Bei Missachtung des Verbots der in Artikel 5 genannten KI-Praktiken werden Geldbußen von bis zu 35 000 000 EUR oder — im Falle von Unternehmen — von bis zu 7 % des gesamten weltweiten Jahresumsatzes des vorangegangenen Geschäftsjahres verhängt, je nachdem, welcher Betrag höher ist"
+        }
+      ],
+      "seconds": 82.93644290004158,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:40:41Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.2826,
+        "model_seconds": 82.6464,
+        "total_seconds": 82.9364,
+        "tokens_in": 2006,
+        "tokens_out": 369,
+        "tries": 2,
+        "refusals": [
+          "unproven_number"
+        ],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e19",
+      "split": "dev",
+      "kind": "fact",
+      "question": "How often must financial entities carry out threat-led penetration tests (TLPT) under DORA?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        }
+      ],
+      "must_contain": [
+        "alle drei Jahre"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 3"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 27"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 26"
+        }
+      ],
+      "status": "answered",
+      "answer": "Finanzunternehmen müssen mindestens alle drei Jahre bedrohungsorientierte Penetrationstests (TLPT) durchführen. Die zuständige Behörde kann je nach Risikoprofil die Häufigkeit dieser Tests verringern oder erhöhen.",
+      "citations": [
+        {
+          "passage_id": "dora:art26:1",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 26",
+          "point": "Abs. 1",
+          "page": null,
+          "quote": "mindestens alle drei Jahre anhand von TLPT erweiterte Tests durch"
+        }
+      ],
+      "seconds": 36.83508019999135,
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:41:18Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.231,
+        "model_seconds": 36.6021,
+        "total_seconds": 36.8351,
+        "tokens_in": 1320,
+        "tokens_out": 93,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e20",
+      "split": "dev",
+      "kind": "fact",
+      "question": "From what date does the DORA regulation apply directly in the EU?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 64"
+        }
+      ],
+      "must_contain": [
+        "17. Januar 2025"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 64"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 58"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 2"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 2"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 2"
+        }
+      ],
+      "status": "answered",
+      "answer": "Die DORA-Verordnung gilt ab dem 17. Januar 2025.",
+      "citations": [
+        {
+          "passage_id": "dora:art64",
+          "doc_id": "dora",
+          "doc_title": "DORA, Verordnung (EU) 2022/2554",
+          "section": "Art. 64",
+          "point": "",
+          "page": null,
+          "quote": "Sie gilt ab dem 17. Januar 2025"
+        }
+      ],
+      "seconds": 23.970684800005984,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": true,
+      "facts": true,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:41:42Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.15,
+        "model_seconds": 23.8195,
+        "total_seconds": 23.9707,
+        "tokens_in": 959,
+        "tokens_out": 73,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e21",
+      "split": "dev",
+      "kind": "not_found",
+      "question": "Exactly how many hours does a bank have under DORA to submit the initial notification of a major IT incident?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 19"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 27.93132949998835,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": true,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-21T23:42:10Z",
+        "model": "qwen-4b",
+        "status": "not_found",
+        "error": null,
+        "search_seconds": 0.1794,
+        "model_seconds": 27.7517,
+        "total_seconds": 27.9313,
+        "tokens_in": 1385,
+        "tokens_out": 25,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e23",
+      "split": "dev",
+      "kind": "not_found",
+      "question": "For how many years does the GDPR require us to keep customer invoices for tax reasons?",
+      "expect": [],
+      "must_contain": [],
+      "retrieved": [
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 57"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 5"
+        },
+        {
+          "doc_id": "dsgvo",
+          "section": "Art. 15"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 42"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 28"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 21.003555800009053,
+      "hit_at_1": null,
+      "hit_at_5": null,
+      "right_source": null,
+      "facts_in_answer": null,
+      "facts": null,
+      "correct_not_found": true,
+      "wrong_not_found": null,
+      "trace": {
+        "timestamp": "2026-12-21T23:42:31Z",
+        "model": "qwen-4b",
+        "status": "not_found",
+        "error": null,
+        "search_seconds": 0.1526,
+        "model_seconds": 20.8497,
+        "total_seconds": 21.0036,
+        "tokens_in": 1045,
+        "tokens_out": 25,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e26",
+      "split": "dev",
+      "kind": "fact",
+      "question": "How often do financial entities have to review the classification of their ICT assets under DORA?",
+      "expect": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 8"
+        }
+      ],
+      "must_contain": [
+        "einmal jährlich"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "dora",
+          "section": "Art. 8"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 8"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 8"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 6"
+        },
+        {
+          "doc_id": "dora",
+          "section": "Art. 8"
+        }
+      ],
+      "status": "not_found",
+      "answer": "Dazu habe ich in den Dokumenten keine Stelle gefunden, die es belegt.",
+      "citations": [],
+      "seconds": 17.967947400000412,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": false,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": true,
+      "trace": {
+        "timestamp": "2026-12-21T23:42:49Z",
+        "model": "qwen-4b",
+        "status": "not_found",
+        "error": null,
+        "search_seconds": 0.1511,
+        "model_seconds": 17.8166,
+        "total_seconds": 17.9679,
+        "tokens_in": 906,
+        "tokens_out": 16,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    },
+    {
+      "id": "e27",
+      "split": "dev",
+      "kind": "fact",
+      "question": "Wir hatten einen Sicherheitsvorfall. Bis wann müssen wir ihn melden?",
+      "expect": [
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        }
+      ],
+      "must_contain": [
+        "24 Stunden"
+      ],
+      "retrieved": [
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nis2",
+          "section": "Art. 23"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        },
+        {
+          "doc_id": "nisg",
+          "section": "§ 34"
+        }
+      ],
+      "status": "answered",
+      "answer": "Sie müssen den Vorfall unverzüglich melden, spätestens jedoch innerhalb von 72 Stunden nach Kenntnisnahme. Dies gilt für die Meldung an das CSIRT oder die zuständige Behörde.",
+      "citations": [
+        {
+          "passage_id": "nis2:art23:4.b",
+          "doc_id": "nis2",
+          "doc_title": "NIS-2-Richtlinie (EU) 2022/2555",
+          "section": "Art. 23",
+          "point": "Abs. 4 lit. b",
+          "page": null,
+          "quote": "unverzüglich, in jedem Fall aber innerhalb von 72 Stunden nach Kenntnisnahme des erheblichen Sicherheitsvorfalls"
+        },
+        {
+          "passage_id": "nisg:par34:2.2",
+          "doc_id": "nisg",
+          "doc_title": "NISG 2026 (Österreich), BGBl. I Nr. 94/2025",
+          "section": "§ 34",
+          "point": "Abs. 2 Z 2",
+          "page": null,
+          "quote": "unverzüglich, in jedem Fall aber innerhalb von 72 Stunden nach Kenntnisnahme des erheblichen Cybersicherheitsvorfalls"
+        }
+      ],
+      "seconds": 35.01773040002445,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "right_source": true,
+      "facts_in_answer": false,
+      "facts": false,
+      "correct_not_found": null,
+      "wrong_not_found": false,
+      "trace": {
+        "timestamp": "2026-12-21T23:43:25Z",
+        "model": "qwen-4b",
+        "status": "answered",
+        "error": null,
+        "search_seconds": 0.1374,
+        "model_seconds": 34.8787,
+        "total_seconds": 35.0177,
+        "tokens_in": 1237,
+        "tokens_out": 157,
+        "tries": 1,
+        "refusals": [],
+        "searches": 1
+      }
+    }
+  ]
+}
